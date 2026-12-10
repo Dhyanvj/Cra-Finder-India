@@ -435,6 +435,27 @@ test("sets the stored theme before loading client bundles", async ({
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
 
+test("hydrates when a static host inserts a comment in the document head", async ({
+  page,
+}) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.route("**/privacy/", async (route) => {
+    const response = await route.fetch();
+    const body = (await response.text()).replace(
+      /(<meta charset="utf-8"\s*\/>)/i,
+      "$1\n<!-- Hosting information -->",
+    );
+    expect(body).toContain("\n<!-- Hosting information -->");
+    await route.fulfill({ response, body });
+  });
+  await page.goto("/privacy/");
+  await page.getByRole("switch", { name: "Dark theme" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  expect(errors).toEqual([]);
+});
+
 test("serves static deep links, preserves old anchors and excludes raw research", async ({
   browser,
   baseURL,
