@@ -470,9 +470,12 @@ test("serves static deep links, preserves old anchors and excludes raw research"
   expect(await response?.text()).toContain(
     "Enable JavaScript to calculate recommendations",
   );
+  await expect(page.locator("main form")).toHaveCount(0);
+  await button(page, "Next").click();
+  await expect(page).toHaveURL(/\/finder\/$/);
   await expect(
-    page.locator("form input[name],form select[name],form button[name]"),
-  ).toHaveCount(0);
+    page.getByRole("heading", { name: "Budget & people" }),
+  ).toBeVisible();
   await page.goto(keyRoute);
   await expect(
     page.getByRole("heading", { name: "Tata Punch EV", level: 1 }),

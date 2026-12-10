@@ -4,7 +4,6 @@ import {
   useEffect,
   useRef,
   useState,
-  type FormEvent,
   type KeyboardEvent,
   type ReactNode,
 } from "react";
@@ -275,7 +274,7 @@ export function Finder({
   const stepHeading = useRef<HTMLHeadingElement>(null);
   const resultHeading = useRef<HTMLHeadingElement>(null);
   const needFocus = useRef(false);
-  const form = useRef<HTMLFormElement>(null);
+  const form = useRef<HTMLDivElement>(null);
   const review = step === steps.length;
 
   useEffect(() => {
@@ -313,8 +312,7 @@ export function Finder({
     setStale(false);
     travel(0);
   }
-  function advance(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  function advance() {
     const checked = validateAnswers(answers);
     if (!checked.success) {
       const problems: Errors = {};
@@ -456,11 +454,10 @@ export function Finder({
           </ol>
           <p className={styles.note}>Your answers stay in this tab.</p>
         </nav>
-        <form
+        <div
           ref={form}
-          onSubmit={advance}
+          role="form"
           aria-labelledby="wizard-title"
-          noValidate
           className={styles.panel}
         >
           <h3 ref={stepHeading} tabIndex={-1}>
@@ -509,7 +506,11 @@ export function Finder({
                 Back
               </button>
             )}
-            <button className="button button-primary" type="submit">
+            <button
+              className="button button-primary"
+              type="button"
+              onClick={advance}
+            >
               {review ? (
                 <>
                   <ClipboardCheck size={17} aria-hidden="true" />
@@ -525,7 +526,7 @@ export function Finder({
               Reset answers
             </button>
           </div>
-        </form>
+        </div>
       </div>
       <ResultsRegion
         result={result}
