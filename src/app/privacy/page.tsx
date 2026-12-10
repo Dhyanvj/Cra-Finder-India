@@ -65,10 +65,13 @@ export default function PrivacyPage() {
             them.
           </p>
           <p>
-            A host may receive and keep standard request logs such as the
-            requested path, time, IP address and browser information. Hosting
-            provider and retention details will be added when public hosting is
-            confirmed.
+            Netlify serves the hosted site over HTTPS and may log standard
+            request information such as the requested path, time, IP address and
+            browser information. See the{" "}
+            <a href="https://www.netlify.com/privacy/" rel="noreferrer">
+              Netlify Privacy Statement
+            </a>{" "}
+            for more about its handling of personal information.
           </p>
         </section>
         <section>
@@ -77,12 +80,11 @@ export default function PrivacyPage() {
             The static app processes recommendations without an account or a
             backend holding your answers. The site’s serving configuration
             restricts scripts to allowed resources and blocks form submissions.
-            Public hosting should serve the site over HTTPS.
           </p>
           <p>
-            A public owner contact has not been supplied. A verified way to
-            reach the owner about privacy must be added here before public
-            launch.
+            For privacy questions, contact Mekal Patel at{" "}
+            <a href="mailto:mekal.patel@cois.edu.in">mekal.patel@cois.edu.in</a>
+            .
           </p>
         </section>
       </div>
