@@ -1,0 +1,16 @@
+{
+  "datasetAsOf": "late 2026",
+  "exactDate": null,
+  "sha256": "2425f2b9eb8da6890a3a532ccfd18ad638fac0554fc19f18879c4ff5c19a8e84",
+  "count": 165,
+  "byFuel": {
+    "P": 98,
+    "H": 15,
+    "E": 52
+  },
+  "distinctImageCount": 38,
+  "missingEfficiencyCount": 60,
+  "testedCount": 1,
+  "safetyFlagCount": 6,
+  "availableImages": []
+}

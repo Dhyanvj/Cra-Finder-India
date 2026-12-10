@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "archive": [
+    {
+      "model": "Volvo XC40",
+      "variant": "B4 Ultimate (mild hybrid)",
+      "url": "https://www.carwale.com/news/volvo-xc40-discontinued-in-india/",
+      "reason": "Volvo discontinued the XC40 petrol mild hybrid in India. The historical record remains available for source traceability."
+    },
+    {
+      "model": "Mahindra XEV 9e",
+      "variant": "Pack One 59 kWh",
+      "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html",
+      "reason": "Mahindra announced that the STILUXE series supersedes the original XEV 9e line. This original trim remains an archived reference."
+    },
+    {
+      "model": "Mahindra XEV 9e",
+      "variant": "79 kWh",
+      "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html",
+      "reason": "Mahindra announced that the STILUXE series supersedes the original XEV 9e line. The workbook capacity label does not identify a current STILUXE trim."
+    },
+    {
+      "model": "BMW i4",
+      "variant": "eDrive35",
+      "url": "https://www.carwale.com/bmw-cars/i4/",
+      "reason": "The i4 eDrive35 is discontinued in India. The workbook battery value also referred to a different eDrive trim.",
+      "hideBattery": true
+    },
+    {
+      "model": "Hyundai Ioniq 5",
+      "variant": "72.6 kWh",
+      "url": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/price",
+      "reason": "The current India listing uses an 84 kWh battery. The original 72.6 kWh variant is kept for historical reference."
+    }
+  ],
+  "safety": [
+    {
+      "model": "Maruti Dzire",
+      "variant": "VXi AMT",
+      "url": "https://www.bncap.in/storage/2025/06/FACT-SHEET_Dzire.pdf",
+      "year": 2025,
+      "programme": "Bharat NCAP",
+      "testedTrim": "LXI 1.2L ISS 5MT",
+      "scope": "The annexure names the current-generation petrol VXI 1.2L ISS AGS, sold as VXi AMT. Five stars in both adult and child occupant protection.",
+      "stars": 5
+    },
+    {
+      "model": "Maruti Victoris",
+      "variant": "VXI Strong Hybrid",
+      "url": "https://www.bncap.in/storage/2025/09/FACT-SHEET_Victoris.pdf",
+      "year": 2025,
+      "programme": "Bharat NCAP",
+      "testedTrim": "ZXI+ Strong Hybrid eCVT, ZXI+(O) Strong Hybrid eCVT and ZXI+(O) 6AT",
+      "scope": "The annexure names VXI under 1.5L eCVT Strong Hybrid. Five stars in both adult and child occupant protection.",
+      "stars": 5
+    },
+    {
+      "model": "Mahindra XEV 9e",
+      "variant": "Pack One 59 kWh",
+      "url": "https://www.bncap.in/wp-content/uploads/2025/01/FACT-SHEET_XEV-9e.pdf",
+      "year": 2025,
+      "programme": "Bharat NCAP",
+      "testedTrim": "THREE B79",
+      "scope": "The official XEV 9e fact-sheet annexure names the original ONE B59. Five stars in both adult and child occupant protection.",
+      "stars": 5
+    },
+    {
+      "model": "Mahindra BE 6",
+      "variant": "Pack Three 79 kWh",
+      "url": "https://www.bncap.in/wp-content/uploads/2025/01/FACT-SHEET_BE-6.pdf",
+      "year": 2025,
+      "programme": "Bharat NCAP",
+      "testedTrim": "THREE B79",
+      "scope": "The original BE 6 Pack Three 79 kWh was tested. Five stars in both adult and child occupant protection.",
+      "stars": 5
+    }
+  ]
+}

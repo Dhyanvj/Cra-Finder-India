@@ -1,0 +1,1953 @@
+{
+  "status": "valid",
+  "source": {
+    "file": "Car_Finder_Website_Data.xlsx",
+    "sha256": "2425f2b9eb8da6890a3a532ccfd18ad638fac0554fc19f18879c4ff5c19a8e84",
+    "verifiedAt": null
+  },
+  "prototype": {
+    "file": "car-finder-guide.html",
+    "sha256": "e266865f51ca8d1d8ec79bf35e09a63c3f6932e83afe0d9248367a3143bdb0be",
+    "matched": 39,
+    "total": 39
+  },
+  "contentHash": "fadc1e0f2c5f41b0798e17a82aeb5aa4ed8a0b33168b9372c2b9c3a5078bb97a",
+  "metadata": {
+    "datasetAsOf": "late 2026",
+    "exactDate": null,
+    "sha256": "2425f2b9eb8da6890a3a532ccfd18ad638fac0554fc19f18879c4ff5c19a8e84",
+    "count": 165,
+    "byFuel": {
+      "P": 98,
+      "H": 15,
+      "E": 52
+    },
+    "distinctImageCount": 38,
+    "missingEfficiencyCount": 60,
+    "testedCount": 1,
+    "safetyFlagCount": 6,
+    "availableImages": []
+  },
+  "settings": [
+    {
+      "key": "petrolPrice",
+      "cell": "X2",
+      "label": "Petrol price, Ahmedabad (₹/litre)",
+      "value": 102.15,
+      "notes": "Majority of sources"
+    },
+    {
+      "key": "homeTariff",
+      "cell": "X3",
+      "label": "Home charging tariff (₹/kWh)",
+      "value": 4.2,
+      "notes": "Secondary source; verify with Torrent Power"
+    },
+    {
+      "key": "petrolCo2KgPerL",
+      "cell": "X4",
+      "label": "Petrol CO₂ (kg per litre)",
+      "value": 2.31,
+      "notes": "Standard emission factor"
+    },
+    {
+      "key": "gridCo2KgPerKwh",
+      "cell": "X5",
+      "label": "Grid CO₂ (kg per kWh)",
+      "value": 0.72,
+      "notes": "Assumed Indian grid average; verify with CEA"
+    },
+    {
+      "key": "onRoadFactorPH",
+      "cell": "X6",
+      "label": "On-road factor, petrol/hybrid",
+      "value": 1.17,
+      "notes": "From Dzire and Victoris Ahmedabad data"
+    },
+    {
+      "key": "onRoadFactorEV",
+      "cell": "X7",
+      "label": "On-road factor, EV",
+      "value": 1.1,
+      "notes": "From Tiago EV Ahmedabad data"
+    },
+    {
+      "key": "realSharePH",
+      "cell": "X8",
+      "label": "Real-world share of official, petrol/hybrid",
+      "value": 0.6,
+      "notes": "From tested data (Dzire 0.55, Victoris 0.52)"
+    },
+    {
+      "key": "realShareEV",
+      "cell": "X9",
+      "label": "Real-world share of official, EV",
+      "value": 0.75,
+      "notes": "From Tiago EV data (0.75)"
+    },
+    {
+      "key": "publicTariff",
+      "cell": "X10",
+      "label": "Public fast-charging price (₹/kWh)",
+      "value": 18,
+      "notes": "ASSUMPTION – used when no home charger"
+    }
+  ],
+  "issueCount": 112,
+  "rejectedRows": [],
+  "limitations": [
+    "All availability is unconfirmed. The source gives no exact catalog date or independent verification date.",
+    "Volvo XC40 source prose quotes ₹43.20 lakh ex-showroom; the model derives about ₹43.16 lakh.",
+    "Victoris comparison example quotes ₹16.43 lakh ex-showroom; the model derives about ₹16.58 lakh.",
+    "Comparison, questionnaire and scoring prose is source content; the PDF supplements and typed rules are separately reviewed."
+  ],
+  "issues": [
+    {
+      "code": "missing-source",
+      "row": 2,
+      "field": "R",
+      "message": "Workbook link not supplied."
+    },
+    {
+      "code": "missing-source",
+      "row": 2,
+      "field": "S",
+      "message": "Workbook link not supplied."
+    },
+    {
+      "code": "unverified-safety-evidence",
+      "row": 2,
+      "field": "K:L",
+      "message": "Workbook safety flag has no separate protocol, date or citation."
+    },
+    {
+      "code": "generic-source",
+      "row": 3,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 4,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 4,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 5,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 5,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 6,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 6,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 7,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 7,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 8,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 8,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 9,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 9,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 10,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 10,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "mismatched-source",
+      "row": 12,
+      "field": "R",
+      "message": "Workbook link points to Volvo XC40 and is withheld from results."
+    },
+    {
+      "code": "mismatched-source",
+      "row": 12,
+      "field": "S",
+      "message": "Workbook link points to Volvo XC40 and is withheld from results."
+    },
+    {
+      "code": "mismatched-source",
+      "row": 13,
+      "field": "R",
+      "message": "Workbook link points to Volvo XC40 and is withheld from results."
+    },
+    {
+      "code": "mismatched-source",
+      "row": 13,
+      "field": "S",
+      "message": "Workbook link points to Volvo XC40 and is withheld from results."
+    },
+    {
+      "code": "missing-efficiency",
+      "row": 13,
+      "field": "E:F",
+      "message": "Official and tested values are unavailable."
+    },
+    {
+      "code": "generic-source",
+      "row": 14,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 14,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "missing-efficiency",
+      "row": 14,
+      "field": "E:F",
+      "message": "Official and tested values are unavailable."
+    },
+    {
+      "code": "generic-source",
+      "row": 15,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 15,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 16,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 16,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "missing-efficiency",
+      "row": 16,
+      "field": "E:F",
+      "message": "Official and tested values are unavailable."
+    },
+    {
+      "code": "generic-source",
+      "row": 17,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 17,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "missing-efficiency",
+      "row": 17,
+      "field": "E:F",
+      "message": "Official and tested values are unavailable."
+    },
+    {
+      "code": "missing-efficiency",
+      "row": 18,
+      "field": "E:F",
+      "message": "Official and tested values are unavailable."
+    },
+    {
+      "code": "unverified-safety-evidence",
+      "row": 19,
+      "field": "K:L",
+      "message": "Workbook safety flag has no separate protocol, date or citation."
+    },
+    {
+      "code": "generic-source",
+      "row": 20,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 21,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 21,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 22,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 22,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 23,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 24,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 24,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 25,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 26,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 26,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 28,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 28,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "unverified-safety-evidence",
+      "row": 28,
+      "field": "K:L",
+      "message": "Workbook safety flag has no separate protocol, date or citation."
+    },
+    {
+      "code": "unverified-safety-evidence",
+      "row": 29,
+      "field": "K:L",
+      "message": "Workbook safety flag has no separate protocol, date or citation."
+    },
+    {
+      "code": "generic-source",
+      "row": 30,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 30,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "unverified-safety-evidence",
+      "row": 30,
+      "field": "K:L",
+      "message": "Workbook safety flag has no separate protocol, date or citation."
+    },
+    {
+      "code": "generic-source",
+      "row": 31,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 31,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 32,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 32,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 33,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 33,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 34,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 34,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 35,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 35,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 36,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 36,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 37,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 37,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 38,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 38,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 39,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 39,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 40,
+      "field": "R",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "generic-source",
+      "row": 40,
+      "field": "S",
+      "message": "Broad listing or editorial link; variant-level evidence needs review."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for maruti-dzire.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for hyundai-creta.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for honda-elevate.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for skoda-kushaq.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for mahindra-thar-roxx.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for toyota-fortuner.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for skoda-kodiaq.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-2-series-gran-coupe.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-x3.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for volvo-xc40.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for audi-a4.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for audi-q3.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-x1.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for mercedes-benz-gla.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for skoda-kodiaq-rs.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-m340i.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for kia-sorento-hybrid.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for maruti-victoris.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for honda-city-e-hev.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for maruti-invicto.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for toyota-camry.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for lexus-es-350h.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for lexus-nx-350h.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for tata-tiago-ev.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for tata-punch-ev.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for tata-curvv-ev.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for mahindra-xev-9e.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for mahindra-be-6.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for byd-seal.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for byd-sealion-7.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-ix1-lwb.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for hyundai-ioniq-5.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for volvo-ec40.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for kia-ev6.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for mg-m9.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-i4.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for bmw-i5-lwb.jpg."
+    },
+    {
+      "code": "missing-photo",
+      "message": "No approved local photo for mercedes-benz-glc-electric.jpg."
+    }
+  ],
+  "rawAudit": [
+    {
+      "row": 2,
+      "priceLink": null,
+      "efficiencyLink": null,
+      "notes": null
+    },
+    {
+      "row": 3,
+      "priceLink": "https://www.zigwheels.com/hyundai-cars/creta/on-road-price-ahmedabad/",
+      "efficiencyLink": "https://www.drivespark.com/best-suvs/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 4,
+      "priceLink": "https://www.drivespark.com/best-suvs/",
+      "efficiencyLink": "https://www.drivespark.com/best-suvs/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 5,
+      "priceLink": "https://www.carlelo.com/blog/best-mileage-petrol-suv-in-india",
+      "efficiencyLink": "https://www.carlelo.com/blog/best-mileage-petrol-suv-in-india",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 6,
+      "priceLink": "https://www.drivespark.com/best-suvs/",
+      "efficiencyLink": "https://www.drivespark.com/best-suvs/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 7,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-40-lakh/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-40-lakh/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 8,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-40-lakh/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-40-lakh/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 9,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-50-lakh/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-50-lakh/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 10,
+      "priceLink": "https://autonexa.com/best-cars-under-1-crore-in-india-2026-complete-guide",
+      "efficiencyLink": "https://autonexa.com/best-cars-under-1-crore-in-india-2026-complete-guide",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 11,
+      "priceLink": "https://www.v3cars.com/volvo-cars/xc40",
+      "efficiencyLink": "https://www.v3cars.com/volvo-cars/xc40",
+      "notes": "Mild-hybrid petrol, ex-showroom ₹43.20 lakh (V3Cars); Ahmedabad on-road not found, estimated. Mileage quoted as 12.2–14.5 km/l across sources."
+    },
+    {
+      "row": 12,
+      "priceLink": "https://www.v3cars.com/volvo-cars/xc40/price-in-residential",
+      "efficiencyLink": "https://www.v3cars.com/volvo-cars/xc40/price-in-residential",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 13,
+      "priceLink": "https://www.v3cars.com/volvo-cars/xc40/price-in-residential",
+      "efficiencyLink": "https://www.v3cars.com/volvo-cars/xc40/price-in-residential",
+      "notes": "No verified mileage: the website gives this car the average running-cost score of similar cars."
+    },
+    {
+      "row": 14,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-51-lakh/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-51-lakh/",
+      "notes": "No verified mileage: the website gives this car the average running-cost score of similar cars."
+    },
+    {
+      "row": 15,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-60-lakh/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-60-lakh/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 16,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-1-crore/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-1-crore/",
+      "notes": "No verified mileage: the website gives this car the average running-cost score of similar cars."
+    },
+    {
+      "row": 17,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-1-crore/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-petrol-cars-under-1-crore/",
+      "notes": "No verified mileage: the website gives this car the average running-cost score of similar cars."
+    },
+    {
+      "row": 18,
+      "priceLink": "https://ackodrive.com/news/strong-hybrid-cars-in-india-full-list-prices-and-fuel-efficiency-compared/",
+      "efficiencyLink": "https://ackodrive.com/news/strong-hybrid-cars-in-india-full-list-prices-and-fuel-efficiency-compared/",
+      "notes": "No verified mileage: the website gives this car the average running-cost score of similar cars."
+    },
+    {
+      "row": 19,
+      "priceLink": "https://ackodrive.com/news/strong-hybrid-cars-in-india-full-list-prices-and-fuel-efficiency-compared/",
+      "efficiencyLink": "https://ackodrive.com/news/strong-hybrid-cars-in-india-full-list-prices-and-fuel-efficiency-compared/",
+      "notes": null
+    },
+    {
+      "row": 20,
+      "priceLink": "https://epochindia.com/hybrid-cars-in-india/",
+      "efficiencyLink": "https://mywheelsexpert.com/latest-car-news/best-hybrid-cars-in-india/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 21,
+      "priceLink": "https://www.cardekho.com/new-hybrid+cars",
+      "efficiencyLink": "https://www.cardekho.com/new-hybrid+cars",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 22,
+      "priceLink": "https://www.cardekho.com/new-hybrid+cars",
+      "efficiencyLink": "https://www.cardekho.com/new-hybrid+cars",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 23,
+      "priceLink": "https://ackodrive.com/news/strong-hybrid-cars-in-india-full-list-prices-and-fuel-efficiency-compared/",
+      "efficiencyLink": "https://www.cardekho.com/new-hybrid+cars",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 24,
+      "priceLink": "https://www.cartrade.com/lexus-cars/hybrid-cars/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-hybrid-cars-under-1-crore/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 25,
+      "priceLink": "https://www.carwale.com",
+      "efficiencyLink": "https://www.91wheels.com/cars/tata/tiago-ev/pure-plus-24kwh",
+      "notes": null
+    },
+    {
+      "row": 26,
+      "priceLink": "https://www.cartrade.com/new-cars/by-price/best-electric-cars-under-1-crore/",
+      "efficiencyLink": "https://www.cartrade.com/new-cars/by-price/best-electric-cars-under-1-crore/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 27,
+      "priceLink": "https://www.zigwheels.com/tata-cars/curvv-ev/on-road-price-ahmedabad/",
+      "efficiencyLink": "https://www.zigwheels.com/tata-cars/curvv-ev/on-road-price-ahmedabad/",
+      "notes": null
+    },
+    {
+      "row": 28,
+      "priceLink": "https://evindexindia.com/ev-index/best-electric-cars-for-long-trips-india-2026",
+      "efficiencyLink": "https://evindexindia.com/ev-index/best-electric-cars-for-long-trips-india-2026",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 29,
+      "priceLink": "https://en.wikipedia.org/wiki/Mahindra_BE_6",
+      "efficiencyLink": "https://en.wikipedia.org/wiki/Mahindra_BE_6",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 30,
+      "priceLink": "https://evindexindia.com/ev-index/best-electric-cars-for-long-trips-india-2026",
+      "efficiencyLink": "https://evindexindia.com/ev-index/best-electric-cars-for-long-trips-india-2026",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 31,
+      "priceLink": "https://www.team-bhp.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "efficiencyLink": "https://www.team-bhp.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 32,
+      "priceLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "efficiencyLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "notes": null
+    },
+    {
+      "row": 33,
+      "priceLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "efficiencyLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 34,
+      "priceLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "efficiencyLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 35,
+      "priceLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "efficiencyLink": "https://evz.guru/cars/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 36,
+      "priceLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "efficiencyLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 37,
+      "priceLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "efficiencyLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 38,
+      "priceLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "efficiencyLink": "https://www.cars24.com/new-cars/search-by/electric-cars-under-1-crore/",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 39,
+      "priceLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "efficiencyLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    },
+    {
+      "row": 40,
+      "priceLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "efficiencyLink": "https://www.meraev.com/best-electric-cars-under-100-lakh",
+      "notes": "No tested real-world figure; real-world is estimated from the official one."
+    }
+  ],
+  "currentCatalogue": {
+    "workbook": 39,
+    "reviewed": 126,
+    "v3Additions": 54,
+    "revisionAudit": {
+      "modifiedRecords": 28,
+      "completedFields": 230,
+      "correctedFields": 26,
+      "archiveDecisions": 3
+    },
+    "activeMakes": [
+      "Aston Martin",
+      "Audi",
+      "BMW",
+      "BYD",
+      "Citroën",
+      "Honda",
+      "Hyundai",
+      "Jeep",
+      "Kia",
+      "Lexus",
+      "MG",
+      "MINI",
+      "Mahindra",
+      "Maruti Suzuki",
+      "Maserati",
+      "Mercedes-Benz",
+      "Nissan",
+      "Porsche",
+      "Renault",
+      "Skoda",
+      "Tata",
+      "Tesla",
+      "Toyota",
+      "VinFast",
+      "Volkswagen",
+      "Volvo"
+    ],
+    "missingSpecifications": {
+      "make": {
+        "applicable": 158,
+        "missing": 9
+      },
+      "modelYear": {
+        "applicable": 158,
+        "missing": 120
+      },
+      "bodyStyle": {
+        "applicable": 158,
+        "missing": 9
+      },
+      "transmission": {
+        "applicable": 158,
+        "missing": 19
+      },
+      "exShowroomLakh": {
+        "applicable": 158,
+        "missing": 31
+      },
+      "priceDate": {
+        "applicable": 158,
+        "missing": 31
+      },
+      "onRoadBasis": {
+        "applicable": 158,
+        "missing": 9
+      },
+      "engineCc": {
+        "applicable": 110,
+        "missing": 34
+      },
+      "powerKw": {
+        "applicable": 158,
+        "missing": 106
+      },
+      "torqueNm": {
+        "applicable": 158,
+        "missing": 101
+      },
+      "bootLitres": {
+        "applicable": 158,
+        "missing": 145
+      },
+      "charging": {
+        "applicable": 48,
+        "missing": 48
+      },
+      "testConditions": {
+        "applicable": 1,
+        "missing": 0
+      },
+      "warranty": {
+        "applicable": 158,
+        "missing": 157
+      },
+      "safety": {
+        "applicable": 158,
+        "missing": 154
+      },
+      "generation": {
+        "applicable": 158,
+        "missing": 150
+      },
+      "doors": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "cylinders": {
+        "applicable": 110,
+        "missing": 101
+      },
+      "gears": {
+        "applicable": 158,
+        "missing": 146
+      },
+      "drivetrain": {
+        "applicable": 158,
+        "missing": 148
+      },
+      "accelerationSeconds": {
+        "applicable": 158,
+        "missing": 149
+      },
+      "topSpeedKph": {
+        "applicable": 158,
+        "missing": 156
+      },
+      "fuelTankLitres": {
+        "applicable": 110,
+        "missing": 106
+      },
+      "batteryTechnology": {
+        "applicable": 48,
+        "missing": 44
+      },
+      "electricMotor": {
+        "applicable": 48,
+        "missing": 47
+      },
+      "acChargingKw": {
+        "applicable": 48,
+        "missing": 46
+      },
+      "dcChargingKw": {
+        "applicable": 48,
+        "missing": 45
+      },
+      "connector": {
+        "applicable": 48,
+        "missing": 47
+      },
+      "homeChargeHours": {
+        "applicable": 48,
+        "missing": 48
+      },
+      "fastChargeMinutes": {
+        "applicable": 48,
+        "missing": 46
+      },
+      "batteryWarranty": {
+        "applicable": 48,
+        "missing": 47
+      },
+      "lengthMm": {
+        "applicable": 158,
+        "missing": 150
+      },
+      "widthMm": {
+        "applicable": 158,
+        "missing": 151
+      },
+      "heightMm": {
+        "applicable": 158,
+        "missing": 151
+      },
+      "wheelbaseMm": {
+        "applicable": 158,
+        "missing": 148
+      },
+      "groundClearanceMm": {
+        "applicable": 158,
+        "missing": 155
+      },
+      "kerbKg": {
+        "applicable": 158,
+        "missing": 155
+      },
+      "airbags": {
+        "applicable": 158,
+        "missing": 152
+      },
+      "abs": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "stabilityControl": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "adas": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "infotainment": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "appleCarPlay": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "androidAuto": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "digitalCluster": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "climateControl": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "sunroof": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "ventilatedSeats": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "parkingSensors": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "parkingCamera": {
+        "applicable": 158,
+        "missing": 158
+      },
+      "cruiseControl": {
+        "applicable": 158,
+        "missing": 158
+      }
+    },
+    "activePhotoCount": 17,
+    "additionsSha256": "1579d897c8965676cb2c76abe8f26289b34f31666bcbf01ba83af1734bb9fc83",
+    "revisionsSha256": "dd23a6b82a3d85acb91eb955964d2bc101851bf5adef715755dfd0acff37ab04",
+    "expansionSha256": "9220970f07b2bad6765b6f17a984430c281e877656fab0719c1a6fbcc067b0c8",
+    "legacyReviewSha256": "08b5cfee883f8f9cef5ebd2f13383ce52b46d2cec820deb9b0a80696f8fae8b2",
+    "active": 158,
+    "archived": 7,
+    "manufacturerListings": 143,
+    "legacyAvailabilityUnverified": 15,
+    "distinctActiveModels": 147,
+    "activeByFuel": {
+      "P": 95,
+      "H": 15,
+      "E": 48
+    },
+    "activeByOnRoadBand": {
+      "under-5": 2,
+      "5-10": 37,
+      "10-15": 34,
+      "15-20": 16,
+      "20-30": 15,
+      "30-50": 9,
+      "50-75": 20,
+      "75-100": 9,
+      "100-200": 8,
+      "200-plus": 8
+    },
+    "activeByBody": {
+      "Hatchback": 18,
+      "Sedan": 18,
+      "SUV": 92,
+      "MPV": 15,
+      "Coupe": 4,
+      "Wagon": 0,
+      "Convertible": 2,
+      "Crossover": 0,
+      "Pickup": 0,
+      "Unknown": 9
+    },
+    "sevenSeatCount": 25,
+    "activeBySeats": {
+      "2": 2,
+      "4": 7,
+      "5": 121,
+      "6": 3,
+      "7": 25,
+      "8": 0,
+      "9": 0
+    },
+    "officialEfficiencyMissing": 59,
+    "independentEfficiencyAvailable": 1,
+    "activeMildHybrids": 7,
+    "missingEvBatteryCapacity": 1,
+    "missingEfficiencyActive": 59,
+    "activeSafetyEvidence": 4,
+    "photoCount": 25,
+    "coveredVariants": 18,
+    "activePhotoCoverage": 16,
+    "missingApprovedPhotos": [
+      {
+        "id": "honda-elevate-sv-petrol-8aa677d5bee3",
+        "model": "Honda Elevate",
+        "variant": "SV petrol"
+      },
+      {
+        "id": "skoda-kushaq-top-1-0-tsi-9481ed5519cd",
+        "model": "Skoda Kushaq",
+        "variant": "Top 1.0 TSI"
+      },
+      {
+        "id": "toyota-fortuner-4x2-petrol-92e99b4e075f",
+        "model": "Toyota Fortuner",
+        "variant": "2.7 Petrol 4x2 AT"
+      },
+      {
+        "id": "bmw-2-series-gran-coupe-218i-m-sport-25fe019f8ad5",
+        "model": "BMW 2 Series Gran Coupe",
+        "variant": "218i M Sport"
+      },
+      {
+        "id": "bmw-x3-xdrive20-6b53846c8e42",
+        "model": "BMW X3",
+        "variant": "xDrive20 M Sport"
+      },
+      {
+        "id": "audi-a4-base-petrol-b85c78ce7042",
+        "model": "Audi A4",
+        "variant": "Base petrol"
+      },
+      {
+        "id": "bmw-x1-sdrive18i-m-sport-2b78be386251",
+        "model": "BMW X1",
+        "variant": "sDrive18i M Sport"
+      },
+      {
+        "id": "mercedes-benz-gla-200-dct-bcb7b7166fec",
+        "model": "Mercedes-Benz GLA",
+        "variant": "200 DCT"
+      },
+      {
+        "id": "skoda-kodiaq-rs-rs-b4a97e15e375",
+        "model": "Skoda Kodiaq RS",
+        "variant": "RS"
+      },
+      {
+        "id": "bmw-m340i-xdrive-be0c5d31a803",
+        "model": "BMW M340i",
+        "variant": "xDrive"
+      },
+      {
+        "id": "kia-sorento-hybrid-base-c6e527378f93",
+        "model": "Kia Sorento Hybrid",
+        "variant": "HTE 1.6 Turbo Hybrid 2WD 7S"
+      },
+      {
+        "id": "maruti-victoris-vxi-strong-hybrid-a0ee6e305a93",
+        "model": "Maruti Victoris",
+        "variant": "VXI Strong Hybrid"
+      },
+      {
+        "id": "honda-city-e-hev-zx-ade00c07d3c7",
+        "model": "Honda City e:HEV",
+        "variant": "ZX+"
+      },
+      {
+        "id": "maruti-invicto-strong-hybrid-fa17c20a1442",
+        "model": "Maruti Invicto",
+        "variant": "Strong hybrid"
+      },
+      {
+        "id": "lexus-es-350h-base-92c7a5bab873",
+        "model": "Lexus ES 350h",
+        "variant": "Base"
+      },
+      {
+        "id": "lexus-nx-350h-overtrail-8847e296f9d9",
+        "model": "Lexus NX 350h",
+        "variant": "Overtrail"
+      },
+      {
+        "id": "tata-tiago-ev-pure-plus-24-kwh-3fd42acc7576",
+        "model": "Tata Tiago EV",
+        "variant": "Pure Plus 24 kWh"
+      },
+      {
+        "id": "tata-punch-ev-40-kwh-fc51ed79dee3",
+        "model": "Tata Punch EV",
+        "variant": "40 kWh"
+      },
+      {
+        "id": "tata-curvv-ev-55-kwh-da7ec0967a35",
+        "model": "Tata Curvv EV",
+        "variant": "55 kWh"
+      },
+      {
+        "id": "byd-seal-dynamic-5cd3c90b927c",
+        "model": "BYD Seal",
+        "variant": "Dynamic"
+      },
+      {
+        "id": "byd-sealion-7-premium-317e8b4189ff",
+        "model": "BYD Sealion 7",
+        "variant": "Premium"
+      },
+      {
+        "id": "bmw-ix1-lwb-edrive20l-fbf4570a2cc9",
+        "model": "BMW iX1 LWB",
+        "variant": "eDrive20L M Sport"
+      },
+      {
+        "id": "volvo-ec40-78-kwh-222743e87635",
+        "model": "Volvo EC40",
+        "variant": "78 kWh"
+      },
+      {
+        "id": "kia-ev6-gt-line-2db82c9ca374",
+        "model": "Kia EV6",
+        "variant": "GT-Line AWD"
+      },
+      {
+        "id": "mg-m9-90-kwh-08e2b46f6a12",
+        "model": "MG M9",
+        "variant": "90 kWh"
+      },
+      {
+        "id": "bmw-i5-lwb-edrive-18efdb8c28f7",
+        "model": "BMW i5 LWB",
+        "variant": "eDrive35L M Sport"
+      },
+      {
+        "id": "mercedes-benz-glc-electric-94-kwh-2f512439d51d",
+        "model": "Mercedes-Benz GLC Electric",
+        "variant": "94 kWh"
+      },
+      {
+        "id": "maruti-wagon-r-lxi-1-0-mt-947db1ed66b5",
+        "model": "Maruti Wagon R",
+        "variant": "LXi 1.0 MT"
+      },
+      {
+        "id": "maruti-swift-lxi-mt-06c20464162c",
+        "model": "Maruti Swift",
+        "variant": "LXi MT"
+      },
+      {
+        "id": "hyundai-grand-i10-nios-era-1-2-petrol-mt-943c1215bd3f",
+        "model": "Hyundai Grand i10 Nios",
+        "variant": "Era 1.2 Petrol MT"
+      },
+      {
+        "id": "tata-tiago-smart-petrol-mt-343100272bae",
+        "model": "Tata Tiago",
+        "variant": "Smart Petrol MT"
+      },
+      {
+        "id": "tata-tiago-ev-smart-19-2-kwh-4a010a90fed1",
+        "model": "Tata Tiago EV",
+        "variant": "Smart 19.2 kWh"
+      },
+      {
+        "id": "maruti-grand-vitara-delta-strong-hybrid-d2ef2150d669",
+        "model": "Maruti Grand Vitara",
+        "variant": "Delta+ Strong Hybrid"
+      },
+      {
+        "id": "toyota-innova-hycross-gx-hybrid-7s-2328c910db55",
+        "model": "Toyota Innova HyCross",
+        "variant": "GX Hybrid 7S"
+      },
+      {
+        "id": "nissan-gravite-visia-mt-e812d63940f9",
+        "model": "Nissan Gravite",
+        "variant": "Visia MT"
+      },
+      {
+        "id": "nissan-magnite-visia-1-0-petrol-mt-2725fedc469c",
+        "model": "Nissan Magnite",
+        "variant": "Visia 1.0 Petrol MT"
+      },
+      {
+        "id": "renault-kwid-evolution-1-0-mt-fbf0393e8424",
+        "model": "Renault Kwid",
+        "variant": "Evolution 1.0 MT"
+      },
+      {
+        "id": "renault-kiger-authentic-1-0-na-mt-622d8ceace9f",
+        "model": "Renault Kiger",
+        "variant": "Authentic 1.0 NA MT"
+      },
+      {
+        "id": "hyundai-exter-hx-2-1-2-petrol-mt-c838f0270470",
+        "model": "Hyundai Exter",
+        "variant": "HX 2 1.2 Petrol MT"
+      },
+      {
+        "id": "tata-punch-smart-petrol-mt-ca81bc27cef7",
+        "model": "Tata Punch",
+        "variant": "Smart Petrol MT"
+      },
+      {
+        "id": "skoda-kylaq-classic-1-0-tsi-mt-b3df0f8ff8fc",
+        "model": "Skoda Kylaq",
+        "variant": "Classic 1.0 TSI MT"
+      },
+      {
+        "id": "toyota-glanza-e-petrol-mt-f89064553f06",
+        "model": "Toyota Glanza",
+        "variant": "E Petrol MT"
+      },
+      {
+        "id": "volkswagen-virtus-comfortline-1-0-tsi-mt-282877cde300",
+        "model": "Volkswagen Virtus",
+        "variant": "Comfortline 1.0 TSI MT"
+      },
+      {
+        "id": "honda-amaze-v-petrol-mt-4b17e4ffa8ab",
+        "model": "Honda Amaze",
+        "variant": "V Petrol MT"
+      },
+      {
+        "id": "honda-city-sv-petrol-mt-79d30e8e7a71",
+        "model": "Honda City",
+        "variant": "SV Petrol MT"
+      },
+      {
+        "id": "kia-sonet-hte-1-2-petrol-mt-ea54e2120e35",
+        "model": "Kia Sonet",
+        "variant": "HTE 1.2 Petrol MT"
+      },
+      {
+        "id": "mg-windsor-ev-excite-38-kwh-c9a94ce1c0b3",
+        "model": "MG Windsor EV",
+        "variant": "Excite 38 kWh"
+      },
+      {
+        "id": "mg-comet-ev-executive-17-3-kwh-3c13176ddf74",
+        "model": "MG Comet EV",
+        "variant": "Executive 17.3 kWh"
+      },
+      {
+        "id": "mg-zs-ev-executive-50-3-kwh-650ce205d655",
+        "model": "MG ZS EV",
+        "variant": "Executive 50.3 kWh"
+      },
+      {
+        "id": "hyundai-creta-electric-executive-42-kwh-7228f03a197c",
+        "model": "Hyundai Creta Electric",
+        "variant": "Executive 42 kWh"
+      },
+      {
+        "id": "mahindra-xev-9s-pack-one-above-59-kwh-7s-cad2fcdfebd1",
+        "model": "Mahindra XEV 9S",
+        "variant": "Pack One Above 59 kWh 7S"
+      },
+      {
+        "id": "honda-zr-v-e-hev-sport-strong-hybrid-a4677146bc07",
+        "model": "Honda ZR-V e:HEV",
+        "variant": "Sport Strong Hybrid"
+      },
+      {
+        "id": "toyota-urban-cruiser-ebella-e3-61-kwh-4ec6b4aa0128",
+        "model": "Toyota Urban Cruiser Ebella",
+        "variant": "E3 61 kWh"
+      },
+      {
+        "id": "byd-atto-3-dynamic-49-92-kwh-dac6bf62066a",
+        "model": "BYD Atto 3",
+        "variant": "Dynamic 49.92 kWh"
+      },
+      {
+        "id": "byd-emax-7-comfort-71-8-kwh-7s-a483e430d830",
+        "model": "BYD eMAX 7",
+        "variant": "Comfort 71.8 kWh 7S"
+      },
+      {
+        "id": "vinfast-vf-6-earth-59-6-kwh-1d3b3a86b7b0",
+        "model": "VinFast VF 6",
+        "variant": "Earth 59.6 kWh"
+      },
+      {
+        "id": "kia-syros-ev-htk-42-kwh-23d2d2f95ac1",
+        "model": "Kia Syros EV",
+        "variant": "HTK 42 kWh"
+      },
+      {
+        "id": "kia-carens-clavis-ev-htk-42-kwh-7s-1257ba22d20e",
+        "model": "Kia Carens Clavis EV",
+        "variant": "HTK+ 42 kWh 7S"
+      },
+      {
+        "id": "audi-q5-premium-plus-45-tfsi-71cb7ffa1c14",
+        "model": "Audi Q5",
+        "variant": "Premium Plus 45 TFSI"
+      },
+      {
+        "id": "audi-a6-premium-plus-45-tfsi-3f2ee85ec1c7",
+        "model": "Audi A6",
+        "variant": "Premium Plus 45 TFSI"
+      },
+      {
+        "id": "renault-duster-evolution-strong-hybrid-e-tech-160-172ff12652a5",
+        "model": "Renault Duster",
+        "variant": "Evolution Strong Hybrid E-Tech 160"
+      },
+      {
+        "id": "renault-duster-authentic-tce-100-mt-4668d9a31c51",
+        "model": "Renault Duster",
+        "variant": "Authentic TCe 100 MT"
+      },
+      {
+        "id": "nissan-tekton-visia-t160-mt-afe1638b3b1f",
+        "model": "Nissan Tekton",
+        "variant": "Visia T160 MT"
+      },
+      {
+        "id": "skoda-slavia-classic-1-0-tsi-mt-365b4b7d0fee",
+        "model": "Skoda Slavia",
+        "variant": "Classic 1.0 TSI MT"
+      },
+      {
+        "id": "volkswagen-taigun-comfortline-1-0-tsi-mt-967379ff83eb",
+        "model": "Volkswagen Taigun",
+        "variant": "Comfortline 1.0 TSI MT"
+      },
+      {
+        "id": "kia-carens-clavis-hte-1-5-petrol-mt-7s-7b6bbc30795b",
+        "model": "Kia Carens Clavis",
+        "variant": "HTE 1.5 Petrol MT 7S"
+      },
+      {
+        "id": "hyundai-i20-era-1-2-petrol-mt-924658b8293a",
+        "model": "Hyundai i20",
+        "variant": "Era 1.2 Petrol MT"
+      },
+      {
+        "id": "hyundai-aura-e-1-2-petrol-mt-3b54244b35f6",
+        "model": "Hyundai Aura",
+        "variant": "E 1.2 Petrol MT"
+      },
+      {
+        "id": "hyundai-venue-hx-2-1-2-petrol-mt-47d7c53545fd",
+        "model": "Hyundai Venue",
+        "variant": "HX 2 1.2 Petrol MT"
+      },
+      {
+        "id": "hyundai-alcazar-executive-1-5-turbo-petrol-mt-7s-c92ca3bf8ee9",
+        "model": "Hyundai Alcazar",
+        "variant": "Executive 1.5 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "maruti-baleno-sigma-petrol-mt-d5da788f72d0",
+        "model": "Maruti Baleno",
+        "variant": "Sigma Petrol MT"
+      },
+      {
+        "id": "tata-safari-smart-1-5-turbo-petrol-mt-7s-a8c7f03ded81",
+        "model": "Tata Safari",
+        "variant": "Smart 1.5 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "tata-harrier-smart-1-5-turbo-petrol-mt-b2973abd0341",
+        "model": "Tata Harrier",
+        "variant": "Smart 1.5 Turbo Petrol MT"
+      },
+      {
+        "id": "tata-altroz-smart-1-2-petrol-mt-2ae2ec8dfb1d",
+        "model": "Tata Altroz",
+        "variant": "Smart 1.2 Petrol MT"
+      },
+      {
+        "id": "tata-nexon-ev-creative-plus-30-kwh-b2d307b29650",
+        "model": "Tata Nexon EV",
+        "variant": "Creative Plus 30 kWh"
+      },
+      {
+        "id": "tata-harrier-ev-adventure-rwd-65-kwh-no-charger-a3bc6f5d4667",
+        "model": "Tata Harrier EV",
+        "variant": "Adventure RWD 65 kWh No Charger"
+      },
+      {
+        "id": "tata-tigor-ev-xe-26-kwh-0b2925df2709",
+        "model": "Tata Tigor EV",
+        "variant": "XE 26 kWh"
+      },
+      {
+        "id": "mahindra-xuv-3xo-ev-ax5-39-4-kwh-no-charger-1c7a0c829cc6",
+        "model": "Mahindra XUV 3XO EV",
+        "variant": "AX5 39.4 kWh No Charger"
+      },
+      {
+        "id": "mini-countryman-electric-e-essential-64-6-kwh-c63a51715860",
+        "model": "MINI Countryman Electric",
+        "variant": "E Essential 64.6 kWh"
+      },
+      {
+        "id": "volvo-ex30-rwd-ultra-p5-long-range-69-kwh-0aeb013fcf10",
+        "model": "Volvo EX30",
+        "variant": "RWD Ultra P5 Long Range 69 kWh"
+      },
+      {
+        "id": "vinfast-vf-7-earth-59-6-kwh-a5943747e822",
+        "model": "VinFast VF 7",
+        "variant": "Earth 59.6 kWh"
+      },
+      {
+        "id": "mg-hector-tomahawk-ev-excite-69-2-kwh-7s-78968de58d03",
+        "model": "MG Hector Tomahawk EV",
+        "variant": "Excite 69.2 kWh 7S"
+      },
+      {
+        "id": "hyundai-ioniq-5-rwd-84-kwh-5da9159a7710",
+        "model": "Hyundai Ioniq 5",
+        "variant": "RWD 84 kWh"
+      },
+      {
+        "id": "volkswagen-tayron-life-2-0-tsi-4motion-5s-97e54c5ae52f",
+        "model": "Volkswagen Tayron",
+        "variant": "Life 2.0 TSI 4MOTION 5S"
+      },
+      {
+        "id": "hyundai-verna-hx-2-1-5-mpi-petrol-mt-995cc9493174",
+        "model": "Hyundai Verna",
+        "variant": "HX 2 1.5 MPi Petrol MT"
+      },
+      {
+        "id": "mahindra-scorpio-n-z2-2wd-2-0-turbo-petrol-mt-7s-76ba7e0e2e20",
+        "model": "Mahindra Scorpio N",
+        "variant": "Z2 2WD 2.0 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "citroen-basalt-x-you-1-2-petrol-mt-1b816251cef3",
+        "model": "Citroën Basalt X",
+        "variant": "You 1.2 Petrol MT"
+      },
+      {
+        "id": "maruti-jimny-zeta-1-5-petrol-mt-9fe6d1034ddf",
+        "model": "Maruti Jimny",
+        "variant": "Zeta 1.5 Petrol MT"
+      },
+      {
+        "id": "skoda-kushaq-classic-1-0-tsi-petrol-mt-aa0cf6f4cd38",
+        "model": "Skoda Kushaq",
+        "variant": "Classic+ 1.0 TSI Petrol MT"
+      },
+      {
+        "id": "jeep-wrangler-unlimited-2-0-turbo-4wd-at-14ef6943962b",
+        "model": "Jeep Wrangler",
+        "variant": "Unlimited 2.0 Turbo 4WD AT"
+      },
+      {
+        "id": "jeep-grand-cherokee-limited-o-2-0-turbo-awd-at-9fb83bc6a5f5",
+        "model": "Jeep Grand Cherokee",
+        "variant": "Limited (O) 2.0 Turbo AWD AT"
+      },
+      {
+        "id": "mini-cooper-s-convertible-2-0-turbo-fwd-dct-ec4a1f46e778",
+        "model": "MINI Cooper S Convertible",
+        "variant": "2.0 Turbo FWD DCT"
+      },
+      {
+        "id": "mg-cyberster-gt-awd-77-kwh-dual-tone-c8bbed3ef7f8",
+        "model": "MG Cyberster",
+        "variant": "GT AWD 77 kWh Dual Tone"
+      },
+      {
+        "id": "tesla-model-y-premium-rear-wheel-drive-488882031353",
+        "model": "Tesla Model Y",
+        "variant": "Premium Rear-Wheel Drive"
+      },
+      {
+        "id": "mercedes-benz-eqs-suv-450-4matic-122-kwh-5s-dd9abf4a0bf0",
+        "model": "Mercedes-Benz EQS SUV",
+        "variant": "450 4MATIC 122 kWh 5S"
+      },
+      {
+        "id": "mercedes-benz-g-class-electric-g-580-4matic-eq-116-kwh-0dc6e95ed059",
+        "model": "Mercedes-Benz G-Class Electric",
+        "variant": "G 580 4MATIC EQ 116 kWh"
+      },
+      {
+        "id": "bmw-i7-50-xdrive-m-sport-112-5-kwh-ef0d1356954d",
+        "model": "BMW i7",
+        "variant": "50 xDrive M Sport 112.5 kWh"
+      },
+      {
+        "id": "bmw-m2-3-0-turbo-rwd-m-steptronic-d40d717fa034",
+        "model": "BMW M2",
+        "variant": "3.0 Turbo RWD M Steptronic"
+      },
+      {
+        "id": "porsche-macan-electric-rwd-standard-100-kwh-387490f91565",
+        "model": "Porsche Macan Electric",
+        "variant": "RWD Standard 100 kWh"
+      },
+      {
+        "id": "porsche-911-carrera-rwd-3-0-turbo-pdk-4-seats-8818f171a493",
+        "model": "Porsche 911",
+        "variant": "Carrera RWD 3.0 Turbo PDK (4 seats)"
+      },
+      {
+        "id": "lexus-lm-350h-vip-strong-hybrid-7s-69a110e81f36",
+        "model": "Lexus LM",
+        "variant": "350h VIP Strong Hybrid 7S"
+      },
+      {
+        "id": "maserati-grecale-trofeo-3-0-nettuno-v6-awd-4af382277a06",
+        "model": "Maserati Grecale",
+        "variant": "Trofeo 3.0 Nettuno V6 AWD"
+      },
+      {
+        "id": "maserati-granturismo-modena-3-0-nettuno-v6-awd-456f5e7d083b",
+        "model": "Maserati GranTurismo",
+        "variant": "Modena 3.0 Nettuno V6 AWD"
+      },
+      {
+        "id": "maruti-eeco-6-seater-standard-1-2-petrol-mt-7d69dd9cd45e",
+        "model": "Maruti Eeco",
+        "variant": "6 Seater Standard 1.2 Petrol MT"
+      },
+      {
+        "id": "hyundai-bayon-hx-2-1-5-mpi-petrol-mt-9ef74b486c8e",
+        "model": "Hyundai Bayon",
+        "variant": "HX 2 1.5 MPi Petrol MT"
+      },
+      {
+        "id": "kia-syros-hte-1-0-turbo-petrol-mt-6d9c8e58d778",
+        "model": "Kia Syros",
+        "variant": "HTE 1.0 Turbo Petrol MT"
+      },
+      {
+        "id": "maruti-brezza-lxi-1-5-mild-hybrid-petrol-mt-eceafcaefd10",
+        "model": "Maruti Brezza",
+        "variant": "LXi 1.5 Mild Hybrid Petrol MT"
+      },
+      {
+        "id": "toyota-urban-cruiser-taisor-e-1-2-petrol-mt-ecb3b2b0059c",
+        "model": "Toyota Urban Cruiser Taisor",
+        "variant": "E 1.2 Petrol MT"
+      },
+      {
+        "id": "tata-nexon-smart-1-2-turbo-petrol-mt-11be3aad549d",
+        "model": "Tata Nexon",
+        "variant": "Smart 1.2 Turbo Petrol MT"
+      },
+      {
+        "id": "tata-sierra-smart-1-5-petrol-mt-b3a1e9568422",
+        "model": "Tata Sierra",
+        "variant": "Smart+ 1.5 Petrol MT"
+      },
+      {
+        "id": "mahindra-xuv-7xo-ax-2wd-2-0-turbo-petrol-mt-7s-2c39b6f7a430",
+        "model": "Mahindra XUV 7XO",
+        "variant": "AX 2WD 2.0 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "mg-hector-style-1-5-turbo-petrol-mt-6eac61d006af",
+        "model": "MG Hector",
+        "variant": "Style 1.5 Turbo Petrol MT"
+      },
+      {
+        "id": "mg-astor-sprint-1-5-petrol-mt-ivory-a6c568ce87aa",
+        "model": "MG Astor",
+        "variant": "Sprint 1.5 Petrol MT Ivory"
+      },
+      {
+        "id": "hyundai-i20-n-line-n6-1-0-turbo-petrol-mt-b621b741494a",
+        "model": "Hyundai i20 N Line",
+        "variant": "N6 1.0 Turbo Petrol MT"
+      },
+      {
+        "id": "hyundai-venue-n-line-n6-1-0-turbo-petrol-dct-963eef353b84",
+        "model": "Hyundai Venue N Line",
+        "variant": "N6 1.0 Turbo Petrol DCT"
+      },
+      {
+        "id": "mahindra-thar-og-lxt-2-0-turbo-petrol-rwd-at-f0e700ca54c1",
+        "model": "Mahindra Thar OG",
+        "variant": "LXT 2.0 Turbo Petrol RWD AT"
+      },
+      {
+        "id": "citroen-c3-x-live-1-2-petrol-mt-4029e83aeb4e",
+        "model": "Citroën C3 X",
+        "variant": "Live 1.2 Petrol MT"
+      },
+      {
+        "id": "citroen-aircross-x-you-1-2-turbo-petrol-mt-7s-f94c1f15ba1a",
+        "model": "Citroën Aircross X",
+        "variant": "You 1.2 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "lexus-rx-500h-f-sport-direct4-strong-hybrid-27aebd547e34",
+        "model": "Lexus RX",
+        "variant": "500h F Sport+ Direct4 Strong Hybrid"
+      },
+      {
+        "id": "toyota-vellfire-hi-2-5-strong-hybrid-7s-162044ad7598",
+        "model": "Toyota Vellfire",
+        "variant": "Hi 2.5 Strong Hybrid 7S"
+      },
+      {
+        "id": "porsche-cayenne-electric-awd-standard-113-kwh-c0f60369ce4d",
+        "model": "Porsche Cayenne Electric",
+        "variant": "AWD Standard 113 kWh"
+      },
+      {
+        "id": "porsche-cayenne-3-0-v6-turbo-awd-tiptronic-24ab1051b919",
+        "model": "Porsche Cayenne",
+        "variant": "3.0 V6 Turbo AWD Tiptronic"
+      },
+      {
+        "id": "aston-martin-vantage-4-0-v8-twin-turbo-coupe-d3be7d139ba3",
+        "model": "Aston Martin Vantage",
+        "variant": "4.0 V8 Twin Turbo Coupe"
+      },
+      {
+        "id": "maserati-grecale-folgore-105-kwh-awd-f6be0a81f31e",
+        "model": "Maserati Grecale",
+        "variant": "Folgore 105 kWh AWD"
+      },
+      {
+        "id": "maruti-ertiga-lxi-1-5-mild-hybrid-petrol-mt-7s-2999ccfb4f95",
+        "model": "Maruti Ertiga",
+        "variant": "LXi 1.5 Mild Hybrid Petrol MT 7S"
+      },
+      {
+        "id": "maruti-xl6-zeta-1-5-mild-hybrid-petrol-mt-6s-05e5b4a06ece",
+        "model": "Maruti XL6",
+        "variant": "Zeta 1.5 Mild Hybrid Petrol MT 6S"
+      },
+      {
+        "id": "toyota-innova-hycross-gx-2-0-petrol-cvt-7s-8a51af5c9565",
+        "model": "Toyota Innova HyCross",
+        "variant": "GX 2.0 Petrol CVT 7S"
+      },
+      {
+        "id": "toyota-urban-cruiser-hyryder-s-neodrive-1-5-mild-hybrid-2wd-mt-06a080db0d8c",
+        "model": "Toyota Urban Cruiser Hyryder",
+        "variant": "S NeoDrive 1.5 Mild Hybrid 2WD MT"
+      },
+      {
+        "id": "maruti-victoris-lxi-1-5-mild-hybrid-2wd-petrol-mt-8ed373d6ad05",
+        "model": "Maruti Victoris",
+        "variant": "LXi 1.5 Mild Hybrid 2WD Petrol MT"
+      },
+      {
+        "id": "maruti-grand-vitara-sigma-1-5-mild-hybrid-2wd-petrol-mt-99fc6c6fe013",
+        "model": "Maruti Grand Vitara",
+        "variant": "Sigma 1.5 Mild Hybrid 2WD Petrol MT"
+      },
+      {
+        "id": "honda-amaze-2nd-gen-s-1-2-petrol-mt-31c89e2c0b87",
+        "model": "Honda Amaze 2nd Gen",
+        "variant": "S 1.2 Petrol MT"
+      },
+      {
+        "id": "tata-curvv-smart-x-1-2-turbo-petrol-mt-32ede6d8960e",
+        "model": "Tata Curvv",
+        "variant": "Smart X 1.2 Turbo Petrol MT"
+      },
+      {
+        "id": "tata-aeris-smart-1-2-petrol-mt-dd7bc34b278f",
+        "model": "Tata Aeris",
+        "variant": "Smart 1.2 Petrol MT"
+      },
+      {
+        "id": "tata-punch-ev-smart-30-kwh-e058532840be",
+        "model": "Tata Punch EV",
+        "variant": "Smart 30 kWh"
+      },
+      {
+        "id": "vinfast-vf-mpv-7-fwd-60-13-kwh-7s-0ef9716d018b",
+        "model": "VinFast VF MPV 7",
+        "variant": "FWD 60.13 kWh 7S"
+      },
+      {
+        "id": "nissan-magnite-n-connecta-1-0-turbo-petrol-cvt-fafb94d3b150",
+        "model": "Nissan Magnite",
+        "variant": "N-Connecta 1.0 Turbo Petrol CVT"
+      },
+      {
+        "id": "mg-hector-plus-sharp-pro-1-5-turbo-petrol-mt-7s-85c54c012864",
+        "model": "MG Hector Plus",
+        "variant": "Sharp Pro 1.5 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "citroen-ec3-x-live-29-2-kwh-battery-included-11e4d4f1e021",
+        "model": "Citroën eC3 X",
+        "variant": "Live 29.2 kWh Battery Included"
+      },
+      {
+        "id": "tata-sierra-ev-pure-rwd-63-kwh-no-charger-a2c5f42aeeae",
+        "model": "Tata Sierra EV",
+        "variant": "Pure RWD 63 kWh No Charger"
+      },
+      {
+        "id": "audi-q3-nova-2-0-tfsi-quattro-f9a56d8cb105",
+        "model": "Audi Q3",
+        "variant": "Nova 2.0 TFSI quattro"
+      },
+      {
+        "id": "skoda-kodiaq-lounge-2-0-tsi-4x4-dsg-d41970e5386c",
+        "model": "Skoda Kodiaq",
+        "variant": "Lounge 2.0 TSI 4x4 DSG"
+      },
+      {
+        "id": "skoda-kodiaq-sportline-2-0-tsi-4x4-dsg-bce2876745af",
+        "model": "Skoda Kodiaq",
+        "variant": "Sportline 2.0 TSI 4x4 DSG"
+      }
+    ]
+  }
+}

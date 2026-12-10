@@ -1,0 +1,30 @@
+[
+  {
+    "term": "Ex-showroom price",
+    "meaning": "The car’s price at the dealer."
+  },
+  {
+    "term": "On-road price",
+    "meaning": "Ex-showroom plus registration, road tax and insurance; what you actually pay."
+  },
+  {
+    "term": "ARAI mileage or range",
+    "meaning": "Official lab-test figure from the Automotive Research Association of India; real driving usually gives less."
+  },
+  {
+    "term": "kWh",
+    "meaning": "Unit of electricity; a bigger battery in kWh gives more range."
+  },
+  {
+    "term": "Tailpipe emissions",
+    "meaning": "What comes out of the exhaust; EVs have none, but battery and electricity production still create CO₂."
+  },
+  {
+    "term": "Strong hybrid",
+    "meaning": "Petrol engine plus electric motor and a self-charging battery; can move on electric power alone at low speed."
+  },
+  {
+    "term": "Mild hybrid",
+    "meaning": "Small electric assist to the engine; cannot drive on electric power alone (e.g. Volvo XC40 B4)."
+  }
+]

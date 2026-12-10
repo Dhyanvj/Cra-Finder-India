@@ -1,0 +1,12 @@
+{
+  "version": "workbook-2425f2b9eb8d",
+  "petrolPrice": 102.15,
+  "homeTariff": 4.2,
+  "petrolCo2KgPerL": 2.31,
+  "gridCo2KgPerKwh": 0.72,
+  "onRoadFactorPH": 1.17,
+  "onRoadFactorEV": 1.1,
+  "realSharePH": 0.6,
+  "realShareEV": 0.75,
+  "publicTariff": 18
+}

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "xev-9e-front",
+    "path": "/images/v2-xev-9e-front.webp",
+    "alt": "Red Mahindra XEV 9e viewed from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Mahindra XEV 9e",
+    "year": null,
+    "variant": null,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_XEV_9E.jpg&oldid=1299033111",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Cppfront · CC0 1.0 Universal · resized · model-level exterior",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v2-xev-9e-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-xev-9e-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "xev-9e-side",
+    "path": "/images/v2-xev-9e-side.webp",
+    "alt": "White Mahindra XEV 9e side profile on display in Bengaluru",
+    "angle": "Side",
+    "model": "Mahindra XEV 9e",
+    "year": null,
+    "variant": null,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_101.jpg&oldid=1091988611",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Gpkp · CC BY-SA 4.0 · resized · model-level exterior",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v2-xev-9e-side-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-xev-9e-side-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "xev-9e-dashboard",
+    "path": "/images/v2-xev-9e-dashboard.webp",
+    "alt": "Steering wheel and dashboard of a Mahindra XEV 9e exhibit",
+    "angle": "Dashboard",
+    "model": "Mahindra XEV 9e",
+    "year": null,
+    "variant": null,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_119.jpg&oldid=1110988454",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Gpkp · CC BY-SA 4.0 · resized · display vehicle, interior may vary by trim",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v2-xev-9e-dashboard-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-xev-9e-dashboard-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "xev-9e-cabin",
+    "path": "/images/v2-xev-9e-cabin.webp",
+    "alt": "Front seat and dashboard seen through an open Mahindra XEV 9e door",
+    "angle": "Cabin",
+    "model": "Mahindra XEV 9e",
+    "year": null,
+    "variant": null,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_15.jpg&oldid=1284814600",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Gpkp · CC BY-SA 4.0 · resized · display vehicle, interior may vary by trim",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v2-xev-9e-cabin-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-xev-9e-cabin-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "punch-ev-front",
+    "path": "/images/v2-punch-ev-front.webp",
+    "alt": "White Tata Punch EV seen from the front at the 2025 Bengaluru International Auto Show",
+    "angle": "Front",
+    "model": "Tata Punch EV",
+    "year": null,
+    "variant": null,
+    "historical": true,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_107.jpg&oldid=1219921377",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Gpkp · CC BY-SA 4.0 · resized · 2025 exhibit showing earlier styling, before the 40 kWh trim",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 964,
+    "responsive": [
+      {
+        "path": "/images/v2-punch-ev-front-640.webp",
+        "width": 640
+      }
+    ]
+  },
+  {
+    "id": "punch-ev-charging",
+    "path": "/images/v2-punch-ev-charging.webp",
+    "alt": "White Tata Punch EV parked at a public charging station in 2024",
+    "angle": "Charging",
+    "model": "Tata Punch EV",
+    "year": null,
+    "variant": null,
+    "historical": true,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Tata_punch.ev.jpg&oldid=1279918655",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "VideshiBhaktNRI · CC0 1.0 Universal · resized · 2024 photo showing earlier styling, before the 40 kWh trim",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v2-punch-ev-charging-640.webp",
+        "width": 640
+      }
+    ]
+  },
+  {
+    "id": "creta-front",
+    "path": "/images/v2-creta-front.webp",
+    "alt": "White 2024 Hyundai Creta SX(O) seen from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Creta",
+    "year": 2024,
+    "variant": "1.5 MPi SX(O)",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png&oldid=1206924852",
+    "permission": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "CARS WORLD Kannada · CC BY 3.0 · resized · Indian-market SX(O) trim shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 768,
+    "responsive": [
+      {
+        "path": "/images/v2-creta-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-creta-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "elevate-front",
+    "path": "/images/v2-elevate-front.webp",
+    "alt": "Dark Honda Elevate VX seen from the front and side at an Indian dealership",
+    "angle": "Front three-quarter",
+    "model": "Honda Elevate",
+    "year": 2023,
+    "variant": "VX",
+    "historical": true,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2023_Honda_Elevate_VX_(India)_front_view.jpg&oldid=1250808489",
+    "permission": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Hulchul TV · CC BY 3.0 · resized · Indian-market VX trim shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1276,
+    "height": 718,
+    "responsive": [
+      {
+        "path": "/images/v2-elevate-front-640.webp",
+        "width": 640
+      }
+    ]
+  },
+  {
+    "id": "elevate-expo",
+    "path": "/images/v2-elevate-expo.webp",
+    "alt": "Honda Elevate ADV on display at the 2025 Bengaluru International Auto Show",
+    "angle": "Front three-quarter",
+    "model": "Honda Elevate",
+    "year": null,
+    "variant": "ADV",
+    "historical": true,
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_69.jpg&oldid=1252225025",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Gpkp · CC BY-SA 4.0 · resized · Indian-market ADV edition shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 964,
+    "responsive": [
+      {
+        "path": "/images/v2-elevate-expo-640.webp",
+        "width": 640
+      }
+    ]
+  },
+  {
+    "id": "dzire-front",
+    "path": "/images/v2-dzire-front.webp",
+    "alt": "Maruti Suzuki Dzire ZXI+ seen from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Maruti Dzire",
+    "year": 2024,
+    "variant": "ZXI+",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Suzuki_Dzire_2024_ZXI%2B.jpg&oldid=1202349137",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Sant1207ug · CC BY-SA 4.0 · resized · Indian-market ZXI+ trim shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 715,
+    "responsive": [
+      {
+        "path": "/images/v2-dzire-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-dzire-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "camry-front",
+    "path": "/images/v2-camry-front.webp",
+    "alt": "White Toyota Camry Hybrid 2.5 V HEV at a Philippine dealership",
+    "angle": "Front three-quarter",
+    "model": "Toyota Camry",
+    "year": 2025,
+    "variant": "2.5 V HEV",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Toyota_Camry_2.5_V_HEV_Hybrid_2025_(1).jpg&oldid=1238140017",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Captainmorlypogi1959 · CC0 1.0 Universal · resized · Philippines-market exterior shown, Indian trim details may vary",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 956,
+    "responsive": [
+      {
+        "path": "/images/v2-camry-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-camry-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "camry-rear",
+    "path": "/images/v2-camry-rear.webp",
+    "alt": "Silver Toyota Camry Hybrid seen from the rear and side at Malaysia Autoshow",
+    "angle": "Rear three-quarter",
+    "model": "Toyota Camry",
+    "year": 2025,
+    "variant": "2.5 HEV",
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2025_Toyota_Camry_(XV80)_2.5_HEV_(Rear).jpg&oldid=1304190740",
+    "permission": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Hdbdp4 · CC BY 4.0 · resized · Malaysia-market exterior shown, Indian trim details may vary",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 853,
+    "responsive": [
+      {
+        "path": "/images/v2-camry-rear-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v2-camry-rear-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-alto-front",
+    "path": "/images/v3-alto-front.webp",
+    "alt": "Silver third-generation Maruti Suzuki Alto K10 on display",
+    "angle": "Front",
+    "model": "Maruti Alto K10",
+    "year": 2022,
+    "variant": null,
+    "variantIds": [
+      "maruti-alto-k10-std-o-mt-6a581e672f7d"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Maruti_Suzuki_Alto_K10_-_front.jpg&oldid=1213538496",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Vis M · CC BY-SA 4.0 · resized · Indian third-generation exterior, pictured trim unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v3-alto-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-alto-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-celerio-front",
+    "path": "/images/v3-celerio-front.webp",
+    "alt": "Blue second-generation Maruti Suzuki Celerio seen from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Maruti Celerio",
+    "year": 2021,
+    "variant": "ZXi",
+    "variantIds": [
+      "maruti-celerio-lxi-mt-dd9ff4b971b5"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2021_Maruti_Suzuki_Celerio_ZXi_(India)_front_view_01.png&oldid=999875150",
+    "permission": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Exhibit Magazine · CC BY 3.0 · resized · Indian ZXi trim shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 768,
+    "responsive": [
+      {
+        "path": "/images/v3-celerio-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-celerio-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-fronx-front",
+    "path": "/images/v3-fronx-front.webp",
+    "alt": "White Maruti Suzuki Fronx photographed from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Maruti Fronx",
+    "year": 2023,
+    "variant": "1.2 Delta+",
+    "variantIds": [
+      "maruti-fronx-sigma-1-2-petrol-mt-75dd4df190db"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2023_Suzuki_Fronx_1.2_Delta%2B_(India)_front_view.png&oldid=1000084492",
+    "permission": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "HARSHIT 0008 · CC BY 3.0 · resized · Indian petrol Delta+ trim shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 768,
+    "responsive": [
+      {
+        "path": "/images/v3-fronx-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-fronx-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-hyryder-front",
+    "path": "/images/v3-hyryder-front.webp",
+    "alt": "White Toyota Urban Cruiser Hyryder strong hybrid photographed in Goa",
+    "angle": "Front three-quarter",
+    "model": "Toyota Urban Cruiser Hyryder",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-urban-cruiser-hyryder-s-strong-hybrid-e-drive-0f46b7d16bd4"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Toyota_Urban_Cruiser_Hyryder_strong_hybrid.jpg&oldid=981177006",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Tannerdhi · CC BY-SA 4.0 · prior crop by Alex Neman · resized · Indian strong hybrid exterior, pictured trim unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 757,
+    "responsive": [
+      {
+        "path": "/images/v3-hyryder-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-hyryder-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-s-presso-front",
+    "path": "/images/v3-s-presso-front.webp",
+    "alt": "Blue Maruti Suzuki S-Presso seen from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Maruti S-Presso",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-s-presso-std-o-mt-4d9e61420e4f"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Maruti_s_presso.jpg&oldid=1200825195",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Kasyap · CC0 1.0 Universal · resized · Indian exterior, pictured trim unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 960,
+    "responsive": [
+      {
+        "path": "/images/v3-s-presso-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-s-presso-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-thar-roxx-dirt",
+    "path": "/images/v3-thar-roxx-dirt.webp",
+    "alt": "White five-door Mahindra Thar Roxx on a dirt track",
+    "angle": "Front three-quarter",
+    "model": "Mahindra Thar Roxx",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-thar-roxx-top-81094c6f02d2"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_Thar_ROXX_on_dirt.jpg&oldid=1237308522",
+    "permission": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "The Drivers Hub · CC BY 4.0 · resized · Indian five-door model shown, pictured trim and powertrain unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 720,
+    "responsive": [
+      {
+        "path": "/images/v3-thar-roxx-dirt-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-thar-roxx-dirt-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-xuv-3xo-front",
+    "path": "/images/v3-xuv-3xo-front.webp",
+    "alt": "White Mahindra XUV 3XO parked outdoors, seen from the front",
+    "angle": "Front",
+    "model": "Mahindra XUV 3XO",
+    "year": 2025,
+    "variant": null,
+    "variantIds": [
+      "mahindra-xuv-3xo-mx1-turbo-petrol-mt-388259a6939d"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_XUV_3XO_2025.jpg&oldid=1142097311",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Sreedit · CC0 1.0 Universal · resized · 3XO combustion model shown, pictured trim unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 977,
+    "responsive": [
+      {
+        "path": "/images/v3-xuv-3xo-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-xuv-3xo-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-ev-vitara-front",
+    "path": "/images/v3-ev-vitara-front.webp",
+    "alt": "Grey Suzuki e Vitara Z 4WD exhibit seen from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Maruti e Vitara",
+    "year": null,
+    "variant": "Z 4WD",
+    "variantIds": [
+      "maruti-e-vitara-delta-49-kwh-8cf4b1b1dda8"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Suzuki_e_Vitara_Z_4WD.jpg&oldid=1165154824",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "TTTNIS · CC0 1.0 Universal · resized · Japan-market Z 4WD exterior shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 751,
+    "responsive": [
+      {
+        "path": "/images/v3-ev-vitara-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-ev-vitara-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-triber-rear",
+    "path": "/images/v3-triber-rear.webp",
+    "alt": "Red facelifted Renault Triber seen from the rear and side at the Bengaluru International Auto Show",
+    "angle": "Rear three-quarter",
+    "model": "Renault Triber",
+    "year": 2025,
+    "variant": null,
+    "variantIds": [
+      "renault-triber-authentic-1-0-mt-47ecf7d65619"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_32.jpg&oldid=1286978610",
+    "permission": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Gpkp · CC BY-SA 4.0 · resized · Indian 2025 facelift display car, pictured trim unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 964,
+    "responsive": [
+      {
+        "path": "/images/v3-triber-rear-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-triber-rear-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-be6-front",
+    "path": "/images/v3-be6-front.webp",
+    "alt": "Orange Mahindra BE 6 shown from the front and side",
+    "angle": "Front three-quarter",
+    "model": "Mahindra BE 6",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-be-6-pack-three-79-kwh-a053242d6785"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_BE6_pic_1_(cropped).jpg&oldid=1298854712",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Cppfront · CC0 1.0 Universal · prior crop by TKOIII · resized · Original Indian BE 6 exterior, pictured trim unspecified",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1280,
+    "height": 864,
+    "responsive": [
+      {
+        "path": "/images/v3-be6-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-be6-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-cla-c174",
+    "path": "/images/v3-cla-c174.webp",
+    "alt": "Blue Mercedes-Benz CLA 250+ Electric displayed at the 2026 New York International Auto Show",
+    "angle": "Front three-quarter",
+    "model": "Mercedes-Benz CLA Electric",
+    "year": 2026,
+    "variant": "250+ with EQ Technology",
+    "variantIds": [
+      "mercedes-benz-cla-electric-200-58-kwh-73305bd230db"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2026)_(55212233029).jpg&oldid=1299003229",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Charles from Port Chester, New York · CC0 1.0 Universal · resized · Same-generation C174 electric body, US-market 250+ shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1024,
+    "height": 661,
+    "responsive": [
+      {
+        "path": "/images/v3-cla-c174-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-cla-c174-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-kia-ev9-front",
+    "path": "/images/v3-kia-ev9-front.webp",
+    "alt": "Ocean Blue Kia EV9 GT-Line AWD with its driver door open at the New York International Auto Show",
+    "angle": "Front three-quarter",
+    "model": "Kia EV9",
+    "year": 2024,
+    "variant": "GT-Line AWD",
+    "variantIds": [
+      "kia-ev9-gt-line-awd-99-8-kwh-6s-7aa027f4f233"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Kia_EV9_GT-Line_AWD_(2024)_(53625020089).jpg&oldid=1306228564",
+    "permission": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Charles from Port Chester, New York · CC BY 2.0 · resized · Same-generation GT-Line AWD, US-market vehicle shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1024,
+    "height": 768,
+    "responsive": [
+      {
+        "path": "/images/v3-kia-ev9-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-kia-ev9-front-768.webp",
+        "width": 768
+      }
+    ]
+  },
+  {
+    "id": "v3-seltos-us-front",
+    "path": "/images/v3-seltos-us-front.webp",
+    "alt": "Two-tone Kia Seltos X-Line in side profile at the 2026 New York International Auto Show",
+    "angle": "Side profile",
+    "model": "Kia Seltos",
+    "year": 2026,
+    "variant": "X-Line",
+    "variantIds": [
+      "kia-seltos-hte-1-5-petrol-mt-bafa383df1ef"
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Kia_Seltos_X-Line_(2026)_(55210679165).jpg&oldid=1298549935",
+    "permission": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Charles from Port Chester, New York · CC0 1.0 Universal · resized · Second-generation exterior, US-market X-Line trim shown",
+    "date": "2026-12-09",
+    "illustrative": true,
+    "width": 1024,
+    "height": 686,
+    "responsive": [
+      {
+        "path": "/images/v3-seltos-us-front-640.webp",
+        "width": 640
+      },
+      {
+        "path": "/images/v3-seltos-us-front-768.webp",
+        "width": 768
+      }
+    ]
+  }
+]

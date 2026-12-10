@@ -1,0 +1,91 @@
+.showroom {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  background: #14221d;
+  color: #f1f6ee;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-block: clamp(55px, 7vw, 95px);
+}
+.copy {
+  padding: clamp(23px, 6vw, 76px);
+  display: grid;
+  align-content: center;
+  gap: 12px;
+}
+.copy :global(.kicker) {
+  color: #bbecad;
+  margin: 0;
+}
+.copy h2 {
+  font-size: clamp(2rem, 4.5vw, 4.2rem);
+}
+.copy p {
+  color: #d1ded4;
+  max-width: 37ch;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+.stage {
+  min-height: 380px;
+  position: relative;
+  background: #13231f url("/art/concept-drive-mobile.webp") center/cover
+    no-repeat;
+}
+.stage::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #14221d80, transparent 52%);
+  content: "";
+  pointer-events: none;
+}
+.label,
+.sceneStatus {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  border-radius: 5px;
+  color: #eef7ed;
+  background: #16231df2;
+  padding: 5px 9px;
+  font-size: 0.84rem;
+}
+.canvasWrap,
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+.canvas {
+  cursor: grab;
+}
+.canvas:active {
+  cursor: grabbing;
+}
+.viewButtons {
+  position: absolute;
+  display: flex;
+  gap: 6px;
+  left: 10px;
+  bottom: 10px;
+  flex-wrap: wrap;
+}
+.viewButtons button {
+  min-height: 44px;
+  font-size: 0.84rem;
+  padding: 7px 12px;
+}
+@media (max-width: 770px) {
+  .showroom {
+    grid-template-columns: 1fr;
+  }
+  .stage {
+    min-height: 285px;
+  }
+}
+.canvas canvas {
+  touch-action: pan-y !important;
+}

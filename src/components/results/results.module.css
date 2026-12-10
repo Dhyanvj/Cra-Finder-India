@@ -1,0 +1,300 @@
+.results {
+  margin-top: 38px;
+}
+.results h2 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+.winner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(20px, 4vw, 32px);
+  color: #fff;
+  background: #103b2c;
+  border-radius: 12px;
+  margin: 15px 0 20px;
+}
+.winnerLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffc04d;
+  font-weight: 700;
+}
+.winner h3 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 5px 0;
+}
+.winner p {
+  color: #e0eee5;
+  max-width: 66ch;
+}
+.winner button {
+  color: #fff;
+  border-color: #a3b8ad;
+  background: transparent;
+  flex-shrink: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--fuel);
+  border-radius: 12px;
+  padding: clamp(15px, 2vw, 21px);
+  overflow-wrap: anywhere;
+}
+.card[data-winner="true"] {
+  box-shadow: 0 0 0 1px var(--focus);
+}
+.cardHead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.tag {
+  background: var(--fuel-surface);
+  color: var(--fuel);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-weight: 700;
+}
+.score {
+  color: var(--fuel);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.card h3 {
+  font-size: 1.95rem;
+  margin-top: 8px;
+}
+.variant {
+  color: var(--muted);
+  min-height: 25px;
+}
+.image {
+  margin: 12px 0;
+}
+.image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--subtle);
+}
+.image figcaption {
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin-top: 3px;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 13px;
+  margin: 10px 0;
+}
+.metrics > div {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+.metrics dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.metrics dd {
+  margin: 1px 0;
+  font-weight: 700;
+}
+.metricSelected dd {
+  color: var(--fuel);
+}
+.fit {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 13px;
+}
+.notes {
+  margin: 8px 0;
+  padding-left: 19px;
+}
+.notes li + li {
+  margin-top: 5px;
+}
+.details {
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.details summary {
+  padding: 10px 0;
+  min-height: 44px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.details p,
+.details li {
+  color: var(--muted);
+}
+.details ul {
+  margin: 6px 0 12px;
+  padding-left: 19px;
+}
+.scoreRows {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+.scoreRows th,
+.scoreRows td {
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  padding: 7px 3px;
+  vertical-align: top;
+}
+.scoreRows thead th {
+  color: var(--muted);
+  font-weight: 600;
+}
+.costBar {
+  width: 100%;
+  height: 10px;
+  accent-color: var(--fuel);
+}
+.empty,
+.breakEven {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  padding: 18px;
+}
+.empty {
+  margin-top: 13px;
+}
+.card .empty {
+  margin-top: 0;
+}
+.empty p,
+.breakEven p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+.breakEven {
+  margin-top: 18px;
+}
+.breakEven h3 {
+  font-size: 1.8rem;
+}
+.notice {
+  color: var(--muted);
+  margin: 14px 0 0;
+}
+@media (max-width: 950px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .winner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.winner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  background: #15251d;
+  gap: clamp(14px, 3vw, 28px);
+  padding: clamp(13px, 3vw, 29px);
+  align-items: center;
+}
+.winnerLabel {
+  color: #cef373;
+}
+.winner button {
+  color: var(--ink);
+  background: var(--card);
+}
+.matchCopy p {
+  margin-top: 5px;
+}
+.winner .matchScore {
+  color: #e3fca9;
+  font: 700 clamp(1.85rem, 4vw, 3rem)/1.2 var(--heading);
+  margin-block: 9px;
+}
+.matchScore small {
+  font-size: 0.48em;
+}
+.matchActions,
+.links {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.links button {
+  min-height: 44px;
+  font-size: 0.84rem;
+  padding: 7px 10px;
+}
+.charts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 17px;
+}
+.chart {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  padding: 12px 13px;
+  margin-top: 10px;
+}
+.chart figcaption {
+  font-weight: 850;
+}
+.chart ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+.chart li {
+  padding-block: 4px;
+  font-size: 0.88rem;
+}
+.chart li div {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.chart meter {
+  display: block;
+  width: 100%;
+  height: 12px;
+  accent-color: var(--green-text);
+}
+.breakEven .chart {
+  max-width: 520px;
+}
+@media (max-width: 820px) {
+  .winner {
+    grid-template-columns: 1fr;
+  }
+  .charts {
+    grid-template-columns: 1fr;
+  }
+}

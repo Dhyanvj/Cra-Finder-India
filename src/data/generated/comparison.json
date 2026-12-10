@@ -1,0 +1,62 @@
+[
+  {
+    "factor": "Purchase price",
+    "P": "Lowest (Dzire about ₹6.3–9.4 lakh)",
+    "H": "Higher (Victoris ₹16.43 lakh)",
+    "E": "Highest for the size (Tiago EV about ₹7–10 lakh)"
+  },
+  {
+    "factor": "Running cost per km",
+    "P": "About ₹4 official, ₹7 real-world",
+    "H": "About ₹3.6 official, ₹5–7 real-world",
+    "E": "About ₹0.40–0.50 at home"
+  },
+  {
+    "factor": "Official efficiency",
+    "P": "About 25.7 kmpl",
+    "H": "28.65 kmpl",
+    "E": "226–285 km per charge"
+  },
+  {
+    "factor": "Real-world efficiency",
+    "P": "Often far below claim (Dzire about 14 kmpl)",
+    "H": "Below claim, more so on highways",
+    "E": "Often 20–25% below claim"
+  },
+  {
+    "factor": "Refuelling",
+    "P": "About 5 minutes",
+    "H": "About 5 minutes",
+    "E": "20–80% in about 26 min fast, or overnight at home"
+  },
+  {
+    "factor": "Performance feel",
+    "P": "Engine noise, gear shifts",
+    "H": "Smooth in city, motor helps pull away",
+    "E": "Instant pickup, quiet"
+  },
+  {
+    "factor": "Maintenance",
+    "P": "Regular servicing and oil changes",
+    "H": "Most complex",
+    "E": "Fewest moving parts"
+  },
+  {
+    "factor": "CO₂ per km (our estimate)",
+    "P": "About 90–165 g",
+    "H": "About 80–160 g",
+    "E": "About 80 g from the grid, 0 from the tailpipe"
+  },
+  {
+    "factor": "Long trips",
+    "P": "Easy",
+    "H": "Easy",
+    "E": "Needs charger planning"
+  },
+  {
+    "factor": "Best for",
+    "P": "Low daily distance, tight budget, rural roads",
+    "H": "Mixed city and highway, no charging access",
+    "E": "City driving, 30+ km a day, home parking"
+  }
+]

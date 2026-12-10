@@ -1,0 +1,153 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(530px, 50vw, 720px);
+  background: #141d1a;
+  color: #f6f9f3;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+.picture,
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+}
+.shade {
+  background:
+    linear-gradient(
+      90deg,
+      #101613fa 0%,
+      #111814dd 26%,
+      #11181450 56%,
+      transparent 79%
+    ),
+    linear-gradient(0deg, #111713ed, transparent 28%);
+}
+.inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding-block: 62px 92px;
+}
+.copy {
+  max-width: 610px;
+}
+.eyebrow {
+  color: #d8edcc;
+  font-size: 0.82rem;
+  letter-spacing: 0.115em;
+  text-transform: uppercase;
+  font-weight: 850;
+}
+.copy h1 {
+  margin-top: 16px;
+  font-size: clamp(4.25rem, 8.2vw, 8.3rem);
+  line-height: 0.91;
+  letter-spacing: -0.082em;
+  text-wrap: balance;
+}
+.copy h1 span {
+  display: block;
+  color: #cef373;
+}
+.lede {
+  color: #edf4ec;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  max-width: 36ch;
+  margin-block: 21px;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.actions a {
+  min-height: 51px;
+  padding-inline: 20px;
+}
+.secondary {
+  color: #f4f8f1;
+  border-color: #a0aea3;
+  background: #1c2824bb;
+}
+.secondary:hover {
+  background: #35443d;
+}
+.bottom {
+  position: absolute;
+  bottom: 20px;
+  inset-inline: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 23px;
+  padding-block: 12px 3px;
+  border-top: 1px solid #b7c5b870;
+  font-size: 0.86rem;
+  font-weight: 750;
+  color: #e6f2e7;
+}
+.bottom span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.bottom .artLabel {
+  margin-left: auto;
+  font-weight: 500;
+  color: #d0dbd1;
+}
+@media (max-width: 720px) {
+  .hero {
+    min-height: 590px;
+  }
+  .picture img {
+    width: 100%;
+    height: 62%;
+    position: absolute;
+    bottom: 30px;
+    object-position: center 60%;
+  }
+  .shade {
+    background: linear-gradient(
+      180deg,
+      #121b17 2%,
+      #121b17 33%,
+      #141d1a40 53%,
+      transparent 72%,
+      #131b17 98%
+    );
+  }
+  .inner {
+    justify-content: start;
+    padding-block: 34px 100px;
+  }
+  .copy h1 {
+    font-size: clamp(3.25rem, 11vw, 5.8rem);
+    letter-spacing: -0.066em;
+    max-width: 12ch;
+  }
+  .copy h1 span {
+    display: inline;
+  }
+  .lede {
+    margin-block: 12px 17px;
+  }
+  .bottom {
+    bottom: 12px;
+    gap: 5px 13px;
+    font-size: 0.81rem;
+  }
+  .bottom .artLabel {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,231 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.type {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--fuel);
+  border-radius: 12px;
+  padding: clamp(17px, 2.6vw, 29px);
+}
+.typeIcon {
+  display: inline-grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 9px;
+  color: var(--fuel);
+  background: var(--fuel-surface);
+  margin-bottom: 14px;
+}
+.type h3 {
+  font-size: 2rem;
+}
+.type p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+.type h4 {
+  font: inherit;
+  font-weight: 700;
+  margin: 16px 0 3px;
+}
+.type ul {
+  padding-left: 19px;
+  margin: 0;
+}
+.type li {
+  margin: 4px 0;
+}
+.type li::marker {
+  color: var(--fuel);
+}
+.glossary {
+  margin-top: 24px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+.glossary summary {
+  min-height: 55px;
+  padding: 14px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.glossary dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 32px;
+  padding: 16px 18px 22px;
+  border-top: 1px solid var(--line);
+}
+.glossary dt {
+  font-weight: 700;
+}
+.glossary dd {
+  color: var(--muted);
+  margin: 3px 0 0;
+}
+.tableFrame {
+  overflow: auto;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 660px;
+  table-layout: fixed;
+}
+.table th,
+.table td {
+  vertical-align: top;
+  text-align: left;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.table thead th {
+  background: var(--sign);
+  color: white;
+  font-family: var(--heading);
+  font-size: 1.2rem;
+}
+.table thead th:first-child {
+  width: 20%;
+}
+.table tbody th {
+  background: var(--subtle);
+  font-weight: 600;
+}
+.table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.tableHints {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+.scrollHint {
+  display: none;
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin-bottom: 7px;
+}
+.compareAction {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: var(--subtle);
+  border: 1px solid var(--line);
+}
+.compareAction p {
+  font-weight: 600;
+}
+@media (max-width: 760px) {
+  .cards,
+  .glossary dl {
+    grid-template-columns: 1fr;
+  }
+  .scrollHint {
+    display: block;
+  }
+}
+@media (max-width: 480px) {
+  .compareAction {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  list-style: none;
+  margin: 14px 0;
+  padding: 0 0 9px;
+  border-bottom: 2px dashed var(--fuel);
+  position: relative;
+}
+.flow li {
+  display: grid;
+  place-items: center;
+  min-height: 46px;
+  flex: 1;
+  margin: 0;
+  padding: 4px 5px;
+  text-align: center;
+  border-radius: 6px;
+  background: var(--fuel-surface);
+  color: var(--fuel);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.flow::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 8px;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--fuel);
+}
+.type details {
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.type summary {
+  font-size: 0.9rem;
+  font-weight: 800;
+  min-height: 44px;
+  cursor: pointer;
+  padding-block: 10px;
+}
+.quickMetrics {
+  margin-top: 12px;
+}
+.quickMetrics div {
+  padding-block: 7px;
+  border-top: 1px solid var(--line);
+}
+.quickMetrics dt {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.quickMetrics dd {
+  margin: 2px 0 0;
+  font-size: 0.92rem;
+  font-weight: 750;
+}
+.tableHints,
+.scrollHint {
+  padding: 0 12px 12px;
+}
+.tableFrame {
+  margin-inline: 11px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .type:is(:hover, :focus-within) .flow::after {
+    animation: flow 0.85s ease-out both;
+  }
+  @keyframes flow {
+    to {
+      left: calc(100% - 8px);
+    }
+  }
+}
+.costMeter {
+  display: block;
+  width: 100%;
+  height: 14px;
+  margin-top: 9px;
+  accent-color: var(--fuel);
+}

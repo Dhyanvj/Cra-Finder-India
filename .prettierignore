@@ -1,0 +1,12 @@
+.next/
+out/
+next-env.d.ts
+sources/
+CAR_FINDER_CODEX_SPEC.md
+src/data/generated/
+reports/data-quality.json
+playwright-report/
+test-results/
+package-lock.json
+
+.rollback/

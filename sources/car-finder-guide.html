@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which car fits you? Learn, compare and find your EV, hybrid or petrol car</title>
+<meta name="claude:search" content="A car recommendation tool for India. You enter your budget, daily kilometres, city versus highway driving, charging access and priorities, and it picks the best petrol, hybrid and electric car for you plus the best fuel type. Built as a school project comparison site; also called a car finder or EV vs hybrid vs petrol calculator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f1f4f2;--card:#fff;--ink:#14231c;--mute:#5a6b62;--line:#d5ddd8;--sign:#0a6c3b;--signink:#fff;--acc:#f2a900;--bad:#a33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1713;--card:#18231d;--ink:#e8f0eb;--mute:#9bb0a4;--line:#2b3b33;--sign:#0e8a4b;--bad:#e07a7a}}
+:root[data-theme="dark"]{--bg:#0f1713;--card:#18231d;--ink:#e8f0eb;--mute:#9bb0a4;--line:#2b3b33;--sign:#0e8a4b;--bad:#e07a7a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;margin:0;line-height:1.1}
+.sign{background:var(--sign);color:var(--signink);border:3px solid var(--signink);outline:3px solid var(--sign);border-radius:10px;padding:18px 18px 16px;margin:12px 3px 20px}
+.sign h1{font-size:2.3rem;letter-spacing:.2px}.sign p{margin:8px 0 0;opacity:.92}
+fieldset{border:1px solid var(--line);background:var(--card);border-radius:10px;margin:0 0 14px;padding:14px}
+legend{font:700 1.25rem "Barlow Condensed",Arial,sans-serif;padding:0 6px}
+label{display:block;font-weight:600;margin:12px 0 4px}label small{color:var(--mute);font-weight:400}
+input[type=range]{width:100%;accent-color:var(--sign)}
+select,button{font:inherit}
+select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.val{float:right;color:var(--sign);font-weight:700}
+button{width:100%;background:var(--acc);color:#1a1300;border:0;border-radius:10px;padding:14px;font-weight:700;font-size:1.1rem;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.res{margin-top:22px}
+.win{background:var(--sign);color:var(--signink);border-radius:10px;padding:16px;margin-bottom:14px}
+.win h2{font-size:1.7rem}.win p{margin:6px 0 0}
+.car{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.car.top{border-left-color:var(--acc)}
+.car h3{font-size:1.45rem}.tag{font-weight:600;color:var(--mute)}
+.score{float:right;font:700 1.8rem "Barlow Condensed",Arial,sans-serif;color:var(--sign)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin:10px 0;font-size:.95rem}
+.grid span{color:var(--mute)}.grid b{display:block;color:var(--ink)}
+.why{margin:8px 0 0;font-size:.95rem}.note{color:var(--mute);font-size:.85rem;margin-top:18px}
+.empty{padding:14px;border:1px dashed var(--line);border-radius:10px;color:var(--mute);margin-bottom:12px}
+.bars{display:flex;gap:4px;margin-top:8px}.bars i{height:6px;border-radius:3px;background:var(--sign);display:block}
+@media (prefers-reduced-motion:no-preference){.res{animation:in .35s ease}@keyframes in{from{opacity:0}to{opacity:1}}}
+
+nav.jump{display:flex;gap:8px;flex-wrap:wrap;margin:0 3px 18px}
+nav.jump a{flex:1 1 auto;text-align:center;padding:10px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;text-decoration:none;font-weight:600}
+nav.jump a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section.blk{margin:0 0 26px}section.blk>h2{font-size:1.9rem;margin-bottom:6px}.lead{color:var(--mute);margin:0 0 14px}
+.types{display:grid;gap:12px}
+.type{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--sign);border-radius:10px;padding:14px}
+.type.h{border-top-color:var(--acc)}.type.e{border-top-color:#2a7fd4}
+.type h3{font-size:1.5rem}.type p{margin:6px 0}.type ul{margin:4px 0 8px;padding-left:20px}.type li{margin:2px 0}
+.type h4{margin:10px 0 2px;font:700 1.05rem "Barlow Condensed",Arial,sans-serif}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:9px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font:700 1.05rem "Barlow Condensed",Arial,sans-serif;background:var(--sign);color:var(--signink)}
+td:first-child{font-weight:600;background:var(--bg)}
+dl{margin:0}dt{font-weight:700;margin-top:10px}dd{margin:2px 0 0;color:var(--mute)}
+a.cta{display:block;text-align:center;background:var(--acc);color:#1a1300;border-radius:10px;padding:14px;font-weight:700;font-size:1.1rem;text-decoration:none;margin-top:14px}
+a.cta:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.pic{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin:10px 0 4px;background:var(--bg)}a.photos{font-weight:600;color:var(--sign)}
+</style>
+</head>
+<body>
+<main>
+<header class="sign">
+<h1>Which car fits you?</h1>
+<p>Tell us how you drive. We compare petrol, hybrid and electric cars on sale in India and pick the best of each for your budget and usage.</p>
+</header>
+
+<nav class="jump" aria-label="Sections"><a href="#learn">1. The basics</a><a href="#compare">2. Compare</a><a href="#finder">3. Find my car</a></nav>
+
+<section class="blk" id="learn">
+<h2>What are the three types?</h2>
+<p class="lead">All three cars can look the same from outside. The difference is what makes the wheels turn.</p>
+<div class="types">
+<article class="type"><h3>Petrol car</h3>
+<p>A petrol engine burns fuel to make power. You fill the tank at a pump. This is the car most people know.</p>
+<h4>Good</h4><ul><li>Lowest price to buy</li><li>Petrol pumps everywhere, 5 minute refuel</li><li>Most models and sizes to choose from</li></ul>
+<h4>Not so good</h4><ul><li>Highest fuel cost per kilometre</li><li>Most CO₂ from the exhaust</li><li>Regular servicing and oil changes</li></ul></article>
+<article class="type h"><h3>Hybrid car</h3>
+<p>A petrol engine works together with an electric motor and a small battery. The battery charges itself while you brake and drive, so you never plug it in. A strong hybrid can even move on electric power alone at low speed.</p>
+<h4>Good</h4><ul><li>Much better mileage, especially in city traffic</li><li>No charger and no range worry</li><li>Refuels like a petrol car</li></ul>
+<h4>Not so good</h4><ul><li>Costs more than a similar petrol car</li><li>Few models below about ₹16 lakh</li><li>More parts than a petrol car (engine, motor and battery)</li></ul></article>
+<article class="type e"><h3>Electric vehicle (EV)</h3>
+<p>A big battery powers an electric motor. There is no engine and no petrol. You charge it at home overnight or at a fast charger.</p>
+<h4>Good</h4><ul><li>Cheapest to run, about ₹0.40 to ₹0.50 per km with home charging</li><li>No exhaust fumes, quiet, instant pickup</li><li>Fewest moving parts to maintain</li></ul>
+<h4>Not so good</h4><ul><li>Higher price for the same size</li><li>You need to plan charging, and long trips take more thought</li><li>Real range is lower than the official figure, especially on highways</li></ul></article>
+</div>
+<dl><dt>Ex-showroom and on-road price</dt><dd>Ex-showroom is the car’s price at the dealer. On-road adds registration, road tax and insurance, so it is what you actually pay.</dd>
+<dt>ARAI mileage or range</dt><dd>The official figure from lab tests by the Automotive Research Association of India. Real driving usually gives less.</dd>
+<dt>kWh</dt><dd>A unit of electricity, like litres for petrol. A bigger battery in kWh means more range.</dd>
+<dt>Tailpipe emissions</dt><dd>What comes out of the exhaust. EVs have none, but making the battery and the electricity still create some CO₂.</dd></dl>
+</section>
+
+<section class="blk" id="compare">
+<h2>How do they compare?</h2>
+<p class="lead">Examples come from the cars we researched: Tata Tiago EV, Maruti Victoris VXI strong hybrid and Maruti Dzire VXi AMT. Other cars will differ.</p>
+<div class="tw"><table>
+<thead><tr><th>Factor</th><th>Petrol</th><th>Hybrid</th><th>Electric</th></tr></thead>
+<tbody>
+<tr><td>Purchase price</td><td>Lowest (Dzire about ₹6.3–9.4 lakh)</td><td>Higher (Victoris ₹16.43 lakh)</td><td>Highest for the size (Tiago EV about ₹7–10 lakh)</td></tr>
+<tr><td>Running cost per km</td><td>About ₹4 official, ₹7 real-world</td><td>About ₹3.6 official, ₹5–7 real-world</td><td>About ₹0.40–0.50 at home</td></tr>
+<tr><td>Official efficiency</td><td>About 25.7 kmpl</td><td>28.65 kmpl</td><td>226–285 km per charge</td></tr>
+<tr><td>Real-world efficiency</td><td>Often far below claim (Dzire about 14 kmpl)</td><td>Below claim, more so on highways</td><td>Often 20–25% below claim</td></tr>
+<tr><td>Refuelling</td><td>About 5 minutes</td><td>About 5 minutes</td><td>20–80% in about 26 min fast, or overnight at home</td></tr>
+<tr><td>Performance feel</td><td>Engine noise, gear shifts</td><td>Smooth in city, motor helps pull away</td><td>Instant pickup, quiet</td></tr>
+<tr><td>Maintenance</td><td>Regular servicing and oil changes</td><td>Most complex</td><td>Fewest moving parts</td></tr>
+<tr><td>CO₂ per km (our estimate)</td><td>About 90–165 g</td><td>About 80–160 g</td><td>About 80 g from the grid, 0 from the tailpipe</td></tr>
+<tr><td>Long trips</td><td>Easy</td><td>Easy</td><td>Needs charger planning</td></tr>
+<tr><td>Best for</td><td>Low daily distance, tight budget, rural roads</td><td>Mixed city and highway, no charging access</td><td>City driving, 30+ km a day, home parking</td></tr>
+</tbody></table></div>
+<p class="note">Running cost and CO₂ are our calculations from mileage, ₹102.15 per litre petrol, ₹4.20 per kWh and an assumed grid factor, not manufacturer figures.</p>
+<a class="cta" href="#finder">Now find the best car for you</a>
+</section>
+
+<h2 id="finder" style="font-size:1.9rem;margin:0 0 10px">Find your car</h2>
+<p class="lead">Answer a few questions and we will pick the best petrol, hybrid and electric car for you.</p>
+
+<fieldset><legend>Budget and people</legend>
+<label>Your budget <span class="val" id="vb"></span></label>
+<input type="range" id="budget" min="5" max="100" step="1" value="20">
+<label>Does this budget mean</label>
+<select id="btype"><option value="on" selected>Total on-road price (what you pay in Ahmedabad)</option><option value="ex">Ex-showroom price (the dealer’s listed price)</option></select>
+<label>Seats you need</label>
+<select id="seats"><option value="4">Up to 4 people</option><option value="5" selected>5 people</option><option value="7">6 to 7 people</option></select>
+</fieldset>
+
+<fieldset><legend>How you drive</legend>
+<label>Kilometres per day <span class="val" id="vk"></span></label>
+<input type="range" id="km" min="5" max="200" step="5" value="40">
+<label>Share of city driving <span class="val" id="vc"></span></label>
+<input type="range" id="city" min="0" max="100" step="10" value="70">
+<label>Traffic where you drive</label>
+<select id="traffic"><option value="0.3">Light</option><option value="0.6" selected>Moderate</option><option value="1">Heavy, stop and go</option></select>
+<label>Long trips of 300 km or more</label>
+<select id="trips"><option value="0">Never</option><option value="1" selected>A few times a year</option><option value="2">Monthly or more</option></select>
+<label>Years you will keep the car</label>
+<select id="years"><option value="3">Under 3</option><option value="5" selected>About 5</option><option value="8">8 or more</option></select>
+</fieldset>
+
+<fieldset><legend>Charging access</legend>
+<label>Can you install a charger where you park?</label>
+<select id="home"><option value="2">Yes</option><option value="1">Maybe</option><option value="0">No</option></select>
+<label>Public fast chargers near you or on your routes</label>
+<select id="pub"><option value="2">Plenty</option><option value="1" selected>A few</option><option value="0">None</option></select>
+</fieldset>
+
+<fieldset><legend>What matters most</legend>
+<label>Your top priority <small>(gets the biggest weight)</small></label>
+<select id="prio"><option value="cost">Low running cost</option><option value="perf">Performance</option><option value="safety">Safety</option><option value="comfort">Comfort and space</option><option value="env">Environment</option></select>
+</fieldset>
+
+<button id="go" type="button">Find my cars</button>
+<section class="res" id="out" aria-live="polite"></section>
+<p class="note">We only compare cars priced between about 55% and 100% of your budget, so a budget of ₹50 lakh will not show a ₹9 lakh car. If a type has nothing in that band, we show the closest cheaper car and say so. Prices are estimated on-road figures for Ahmedabad from late 2026 listings; many are ex-showroom prices multiplied by a factor (1.17 for petrol and hybrid, 1.10 for EV), so check with a dealer. For example, the Volvo XC40 B4 Ultimate (mild-hybrid petrol) is ₹43.20 lakh ex-showroom and about ₹50–54 lakh on-road in other cities; we have no Ahmedabad figure. Mileage and range use official figures where no real-world figure was found (assumed at 60% for petrol and hybrid and 75% for EVs). Public fast charging is assumed at ₹18 per kWh, home charging at ₹4.20 per kWh, petrol at ₹102.15 per litre. CO₂ is calculated, not certified. Performance and comfort scores are judgement-based. Cars with no verified mileage get the average running-cost score of similar cars in the comparison.</p>
+</main>
+<script>
+// name, variant, fuel, on-road lakh, official eff (km/l or km), real eff or null, battery kWh, seats, perf, comfort, safety (null=unverified), real-world note
+const C=[
+["Maruti Dzire","VXi AMT","P",9.0,25.7,14,0,5,5,7,9],
+["Hyundai Creta","E 1.5 petrol","P",12.8,17.4,null,0,5,6,8,null],
+["Honda Elevate","SV petrol","P",16.0,15.3,null,0,5,6,7,null],
+["Skoda Kushaq","Top 1.0 TSI","P",24.0,19.8,null,0,5,8,7,null],
+["Mahindra Thar Roxx","Top","P",32.9,12.4,null,0,5,7,6,null],
+["Toyota Fortuner","4x2 petrol","P",40.7,14.6,null,0,7,7,8,null],
+["Skoda Kodiaq","Base","P",43.3,14.9,null,0,7,8,8,null],
+["BMW 2 Series Gran Coupe","218i M Sport","P",53.6,16.4,null,0,5,8,6,null],
+["BMW X3","xDrive20","P",83.3,13.4,null,0,5,8,8,null],
+["Volvo XC40","B4 Ultimate (mild hybrid)","P",50.5,14.5,null,0,5,8,8,null],
+["Audi A4","Base petrol","P",53,17.4,null,0,5,8,7,null],
+["Audi Q3","Base petrol","P",51.3,null,null,0,5,8,7,null],
+["BMW X1","sDrive18i M Sport","P",59.5,null,null,0,5,8,7,null],
+["Mercedes-Benz GLA","200 DCT","P",60.6,17.4,null,0,5,8,6,null],
+["Skoda Kodiaq RS","RS","P",78.4,null,null,0,7,9,7,null],
+["BMW M340i","xDrive","P",85.1,null,null,0,5,9,6,null],
+["Kia Sorento Hybrid","Base","H",34.5,null,null,0,7,7,9,null],
+["Maruti Victoris","VXI Strong Hybrid","H",19.4,28.65,14.78,0,5,7,8,9],
+["Honda City e:HEV","ZX+","H",24.6,27.3,null,0,5,7,7,null],
+["Maruti Invicto","Strong hybrid","H",29.3,23.2,null,0,7,7,9,null],
+["Toyota Camry","Hybrid","H",57,25.5,null,0,5,7,8,null],
+["Lexus ES 350h","Base","H",77.3,25.2,null,0,5,7,9,null],
+["Lexus NX 350h","Overtrail","H",83.3,17.8,null,0,5,7,8,null],
+["Tata Tiago EV","Pure Plus 24 kWh","E",9.8,285,215,24,5,5,6,null],
+["Tata Punch EV","40 kWh","E",13.8,468,null,40,5,6,7,null],
+["Tata Curvv EV","55 kWh","E",19.7,502,425,55,5,7,8,null],
+["Mahindra XEV 9e","Pack One 59 kWh","E",24.1,522,null,59,5,9,8,9],
+["Mahindra BE 6","Pack Three 79 kWh","E",29.6,683,null,79,5,9,7,9],
+["Mahindra XEV 9e","79 kWh","E",34.1,656,null,79,5,9,8,9],
+["BYD Seal","Dynamic","E",45.6,510,null,61.4,5,8,7,null],
+["BYD Sealion 7","Premium","E",53.8,567,374.5,82.5,5,9,8,null],
+["BMW iX1 LWB","eDrive20L","E",56.5,531,null,66.4,5,8,8,null],
+["Hyundai Ioniq 5","72.6 kWh","E",61.3,631,null,72.6,5,7,8,null],
+["Volvo EC40","78 kWh","E",65,530,null,78,5,8,7,null],
+["Kia EV6","GT Line","E",72.6,663,null,84,5,9,8,null],
+["MG M9","90 kWh","E",76.9,548,null,90,7,7,9,null],
+["BMW i4","eDrive35","E",79.8,483,null,83.9,5,9,7,null],
+["BMW i5 LWB","eDrive","E",87.6,580,null,77,5,9,8,null],
+["Mercedes-Benz GLC Electric","94 kWh","E",88,713,null,94,5,8,8,null]
+];
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const NAME={P:"Petrol",H:"Hybrid",E:"Electric"};
+const $=id=>document.getElementById(id), inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const show=()=>{$("vb").textContent="₹"+$("budget").value+" lakh";$("vk").textContent=$("km").value+" km";$("vc").textContent=$("city").value+"% city"};
+["budget","km","city"].forEach(i=>$(i).addEventListener("input",show));show();
+
+function run(){
+ const b=+$("budget").value,bt=$("btype").value,km=+$("km").value,city=+$("city").value/100,tf=+$("traffic").value,seats=+$("seats").value,
+  trips=+$("trips").value,yrs=+$("years").value,home=+$("home").value,pub=+$("pub").value,prio=$("prio").value;
+ const annual=km*365, fac=f=>bt=="ex"?(f=="E"?1.10:1.17):1, cmp=c=>c[3]/fac(c[2]);
+ const base=C.filter(c=>c[7]>=seats&&!(c[2]=="E"&&home==0&&pub==0));
+ const pool={},closest={};
+ ["P","H","E"].forEach(f=>{
+  const t=base.filter(c=>c[2]==f);
+  let l=t.filter(c=>cmp(c)<=b&&cmp(c)>=.55*b);
+  if(!l.length){l=t.filter(c=>cmp(c)<=b).sort((x,y)=>cmp(y)-cmp(x)).slice(0,3);if(l.length)closest[f]=true}
+  pool[f]=l});
+ const list=[].concat(pool.P,pool.H,pool.E).map(c=>{
+  const [n,v,f,price,off,real,bat,s,perf,comf,saf]=c;
+  const estimated=real==null&&off!=null;
+  let eff=off==null?null:(real??off*(f=="E"?.75:.6));
+  if(eff&&f=="H")eff*=1+.3*city*tf;
+  if(eff&&f=="E")eff*=1-.2*(1-city);
+  const ckm=eff?(f=="E"?(home>0?4.2:18)*bat/eff:102.15/eff):null;
+  const co2=eff?(f=="E"?720*bat/eff:2310/eff):null;
+  let comfort=comf;
+  if(f=="E"){ if(trips==2)comfort-=2; else if(trips==1)comfort-=1; if(home==1||pub==1)comfort-=1; if(home==0)comfort-=1; }
+  return {n,v,f,price,ckm,fuel:ckm?ckm*annual*yrs:null,co2,estimated,perf,comfort:Math.max(1,comfort),safe:saf??7,safeKnown:saf!=null,env:f=="E"?9:f=="H"?6:4,off,near:!!closest[f]};
+ });
+ if(!list.length){$("out").innerHTML='<div class="empty">No cars in our list fit that budget and seat count. Try a higher budget, fewer seats, or different charging answers.</div>';return}
+ const known=list.filter(c=>c.ckm).map(c=>c.ckm), minC=known.length?Math.min(...known):1;
+ const w={cost:.15,perf:.15,safety:.15,comfort:.15,env:.15};w[prio]=.4;
+ list.forEach(c=>{if(c.ckm)c.cs=10*minC/c.ckm});
+ const avg=(a)=>a.length?a.reduce((s,x)=>s+x,0)/a.length:5;
+ list.forEach(c=>{if(!c.ckm){const same=list.filter(x=>x.ckm&&x.f==c.f).map(x=>x.cs);c.cs=same.length?avg(same):avg(list.filter(x=>x.ckm).map(x=>x.cs))}});
+ list.forEach(c=>{
+  c.score=w.cost*c.cs+w.perf*c.perf+w.safety*c.safe+w.comfort*c.comfort+w.env*c.env});
+ const best={};["P","H","E"].forEach(f=>{const l=list.filter(c=>c.f==f).sort((a,b)=>b.score-a.score);if(l[0])best[f]=l[0]});
+ const top=Object.values(best).sort((a,b)=>b.score-a.score)[0];
+ let h=`<div class="win"><h2>Best type for you: ${NAME[top.f]}</h2><p>${why(top,prio)}</p></div>`;
+ ["P","H","E"].forEach(f=>{
+  const c=best[f];
+  if(!c){h+=`<div class="car"><h3>${NAME[f]}</h3><p class="why" style="color:var(--mute)">${f=="E"&&home==0&&pub==0?"Not shown: with no home or public charging, an EV is not practical.":"No suitable option available in this budget and seat count."}</p></div>`;return}
+  h+=`<article class="car${c===top?" top":""}"><span class="score">${c.score.toFixed(1)}/10</span><h3>${c.n}</h3><div class="tag">${NAME[f]} · ${c.v}</div>
+  <img class="pic" src="images/${slug(c.n)}.jpg" alt="${c.n}" onerror="this.remove()">
+  <a class="photos" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(c.n+' '+c.v+' India')}">See photos of this car</a>
+  <div class="grid"><div><span>On-road (est.)</span><b>₹${c.price.toFixed(1)} lakh</b></div><div><span>Running cost</span><b>${c.ckm?"₹"+c.ckm.toFixed(2)+" per km":"Mileage not verified"}</b></div>
+  <div><span>Fuel or power over ${yrs} yrs</span><b>${c.fuel?inr(c.fuel):"Not available"}</b></div><div><span>CO₂ (calculated)</span><b>${c.co2?Math.round(c.co2)+" g/km":"Not available"}</b></div>
+  <div><span>${f=="E"?"Official range":"Official mileage"}</span><b>${c.off?c.off+(f=="E"?" km":" km/l"):"Not verified"}</b></div><div><span>Safety</span><b>${c.safeKnown?"5-star rated":"Not verified here"}</b></div></div>
+  <div class="bars" title="cost score"><i style="width:${c.cs*10}%"></i></div>
+  <p class="why">${c.near?"This is the closest match to your budget that we have for this type. ":""}${c.estimated?"Real-world figure estimated from the official one. ":""}${c.ckm?"":"Running cost is scored as the average of similar cars because we have no verified mileage. "}Cost score ${c.cs.toFixed(1)}, performance ${c.perf}, comfort ${c.comfort}, environment ${c.env}.</p></article>`});
+ const e=best.E,p=best.P;
+ if(e&&p&&e.ckm&&p.ckm){const extra=(e.price-p.price)*1e5,save=(p.ckm-e.ckm)*annual;
+  h+=`<div class="car"><h3>EV versus petrol break-even</h3><p class="why">${extra<=0?"The EV costs no more than the petrol pick, so it is cheaper from day one.":save>0?`The ${e.n} costs about ${inr(extra)} more but saves about ${inr(save)} a year, so it pays for itself in roughly ${(extra/save).toFixed(1)} years.`:"On your usage the EV does not save money over the petrol pick."}</p></div>`}
+ $("out").innerHTML=h;$("out").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function why(c,prio){
+ const m={cost:"it has the lowest running cost among the cars that fit your budget",perf:"it gives the strongest performance for what you can spend",safety:"it scores well on safety for your budget",comfort:"it offers the best mix of space and comfort for you",env:"it produces the least CO₂ per kilometre among the good fits"};
+ const extra=c.f=="E"?" You can charge it where you park.":c.f=="H"?" It needs no charger and helps most in city traffic.":" It is the simplest to buy and refuel.";
+ return `${c.n} ${c.v} comes out on top because ${m[prio]}.${extra}`}
+$("go").addEventListener("click",run);
+</script>
+</body>
+</html>

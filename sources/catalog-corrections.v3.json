@@ -1,0 +1,2588 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "maruti-dzire-vxi-amt-c9ab2913c490",
+      "fields": {
+        "officialEfficiency": 26.13,
+        "testedEfficiency": null
+      },
+      "specifications": {
+        "make": "Maruti Suzuki",
+        "engineCc": 1197,
+        "transmission": "5-speed AMT",
+        "gears": 5,
+        "powerKw": 61,
+        "torqueNm": 112.4,
+        "bootLitres": 382,
+        "lengthMm": 3995,
+        "widthMm": 1735,
+        "heightMm": 1525,
+        "wheelbaseMm": 2450,
+        "groundClearanceMm": 163,
+        "fuelTankLitres": 37,
+        "airbags": 6,
+        "features": [
+          "Wireless Android Auto and Apple CarPlay",
+          "Rear parking sensors",
+          "Electronic Stability Program",
+          "ABS with EBD"
+        ],
+        "bodyStyle": "Sedan"
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "make": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "engineCc": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "transmission": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "gears": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "powerKw": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "torqueNm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "bootLitres": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "lengthMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "widthMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "heightMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "wheelbaseMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "groundClearanceMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "fuelTankLitres": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "airbags": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "features": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/brochures/Dzire_brochure_Vertical.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "August 2026 Indian-market brochure, VXI petrol AMT column; certified rating 26.13 km/l. Ground clearance is unladen."
+        },
+        "bodyStyle": {
+          "url": "https://www.marutisuzuki.com/channels/arena/sedans/dzire",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high"
+        },
+        "marketStatus": {
+          "url": "https://www.marutisuzuki.com/channels/arena/sedans/dzire",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high"
+        },
+        "testedEfficiency": {
+          "url": "https://www.carwale.com/maruti-suzuki-cars/dzire/expert-reviews/maruti-suzuki-dzire-zxi-amt-long-term-review-highway-and-wrap-up/",
+          "retrievedAt": "2026-12-09",
+          "type": "road-test",
+          "confidence": "high",
+          "detail": "The legacy 14 km/l has no source. The nearest published CarWale result, 14.1 km/l in the city, was obtained on the ZXi AMT rather than VXi. No independent figure is assigned."
+        }
+      }
+    },
+    {
+      "id": "bmw-i5-lwb-edrive-18efdb8c28f7",
+      "fields": {
+        "variant": "eDrive35L M Sport",
+        "officialEfficiency": 669,
+        "batteryKwh": 81.6
+      },
+      "specifications": {
+        "make": "BMW",
+        "bodyStyle": "Sedan",
+        "transmission": "Single-speed automatic",
+        "gears": 1,
+        "torqueNm": 410,
+        "accelerationSeconds": 6.7,
+        "topSpeedKph": 195,
+        "acChargingKw": 11,
+        "dcChargingKw": 160,
+        "fastChargeMinutes": 33,
+        "lengthMm": 5175,
+        "heightMm": 1520,
+        "wheelbaseMm": 3105,
+        "airbags": 8,
+        "generation": "G68 Long Wheelbase",
+        "batteryWarranty": "8 years or 160,000 km",
+        "warranty": "2 years, unlimited kilometres"
+      },
+      "provenance": {
+        "variant": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "officialEfficiency": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "batteryKwh": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "make": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "bodyStyle": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "transmission": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "gears": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "torqueNm": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "accelerationSeconds": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "topSpeedKph": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "acChargingKw": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "dcChargingKw": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "fastChargeMinutes": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "lengthMm": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "heightMm": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "wheelbaseMm": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "airbags": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "generation": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "batteryWarranty": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "warranty": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        },
+        "marketStatus": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Single India eDrive35L M Sport trim launched September 2026. Range is MIDC; battery capacity is gross. DC time is 10% to 80% at suitable charging infrastructure."
+        }
+      }
+    },
+    {
+      "id": "honda-city-e-hev-zx-ade00c07d3c7",
+      "fields": {
+        "officialEfficiency": 27.26
+      },
+      "specifications": {
+        "make": "Honda",
+        "bodyStyle": "Sedan",
+        "engineCc": 1498,
+        "cylinders": 4,
+        "powerKw": 93,
+        "torqueNm": 253,
+        "transmission": "Two-motor e-CVT automatic",
+        "generation": "2026 facelift"
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "make": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "bodyStyle": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "engineCc": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "cylinders": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "powerKw": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "torqueNm": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "transmission": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20City_1Dec26.pdf#page=30",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 India brochure. 93 kW is combined system power and 253 Nm is traction motor torque; the engine alone is 74 kW and 131 Nm."
+        },
+        "generation": {
+          "url": "https://www.hondacarindia.com/honda-city?pr_id=394",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high"
+        },
+        "marketStatus": {
+          "url": "https://www.hondacarindia.com/honda-city?pr_id=394",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "bmw-x1-sdrive18i-m-sport-2b78be386251",
+      "fields": {},
+      "specifications": {
+        "make": "BMW",
+        "engineCc": 1499,
+        "cylinders": 3,
+        "powerKw": 100,
+        "torqueNm": 230,
+        "accelerationSeconds": 9.2,
+        "gears": 7,
+        "transmission": "7-speed Steptronic automatic",
+        "bodyStyle": "SUV"
+      },
+      "provenance": {
+        "make": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "engineCc": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "cylinders": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "powerKw": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "torqueNm": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "accelerationSeconds": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "gears": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "transmission": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-x-series/X1/bmw-specsheet-X1-petrol-a4-nov-2023.pdf.asset.1700737044643.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India X1 petrol specification sheet, sDrive18i M Sport column."
+        },
+        "bodyStyle": {
+          "url": "https://www.bmw.in/en/all-models/x-series/X1/bmw-X1.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "id": "tata-curvv-ev-55-kwh-da7ec0967a35",
+      "fields": {
+        "testedEfficiency": 365
+      },
+      "specifications": {
+        "make": "Tata",
+        "bodyStyle": "SUV",
+        "powerKw": 123,
+        "torqueNm": 215,
+        "batteryTechnology": "Lithium-ion",
+        "testConditions": "55 kWh higher-spec test car; mixed city/highway estimate from 6.64 km/kWh. Eco mode with regenerative braking at Level 2 in the city and Level 1 on the highway."
+      },
+      "provenance": {
+        "make": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "bodyStyle": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "powerKw": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "torqueNm": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "batteryTechnology": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "officialEfficiency": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "batteryKwh": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "marketStatus": {
+          "url": "https://ev.tata.cars/curvv/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Tata India lists 55 kWh and 502 km ARAI for this battery/powertrain; a trim level is unspecified, so trim-dependent features are omitted."
+        },
+        "testedEfficiency": {
+          "url": "https://www.autocarindia.com/auto-features-amp/tata-curvv-ev-range-in-real-world-tests-city-and-highway-range-tested-434081",
+          "retrievedAt": "2026-12-09",
+          "type": "road-test",
+          "confidence": "high",
+          "detail": "425 km was the upper bound of Tata’s C75 estimate. Autocar’s India 55 kWh test estimated 365 km from 6.64 km/kWh combined efficiency; exact trim is not part of the legacy row."
+        },
+        "testConditions": {
+          "url": "https://www.autocarindia.com/auto-features-amp/tata-curvv-ev-range-in-real-world-tests-city-and-highway-range-tested-434081",
+          "retrievedAt": "2026-12-09",
+          "type": "road-test",
+          "confidence": "high",
+          "detail": "425 km was the upper bound of Tata’s C75 estimate. Autocar’s India 55 kWh test estimated 365 km from 6.64 km/kWh combined efficiency; exact trim is not part of the legacy row."
+        }
+      }
+    },
+    {
+      "id": "skoda-kodiaq-rs-rs-b4a97e15e375",
+      "fields": {},
+      "specifications": {
+        "make": "Skoda",
+        "bodyStyle": "SUV",
+        "engineCc": 1984,
+        "powerKw": 195,
+        "torqueNm": 400,
+        "heightMm": 1682,
+        "groundClearanceMm": 194,
+        "fuelTankLitres": 58,
+        "airbags": 9,
+        "accelerationSeconds": 6.3,
+        "topSpeedKph": 231
+      },
+      "provenance": {
+        "make": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "bodyStyle": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "engineCc": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "powerKw": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "torqueNm": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "heightMm": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "groundClearanceMm": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "fuelTankLitres": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "airbags": {
+          "url": "https://www.skoda-auto.co.in/_doc/edf89827-9bbd-42f9-babd-76edb7e000be#page=7",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India Kodiaq RS brochure. The stated clearance is at kerb weight."
+        },
+        "accelerationSeconds": {
+          "url": "https://www.skoda-auto.co.in/news/news-detail/reservations-open-for-skoda-kodiaq-rs-surrender-now",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India pre-launch announcement; this evidence does not establish current inventory."
+        },
+        "topSpeedKph": {
+          "url": "https://www.skoda-auto.co.in/news/news-detail/reservations-open-for-skoda-kodiaq-rs-surrender-now",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India pre-launch announcement; this evidence does not establish current inventory."
+        }
+      }
+    },
+    {
+      "id": "toyota-camry-hybrid-ead330eaee40",
+      "fields": {
+        "officialEfficiency": 25.49
+      },
+      "specifications": {
+        "make": "Toyota",
+        "bodyStyle": "Sedan",
+        "transmission": "e-CVT automatic",
+        "torqueNm": 221
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://www.toyotabharat.com/showroom/camry/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market Camry of the current generation. The 221 Nm figure is engine torque at 3,200 rpm."
+        },
+        "make": {
+          "url": "https://www.toyotabharat.com/showroom/camry/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market Camry of the current generation. The 221 Nm figure is engine torque at 3,200 rpm."
+        },
+        "bodyStyle": {
+          "url": "https://www.toyotabharat.com/showroom/camry/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market Camry of the current generation. The 221 Nm figure is engine torque at 3,200 rpm."
+        },
+        "transmission": {
+          "url": "https://www.toyotabharat.com/showroom/camry/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market Camry of the current generation. The 221 Nm figure is engine torque at 3,200 rpm."
+        },
+        "torqueNm": {
+          "url": "https://www.toyotabharat.com/showroom/camry/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market Camry of the current generation. The 221 Nm figure is engine torque at 3,200 rpm."
+        },
+        "marketStatus": {
+          "url": "https://www.toyotabharat.com/showroom/camry/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market Camry of the current generation. The 221 Nm figure is engine torque at 3,200 rpm."
+        }
+      }
+    },
+    {
+      "id": "maruti-victoris-vxi-strong-hybrid-a0ee6e305a93",
+      "fields": {
+        "testedEfficiency": null
+      },
+      "specifications": {
+        "make": "Maruti Suzuki",
+        "bodyStyle": "SUV",
+        "transmission": "e-CVT automatic",
+        "engineCc": 1490,
+        "lengthMm": 4360,
+        "widthMm": 1795,
+        "wheelbaseMm": 2600
+      },
+      "provenance": {
+        "testedEfficiency": {
+          "url": "https://www.carwale.com/news/maruti-victoris-real-world-mileage-tested/",
+          "retrievedAt": "2026-12-09",
+          "type": "road-test",
+          "confidence": "high",
+          "detail": "Correction: 14.78 km/l is the independently tested city consumption of a mild-hybrid manual, not this VXI Strong Hybrid e-CVT."
+        },
+        "make": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "bodyStyle": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "transmission": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "engineCc": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "lengthMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "widthMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "wheelbaseMm": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "officialEfficiency": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        },
+        "fuel": {
+          "url": "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/victoris/documents/Arena-Victoris-Brochure.pdf#page=17",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "India strong-hybrid (TNGA 1.5 L) technical column, not the 1462 cc mild-hybrid petrol column."
+        }
+      }
+    },
+    {
+      "id": "tata-tiago-ev-pure-plus-24-kwh-3fd42acc7576",
+      "fields": {
+        "testedEfficiency": null
+      },
+      "specifications": {
+        "make": "Tata",
+        "bodyStyle": "Hatchback",
+        "generation": "2026 facelift"
+      },
+      "provenance": {
+        "testedEfficiency": {
+          "url": "https://www.autocarindia.com/auto-features-amp/which-tata-tiago-ev-variant-should-you-buy-440592",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Correction: 215 km was the upper bound of Tata’s 205–215 km C75 estimate. It was not an independent test of the Pure+ 24."
+        },
+        "make": {
+          "url": "https://ev.tata.cars/tiago/ev/price.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market 2026 facelift in the Pure+ 24 powertrain/trim."
+        },
+        "bodyStyle": {
+          "url": "https://ev.tata.cars/tiago/ev/price.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market 2026 facelift in the Pure+ 24 powertrain/trim."
+        },
+        "generation": {
+          "url": "https://ev.tata.cars/tiago/ev/price.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market 2026 facelift in the Pure+ 24 powertrain/trim."
+        },
+        "marketStatus": {
+          "url": "https://ev.tata.cars/tiago/ev/price.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market 2026 facelift in the Pure+ 24 powertrain/trim."
+        }
+      }
+    },
+    {
+      "id": "byd-sealion-7-premium-317e8b4189ff",
+      "fields": {
+        "testedEfficiency": null,
+        "batteryKwh": 82.56
+      },
+      "specifications": {
+        "make": "BYD",
+        "bodyStyle": "SUV",
+        "powerKw": 230,
+        "torqueNm": 380,
+        "accelerationSeconds": 6.7,
+        "drivetrain": "RWD",
+        "batteryTechnology": "Blade LFP"
+      },
+      "provenance": {
+        "testedEfficiency": {
+          "url": "https://www.autocarindia.com/auto-features-amp/byd-sealion-7-range-test-in-real-world-with-city-and-highway-mileage-435096",
+          "retrievedAt": "2026-12-09",
+          "type": "road-test",
+          "confidence": "high",
+          "detail": "Correction: Autocar obtained 374.5 km from the AWD Performance version, not this RWD Premium variant."
+        },
+        "batteryKwh": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "make": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "bodyStyle": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "powerKw": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "torqueNm": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "accelerationSeconds": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "drivetrain": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "batteryTechnology": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "officialEfficiency": {
+          "url": "https://modybyd.co.in/models/sealion-7",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "high",
+          "detail": "Authorised India dealer specification; Premium is the rear-drive 230 kW variant with 567 km rated NEDC range."
+        },
+        "marketStatus": {
+          "url": "https://bydautoindia.com/news/BYD-India-announces-prices-for-the-BYD-SEALION-7-Pure-Performance-eSUV-starting-from-%E2%82%B948.9-lakh",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India launch announcement distinguishes Premium and Performance; prices apply at launch."
+        }
+      }
+    },
+    {
+      "id": "tata-punch-ev-40-kwh-fc51ed79dee3",
+      "fields": {},
+      "specifications": {
+        "make": "Tata",
+        "bodyStyle": "SUV",
+        "powerKw": 95,
+        "torqueNm": 154,
+        "accelerationSeconds": 9,
+        "airbags": 6,
+        "batteryTechnology": "LFP",
+        "safety": {
+          "programme": "Bharat NCAP",
+          "year": 2026,
+          "trim": "ADV 40 and EMP+S 40",
+          "stars": 5
+        }
+      },
+      "provenance": {
+        "make": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "bodyStyle": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "powerKw": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "torqueNm": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "accelerationSeconds": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "airbags": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "batteryTechnology": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "officialEfficiency": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "batteryKwh": {
+          "url": "https://prod-ev.tatamotors.com/punch/ev/specifications.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2026 Tata India facelift, shared 40 kWh powertrain; 468 km ARAI."
+        },
+        "safety": {
+          "url": "https://www.bncap.in/storage/2026/07/FACT-SHEET_Punch.ev-2026.pdf#page=5",
+          "retrievedAt": "2026-12-09",
+          "type": "crash-test",
+          "confidence": "high",
+          "detail": "The 2026 factsheet states five stars adult (31.09/32) and child (45/49). The annexure covers all four 40 kWh trims sold for this generation."
+        }
+      }
+    },
+    {
+      "id": "honda-elevate-sv-petrol-8aa677d5bee3",
+      "fields": {
+        "officialEfficiency": 15.31
+      },
+      "specifications": {
+        "make": "Honda",
+        "bodyStyle": "SUV",
+        "transmission": "6-speed manual",
+        "gears": 6,
+        "engineCc": 1498,
+        "cylinders": 4,
+        "powerKw": 89,
+        "torqueNm": 145,
+        "lengthMm": 4312,
+        "widthMm": 1790,
+        "heightMm": 1650,
+        "wheelbaseMm": 2650,
+        "bootLitres": 458,
+        "fuelTankLitres": 40,
+        "generation": "2026 facelift"
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "make": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "bodyStyle": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "transmission": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "gears": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "engineCc": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "cylinders": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "powerKw": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "torqueNm": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "lengthMm": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "widthMm": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "heightMm": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "wheelbaseMm": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "bootLitres": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "fuelTankLitres": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "generation": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "marketStatus": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        },
+        "seats": {
+          "url": "https://www.hondacarindia.com/web-data/brochures/pdfs/New%20Honda%20Elevate_1Dec26.pdf#page=45",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "December 2026 Elevate India brochure, SV is the manual trim. Certification is under CMVR 115."
+        }
+      }
+    },
+    {
+      "id": "kia-sorento-hybrid-base-c6e527378f93",
+      "fields": {
+        "variant": "HTE 1.6 Turbo Hybrid 2WD 7S",
+        "onRoadLakh": 32.59897,
+        "officialEfficiency": 19.6
+      },
+      "specifications": {
+        "make": "Kia",
+        "bodyStyle": "SUV",
+        "transmission": "6-speed automatic",
+        "gears": 6,
+        "engineCc": 1598,
+        "lengthMm": 4815,
+        "widthMm": 1900,
+        "wheelbaseMm": 2815,
+        "fuelTankLitres": 67,
+        "drivetrain": "FWD",
+        "airbags": 7,
+        "exShowroomLakh": 29.49,
+        "priceDate": "2026-12-09",
+        "onRoadBasis": "Ahmedabad listing estimate"
+      },
+      "provenance": {
+        "variant": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "make": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "bodyStyle": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "transmission": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "gears": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "engineCc": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "lengthMm": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "widthMm": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "wheelbaseMm": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "fuelTankLitres": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "drivetrain": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "marketStatus": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "seats": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "fuel": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=18",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market HTE seven-seat 2WD strong hybrid is the entry trim in this brochure. Length and width are overall body dimensions."
+        },
+        "airbags": {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/sorento/brochure/Kia_Sorento_Brochure_2026_Mobile.pdf#page=15",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high"
+        },
+        "onRoadLakh": {
+          "url": "https://www.drivespark.com/kia-sorento-price-in-ahmedabad/",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "medium",
+          "detail": "Trim-specific HTE 2WD Hybrid automatic seven-seat entry, no battery-subscription assumption. DriveSpark estimates ₹32,59,897; CarSahiHai reports a comparable ₹32,60,645."
+        },
+        "exShowroomLakh": {
+          "url": "https://www.drivespark.com/kia-sorento-price-in-ahmedabad/",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "medium",
+          "detail": "Trim-specific HTE 2WD Hybrid automatic seven-seat entry, no battery-subscription assumption. DriveSpark estimates ₹32,59,897; CarSahiHai reports a comparable ₹32,60,645."
+        },
+        "priceDate": {
+          "url": "https://www.drivespark.com/kia-sorento-price-in-ahmedabad/",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "medium",
+          "detail": "Trim-specific HTE 2WD Hybrid automatic seven-seat entry, no battery-subscription assumption. DriveSpark estimates ₹32,59,897; CarSahiHai reports a comparable ₹32,60,645."
+        },
+        "onRoadBasis": {
+          "url": "https://www.drivespark.com/kia-sorento-price-in-ahmedabad/",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "medium",
+          "detail": "Trim-specific HTE 2WD Hybrid automatic seven-seat entry, no battery-subscription assumption. DriveSpark estimates ₹32,59,897; CarSahiHai reports a comparable ₹32,60,645."
+        },
+        "officialEfficiency": {
+          "url": "https://www.carwale.com/kia-cars/sorento/mileage/",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "medium",
+          "detail": "Exact HTE 2WD Hybrid 1.6 Turbo 7 STR table row attributes 19.6 km/l to ARAI; neither diesel nor AWD variants share this figure."
+        }
+      }
+    },
+    {
+      "id": "bmw-m340i-xdrive-be0c5d31a803",
+      "fields": {},
+      "specifications": {
+        "make": "BMW",
+        "bodyStyle": "Sedan",
+        "engineCc": 2998,
+        "cylinders": 6,
+        "powerKw": 275,
+        "torqueNm": 500,
+        "accelerationSeconds": 4.4,
+        "drivetrain": "AWD",
+        "gears": 8,
+        "transmission": "8-speed Steptronic automatic"
+      },
+      "provenance": {
+        "make": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "bodyStyle": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "engineCc": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "cylinders": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "powerKw": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "torqueNm": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "accelerationSeconds": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "drivetrain": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "gears": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "transmission": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        },
+        "marketStatus": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m340i-xdrive-launched-in-india_20260727094257001",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India launch of the current M340i xDrive. Manufacturer 374 hp (approximately 275 kW in the metric PS convention)."
+        }
+      }
+    },
+    {
+      "id": "kia-ev6-gt-line-2db82c9ca374",
+      "fields": {
+        "variant": "GT-Line AWD"
+      },
+      "specifications": {
+        "make": "Kia",
+        "bodyStyle": "SUV",
+        "drivetrain": "AWD",
+        "powerKw": 239,
+        "torqueNm": 605
+      },
+      "provenance": {
+        "variant": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "make": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "bodyStyle": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "drivetrain": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "powerKw": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "torqueNm": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "marketStatus": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "officialEfficiency": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        },
+        "batteryKwh": {
+          "url": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Kia India lists the facelift with its single GT-Line AWD trim, 84 kWh and 663 km ARAI."
+        }
+      }
+    },
+    {
+      "id": "mg-m9-90-kwh-08e2b46f6a12",
+      "fields": {},
+      "specifications": {
+        "make": "MG",
+        "bodyStyle": "MPV",
+        "powerKw": 180,
+        "torqueNm": 350,
+        "airbags": 7,
+        "lengthMm": 5270,
+        "widthMm": 2000,
+        "heightMm": 1840,
+        "wheelbaseMm": 3200
+      },
+      "provenance": {
+        "make": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "bodyStyle": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "powerKw": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "torqueNm": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "airbags": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "lengthMm": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "widthMm": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "heightMm": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "wheelbaseMm": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "marketStatus": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "batteryKwh": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "officialEfficiency": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        },
+        "seats": {
+          "url": "https://dealers.mgselect.co.in/mg-select-ahmedabad-gujarat-mgs00007/models/mg-m9/",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Official MG Select Ahmedabad dealership specifications for its India 90 kWh M9; 548 km claimed."
+        }
+      }
+    },
+    {
+      "id": "bmw-i4-edrive35-13d693dd9827",
+      "fields": {
+        "variant": "eDrive35 M Sport",
+        "batteryKwh": 70.2
+      },
+      "specifications": {
+        "make": "BMW",
+        "bodyStyle": "Sedan",
+        "connector": "CCS2 (DC) / Type 2 (AC)",
+        "powerKw": 210,
+        "torqueNm": 430,
+        "accelerationSeconds": 6,
+        "batteryTechnology": "Lithium-ion"
+      },
+      "provenance": {
+        "variant": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "batteryKwh": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "make": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "bodyStyle": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "connector": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "powerKw": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "torqueNm": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "accelerationSeconds": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "batteryTechnology": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        },
+        "officialEfficiency": {
+          "url": "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/brochure%20download/specsheets/2023/bmw-i-series/i4/bmw-specsheet-i4-december-2023.pdf.asset.1703656608180.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "2023 BMW India technical specifications, first eDrive35 column. Its maximum WLTP range is 483 km; gross battery capacity is 70.2 kWh."
+        }
+      }
+    },
+    {
+      "id": "toyota-fortuner-4x2-petrol-92e99b4e075f",
+      "fields": {
+        "variant": "2.7 Petrol 4x2 AT",
+        "officialEfficiency": 10.3
+      },
+      "specifications": {
+        "make": "Toyota",
+        "bodyStyle": "SUV",
+        "engineCc": 2694,
+        "cylinders": 4,
+        "powerKw": 122,
+        "torqueNm": 245,
+        "transmission": "6-speed automatic",
+        "gears": 6,
+        "drivetrain": "RWD"
+      },
+      "provenance": {
+        "variant": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "make": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "bodyStyle": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "engineCc": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "cylinders": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "powerKw": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "torqueNm": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "transmission": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "gears": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "drivetrain": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "marketStatus": {
+          "url": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Toyota India 4x2 automatic petrol specification. Do not use the diesel column or the withdrawn petrol manual."
+        },
+        "officialEfficiency": {
+          "url": "https://www.autocarindia.com/cars/toyota/fortuner/mileage/",
+          "retrievedAt": "2026-12-09",
+          "type": "listing",
+          "confidence": "medium",
+          "detail": "Autocar attributes 10.3 km/l to ARAI for the 2.7 Petrol 4x2 AT. The workbook 14.6 is the upper model-level value associated with other powertrains."
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-e-1-5-petrol-2bacb2df3dad",
+      "fields": {},
+      "specifications": {
+        "make": "Hyundai",
+        "bodyStyle": "SUV",
+        "engineCc": 1497,
+        "powerKw": 84.4,
+        "torqueNm": 143.8,
+        "transmission": "6-speed manual",
+        "gears": 6
+      },
+      "provenance": {
+        "make": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "bodyStyle": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "engineCc": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "powerKw": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "torqueNm": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "transmission": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "gears": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        },
+        "marketStatus": {
+          "url": "https://www.hyundai.com/in/en/find-a-car/creta/specification",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian-market E uses the naturally aspirated 1.5 MPi manual. Hyundai publishes 84.4 kW and labels it 115 PS; the published kW value is retained."
+        }
+      }
+    },
+    {
+      "id": "skoda-kodiaq-base-571d80f0e720",
+      "fields": {},
+      "specifications": {
+        "make": "Skoda",
+        "bodyStyle": "SUV",
+        "transmission": "7-speed dual-clutch automatic",
+        "gears": 7,
+        "powerKw": 150,
+        "torqueNm": 320,
+        "drivetrain": "AWD",
+        "wheelbaseMm": 2791
+      },
+      "provenance": {
+        "make": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "bodyStyle": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "transmission": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "gears": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "powerKw": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "torqueNm": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "drivetrain": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        },
+        "wheelbaseMm": {
+          "url": "https://www.skoda-auto.co.in/_doc/3cc5d7a1-756a-4e3c-bfac-f7fd2fd761cd#page=24",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current Indian Kodiaq powertrain shared across trims. Workbook names no trim. Do not attribute seating from the current five-seat entry Lounge to this anonymous seven-seat figure; source lists seven seats only for Sportline and Selection L&K."
+        }
+      }
+    },
+    {
+      "id": "bmw-x3-xdrive20-6b53846c8e42",
+      "fields": {
+        "variant": "xDrive20 M Sport",
+        "powertrainSubtype": "mild hybrid"
+      },
+      "specifications": {
+        "make": "BMW",
+        "bodyStyle": "SUV",
+        "cylinders": 4,
+        "powerKw": 140,
+        "torqueNm": 310,
+        "drivetrain": "AWD",
+        "transmission": "8-speed Steptronic automatic",
+        "gears": 8,
+        "accelerationSeconds": 7.8,
+        "generation": "G45"
+      },
+      "provenance": {
+        "variant": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "powertrainSubtype": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "make": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "bodyStyle": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "cylinders": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "powerKw": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "torqueNm": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "drivetrain": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "transmission": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "gears": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "accelerationSeconds": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "generation": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        },
+        "marketStatus": {
+          "url": "https://newsroom.bmwgroup.com/apac/en-in/master-every-moment-the-all-new-bmw-x3-launched-in-india",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BMW India xDrive20 M Sport petrol, 48V mild hybrid. This remains in petrol scoring. Manufacturer gives 190 metric PS, consistent with 140 kW."
+        }
+      }
+    },
+    {
+      "id": "maruti-invicto-strong-hybrid-fa17c20a1442",
+      "fields": {
+        "officialEfficiency": 23.24
+      },
+      "specifications": {
+        "make": "Maruti Suzuki",
+        "bodyStyle": "MPV",
+        "transmission": "e-CVT automatic"
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2023/july/maruti-suzuki-launches-the-invicto-a-new-era-of-luxury-starting",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian strong-hybrid powertrain shared by several Invicto trims. Workbook label does not identify a trim; trim-specific price and features are not assigned."
+        },
+        "make": {
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2023/july/maruti-suzuki-launches-the-invicto-a-new-era-of-luxury-starting",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian strong-hybrid powertrain shared by several Invicto trims. Workbook label does not identify a trim; trim-specific price and features are not assigned."
+        },
+        "bodyStyle": {
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2023/july/maruti-suzuki-launches-the-invicto-a-new-era-of-luxury-starting",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian strong-hybrid powertrain shared by several Invicto trims. Workbook label does not identify a trim; trim-specific price and features are not assigned."
+        },
+        "transmission": {
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2023/july/maruti-suzuki-launches-the-invicto-a-new-era-of-luxury-starting",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Indian strong-hybrid powertrain shared by several Invicto trims. Workbook label does not identify a trim; trim-specific price and features are not assigned."
+        }
+      }
+    },
+    {
+      "id": "bmw-ix1-lwb-edrive20l-fbf4570a2cc9",
+      "fields": {
+        "officialEfficiency": 546,
+        "variant": "eDrive20L M Sport"
+      },
+      "specifications": {
+        "make": "BMW",
+        "bodyStyle": "SUV",
+        "dcChargingKw": 130
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        },
+        "variant": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        },
+        "make": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        },
+        "bodyStyle": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        },
+        "dcChargingKw": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        },
+        "marketStatus": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        },
+        "batteryKwh": {
+          "url": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Current India product page states 546 km MIDC and 66.4 kWh; launch documents reported 531 km MIDC. Publish the current manufacturer page with its cycle stated."
+        }
+      }
+    },
+    {
+      "id": "byd-seal-dynamic-5cd3c90b927c",
+      "fields": {
+        "batteryKwh": 61.44
+      },
+      "specifications": {
+        "make": "BYD",
+        "bodyStyle": "Sedan",
+        "drivetrain": "RWD",
+        "powerKw": 150,
+        "torqueNm": 310,
+        "accelerationSeconds": 7.5,
+        "batteryTechnology": "Blade LFP",
+        "lengthMm": 4800,
+        "widthMm": 1875,
+        "heightMm": 1460,
+        "wheelbaseMm": 2920,
+        "groundClearanceMm": 149,
+        "kerbKg": 1922,
+        "electricMotor": "Permanent magnet synchronous motor",
+        "acChargingKw": 7,
+        "dcChargingKw": 110,
+        "connector": "CCS2 (DC) / Type 2 (AC)",
+        "bootLitres": 400
+      },
+      "provenance": {
+        "batteryKwh": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "make": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "bodyStyle": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "drivetrain": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "powerKw": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "torqueNm": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "accelerationSeconds": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "batteryTechnology": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "lengthMm": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "widthMm": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "heightMm": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "wheelbaseMm": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "groundClearanceMm": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "kerbKg": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "electricMotor": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "acChargingKw": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "dcChargingKw": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "connector": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "bootLitres": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "marketStatus": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        },
+        "officialEfficiency": {
+          "url": "https://bydautoindia.com/bydseal",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "BYD India Dynamic column: 61.44 kWh, 510 km NEDC. The higher Premium and Performance share a different battery."
+        }
+      }
+    },
+    {
+      "id": "mahindra-be-6-pack-three-79-kwh-a053242d6785",
+      "fields": {},
+      "specifications": {
+        "make": "Mahindra",
+        "bodyStyle": "SUV",
+        "powerKw": 210,
+        "fastChargeMinutes": 20
+      },
+      "provenance": {
+        "make": {
+          "url": "https://www.mahindra.com/news-room/press-release/en/Mahindra-Democratises-Premium-EV-Technology-Announces-Top-Variant-Prices-of-BE-6-and-XEV-9e",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Manufacturer 79 kWh top variant launch lists certified 683 km MIDC P1+P2 and under 20 mins with 175 kW charging from 20% to 80%. Historic source does not verify continued orderability."
+        },
+        "bodyStyle": {
+          "url": "https://www.mahindra.com/news-room/press-release/en/Mahindra-Democratises-Premium-EV-Technology-Announces-Top-Variant-Prices-of-BE-6-and-XEV-9e",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Manufacturer 79 kWh top variant launch lists certified 683 km MIDC P1+P2 and under 20 mins with 175 kW charging from 20% to 80%. Historic source does not verify continued orderability."
+        },
+        "powerKw": {
+          "url": "https://www.mahindra.com/news-room/press-release/en/Mahindra-Democratises-Premium-EV-Technology-Announces-Top-Variant-Prices-of-BE-6-and-XEV-9e",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Manufacturer 79 kWh top variant launch lists certified 683 km MIDC P1+P2 and under 20 mins with 175 kW charging from 20% to 80%. Historic source does not verify continued orderability."
+        },
+        "fastChargeMinutes": {
+          "url": "https://www.mahindra.com/news-room/press-release/en/Mahindra-Democratises-Premium-EV-Technology-Announces-Top-Variant-Prices-of-BE-6-and-XEV-9e",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Manufacturer 79 kWh top variant launch lists certified 683 km MIDC P1+P2 and under 20 mins with 175 kW charging from 20% to 80%. Historic source does not verify continued orderability."
+        },
+        "officialEfficiency": {
+          "url": "https://www.mahindra.com/news-room/press-release/en/Mahindra-Democratises-Premium-EV-Technology-Announces-Top-Variant-Prices-of-BE-6-and-XEV-9e",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Manufacturer 79 kWh top variant launch lists certified 683 km MIDC P1+P2 and under 20 mins with 175 kW charging from 20% to 80%. Historic source does not verify continued orderability."
+        },
+        "batteryKwh": {
+          "url": "https://www.mahindra.com/news-room/press-release/en/Mahindra-Democratises-Premium-EV-Technology-Announces-Top-Variant-Prices-of-BE-6-and-XEV-9e",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Manufacturer 79 kWh top variant launch lists certified 683 km MIDC P1+P2 and under 20 mins with 175 kW charging from 20% to 80%. Historic source does not verify continued orderability."
+        }
+      }
+    },
+    {
+      "id": "mahindra-xev-9e-pack-one-59-kwh-d47da97d01d7",
+      "fields": {
+        "officialEfficiency": 542
+      },
+      "specifications": {
+        "make": "Mahindra",
+        "bodyStyle": "SUV",
+        "powerKw": 170,
+        "torqueNm": 380,
+        "drivetrain": "RWD"
+      },
+      "provenance": {
+        "officialEfficiency": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        },
+        "make": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        },
+        "bodyStyle": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        },
+        "powerKw": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        },
+        "torqueNm": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        },
+        "drivetrain": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        },
+        "batteryKwh": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Original variant is archived; Mahindra India 59 kWh Pack One brochure confirms 542 km MIDC P1+P2, replacing old 522 km."
+        }
+      }
+    },
+    {
+      "id": "mahindra-xev-9e-79-kwh-21b6e7f3d31e",
+      "fields": {},
+      "specifications": {
+        "make": "Mahindra",
+        "bodyStyle": "SUV",
+        "powerKw": 210,
+        "torqueNm": 380,
+        "drivetrain": "RWD"
+      },
+      "provenance": {
+        "make": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        },
+        "bodyStyle": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        },
+        "powerKw": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        },
+        "torqueNm": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        },
+        "drivetrain": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        },
+        "batteryKwh": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        },
+        "officialEfficiency": {
+          "url": "https://booking.mahindra.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/MXV9/5050-MAH-XEV-9e-Brochure-v18-AW-150DPI.pdf#page=1",
+          "retrievedAt": "2026-12-09",
+          "type": "manufacturer",
+          "confidence": "high",
+          "detail": "Historic 79 kWh configuration; two trim levels can share the same battery and label. Manufacturer India brochure states 656 km MIDC P1+P2."
+        }
+      }
+    }
+  ],
+  "archive": [
+    {
+      "id": "bmw-i4-edrive35-13d693dd9827",
+      "url": "https://www.carwale.com/bmw-cars/i4/",
+      "reason": "The eDrive35 is discontinued in India. The historic manufacturer spec sheet confirms 70.2 kWh gross for eDrive35, while the workbook 83.9 kWh belongs to eDrive40."
+    },
+    {
+      "id": "audi-q3-base-petrol-34466ed3f4db",
+      "url": "https://myaudi.in/en/news/0/2255/Audi-India-launches-the-all-new-Audi-Q3",
+      "reason": "The pre-October 2026 Q3 Base petrol row is superseded by the separately reviewed third-generation base Nova. Legacy price and specs cannot describe the new generation."
+    },
+    {
+      "id": "skoda-kodiaq-base-571d80f0e720",
+      "url": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq",
+      "reason": "The anonymous legacy Base row has seven seats, whereas the current base Lounge has five. Model-year 2026 Lounge and Sportline have their own variant records and prices."
+    }
+  ]
+}

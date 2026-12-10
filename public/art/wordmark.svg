@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 70">
+  <rect x="0" y="7" width="56" height="56" rx="12" fill="#cef373"/>
+  <path d="M34 19h9l-5 6h-9c-3 0-5 1-7 4l-3 4c-3 4-1 7 3 7h9l-5 6h-6C11 46 7 39 13 31l4-5c4-5 8-7 17-7Zm-5 11h12l-5 6H24l5-6Z" fill="#101510"/>
+  <text x="68" y="46" fill="currentColor" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1">Car Finder India</text>
+</svg>

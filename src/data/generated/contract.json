@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "number": 1,
+      "question": "Your budget",
+      "options": "Slider ₹5–100 lakh",
+      "purpose": "Filter: only cars between 55% and 100% of the budget"
+    },
+    {
+      "number": 2,
+      "question": "Does this budget mean",
+      "options": "Total on-road price / ex-showroom price",
+      "purpose": "Ex-showroom budget is compared against each car’s approximate ex-showroom price (on-road ÷ 1.17, or ÷ 1.10 for EV)"
+    },
+    {
+      "number": 3,
+      "question": "Seats you need",
+      "options": "Up to 4 / 5 / 6 to 7",
+      "purpose": "Filter by seats"
+    },
+    {
+      "number": 4,
+      "question": "Kilometres per day",
+      "options": "Slider 5–200",
+      "purpose": "Yearly distance and running cost"
+    },
+    {
+      "number": 5,
+      "question": "Share of city driving",
+      "options": "Slider 0–100%",
+      "purpose": "Hybrid gain and EV highway range loss"
+    },
+    {
+      "number": 6,
+      "question": "Traffic",
+      "options": "Light 0.3 / Moderate 0.6 / Heavy 1.0",
+      "purpose": "Hybrid city gain"
+    },
+    {
+      "number": 7,
+      "question": "Long trips of 300 km or more",
+      "options": "Never / a few times a year / monthly or more",
+      "purpose": "EV comfort score penalty"
+    },
+    {
+      "number": 8,
+      "question": "Years you will keep the car",
+      "options": "Under 3 (3) / about 5 (5) / 8 or more (8)",
+      "purpose": "Fuel cost over ownership"
+    },
+    {
+      "number": 9,
+      "question": "Home charger possible",
+      "options": "Yes / Maybe / No",
+      "purpose": "EV penalty or exclusion; EV charging price"
+    },
+    {
+      "number": 10,
+      "question": "Public fast chargers nearby",
+      "options": "Plenty / A few / None",
+      "purpose": "EV penalty or exclusion"
+    },
+    {
+      "number": 11,
+      "question": "Top priority",
+      "options": "Running cost / performance / safety / comfort / environment",
+      "purpose": "Weight 0.40 for the chosen one, 0.15 for each of the others"
+    }
+  ],
+  "scoring": [
+    {
+      "step": "Eligible cars",
+      "rule": "Seats ≥ needed. EVs excluded if no home charger and no public chargers. Price within 55%–100% of budget; if a type has none, the three closest cars below budget are used and the result says so."
+    },
+    {
+      "step": "Efficiency used",
+      "rule": "Real-world tested figure if we have one, otherwise official × 0.60 (petrol/hybrid) or × 0.75 (EV)."
+    },
+    {
+      "step": "Hybrid city adjustment",
+      "rule": "Efficiency × (1 + 0.30 × city share × traffic factor)."
+    },
+    {
+      "step": "EV highway adjustment",
+      "rule": "Efficiency × (1 − 0.20 × highway share)."
+    },
+    {
+      "step": "Running cost ₹/km",
+      "rule": "Petrol/hybrid: petrol price ÷ efficiency. EV: tariff × battery kWh ÷ range, using ₹4.20 with a home charger, otherwise ₹18 public charging."
+    },
+    {
+      "step": "Fuel cost over ownership",
+      "rule": "₹/km × km per day × 365 × years."
+    },
+    {
+      "step": "CO₂ g/km (calculated)",
+      "rule": "Petrol/hybrid: 2310 ÷ efficiency. EV: 720 × kWh ÷ range."
+    },
+    {
+      "step": "Cost score",
+      "rule": "10 × (cheapest ₹/km among eligible cars) ÷ (this car’s ₹/km). Cars with no verified mileage get the average cost score of similar cars."
+    },
+    {
+      "step": "Performance, comfort scores",
+      "rule": "Judgement-based estimates (1–10)."
+    },
+    {
+      "step": "Comfort adjustment for EVs",
+      "rule": "−2 for monthly long trips, −1 for a few a year; −1 if home charging or public chargers are only ‘maybe/few’; −1 if no home charger."
+    },
+    {
+      "step": "Safety score",
+      "rule": "9 where a 5-star rating was verified, otherwise a neutral 7."
+    },
+    {
+      "step": "Environment score",
+      "rule": "EV 9, hybrid 6, petrol 4 (design assumption)."
+    },
+    {
+      "step": "Final score",
+      "rule": "0.40 × priority factor + 0.15 × each of the other four factors."
+    },
+    {
+      "step": "Winner per type",
+      "rule": "Highest final score among eligible cars of that type. Best type overall = highest of the three."
+    },
+    {
+      "step": "EV vs petrol break-even",
+      "rule": "(EV price − petrol price) ÷ ((petrol ₹/km − EV ₹/km) × yearly km)."
+    }
+  ]
+}
