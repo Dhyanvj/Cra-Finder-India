@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Match your budget, routes and charging access with petrol, strong hybrid and electric vehicles.",
 };
 export default function FinderPage() {
-  const { cars, settings, gallery } = getCatalog();
+  const { cars, settings } = getCatalog();
   return (
     <main id="main" tabIndex={-1} className="shell">
       <header className="page-heading">
@@ -22,11 +22,7 @@ export default function FinderPage() {
       <noscript>
         <p>Enable JavaScript to calculate recommendations in your browser.</p>
       </noscript>
-      <Finder
-        cars={interactiveCatalogue(cars)}
-        settings={settings}
-        gallery={gallery}
-      />
+      <Finder cars={interactiveCatalogue(cars)} settings={settings} />
     </main>
   );
 }

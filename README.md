@@ -78,6 +78,8 @@ Keep one underlying file per view and share expressly illustrative model photos 
 
 The [gallery coverage report](reports/photo-coverage.md) and the [photo research intake](reports/photo-research-v3.md) document photo rights, generation applicability and missing assets. Earlier field sources and verification gaps are in the [legacy audit](reports/vehicle-research-v3.md). The concept hero was generated with the built-in ImageGen tool using the [creative brief in the implementation plan](reports/v2-plan.md).
 
+Locally supplied review images use `origin: "user-supplied"`, the original `sourceFilename`, and explicit `variantIds`. Store the optimized renditions in `public/images/` and keep the supplied originals outside the static export. Confirm redistribution rights before publication. The [supplied image audit](reports/supplied-image-audit.md) records the current intake and coverage gaps.
+
 ## Tests and release
 
 ```sh

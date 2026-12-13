@@ -9,6 +9,8 @@ import { fuels } from "./config";
 import { exShowroomPrice } from "./metrics";
 import type { Car, Settings } from "./schemas";
 
+export const cataloguePageSize = 12;
+
 export const sorts = {
   price: "Price, low to high",
   high: "Price, high to low",

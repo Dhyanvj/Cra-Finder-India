@@ -64,6 +64,7 @@ export default async function CarPage({ params }: PageProps) {
   const { cars, settings, gallery } = getCatalog();
   const car = cars.find(({ id }) => id === slug);
   if (!car) notFound();
+  const photos = photosFor(car, gallery);
   const spec = car.specifications;
   const archived = car.availabilityStatus === "unavailable";
   const rows = [
@@ -144,12 +145,7 @@ export default async function CarPage({ params }: PageProps) {
         </p>
       )}
       <div className={styles.detail}>
-        <CarGallery
-          key={car.id}
-          name={car.model}
-          photos={photosFor(car, gallery)}
-          priority
-        />
+        <CarGallery key={car.id} name={car.model} photos={photos} priority />
         <section className={styles.detailsPanel} aria-labelledby="key-specs">
           <h2 id="key-specs">At a glance</h2>
           <dl className={styles.specs}>
@@ -163,7 +159,7 @@ export default async function CarPage({ params }: PageProps) {
           <div className={styles.panelActions}>
             {!archived && (
               <>
-                <CompareButton car={car} />
+                <CompareButton car={car} photo={photos[0]} />
                 <ShortlistButton car={car} />
               </>
             )}

@@ -45,7 +45,7 @@ export function VehicleCard({
             <strong>{lakhPrice(price)}</strong>
             <small>{basis}</small>
           </div>
-          <CompareButton car={car} />
+          <CompareButton car={car} photo={photos[0]} />
           <ShortlistButton car={car} compact />
         </div>
       </div>

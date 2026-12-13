@@ -15,11 +15,12 @@ import {
   bodyStyles,
   budgetBands,
   manufacturer,
-  photoApplies,
+  photosFor,
   type Photo,
 } from "@/domain/catalogue";
 import {
   catalogueMatches,
+  cataloguePageSize,
   defaultFilters,
   initialCatalogueFilters,
   sorts,
@@ -29,12 +30,12 @@ import {
 } from "@/domain/catalogue-filters";
 import type { Car, Settings } from "@/domain/schemas";
 import { lakhPrice } from "@/lib/format";
+import { useVehicleGallery } from "@/lib/use-vehicle-gallery";
 import { VehicleCard } from "./VehicleCard";
 import { useShortlist } from "./Shortlist";
 import styles from "./filters.module.css";
 import catalogStyles from "./catalog.module.css";
 
-const pageSize = 12;
 const categories = [
   { id: "", label: "All" },
   { id: "P", label: "Petrol", icon: Fuel },
@@ -56,11 +57,11 @@ type SelectKey = Exclude<FilterKey, "saved" | "query" | "minimum" | "maximum">;
 export function CatalogFilters({
   cars,
   settings,
-  photos,
+  initialPhotos,
 }: {
   cars: Car[];
   settings: Settings;
-  photos: Photo[];
+  initialPhotos: Photo[];
 }) {
   const search = useSyncExternalStore(
     subscribeToUrl,
@@ -68,9 +69,15 @@ export function CatalogFilters({
     () => "",
   );
   const [changes, setChanges] = useState<Partial<CatalogueFilters>>({});
-  const [visible, setVisible] = useState(pageSize);
+  const [visible, setVisible] = useState(cataloguePageSize);
   const [drawerUsed, setDrawerUsed] = useState(false);
   const saved = useShortlist();
+  const photos = useVehicleGallery(
+    Boolean(search) ||
+      Object.keys(changes).length > 0 ||
+      visible > cataloguePageSize,
+    initialPhotos,
+  );
   const filters = useMemo(
     () => ({ ...initialCatalogueFilters(search), ...changes }),
     [search, changes],
@@ -80,13 +87,7 @@ export function CatalogFilters({
     [cars, settings, filters, saved],
   );
   const byId = useMemo(
-    () =>
-      new Map(
-        cars.map((car) => [
-          car.id,
-          photos.filter((photo) => photoApplies(photo, car)),
-        ]),
-      ),
+    () => new Map(cars.map((car) => [car.id, photosFor(car, photos)])),
     [cars, photos],
   );
   const makes = useMemo(
@@ -120,11 +121,11 @@ export function CatalogFilters({
       [key]: value,
       ...(key === "make" ? { model: "" } : {}),
     }));
-    setVisible(pageSize);
+    setVisible(cataloguePageSize);
   }
   function clear() {
     setChanges(defaultFilters);
-    setVisible(pageSize);
+    setVisible(cataloguePageSize);
   }
   function choose(
     key: SelectKey,
@@ -504,7 +505,7 @@ export function CatalogFilters({
           <button
             className="button button-outline"
             type="button"
-            onClick={() => setVisible((count) => count + pageSize)}
+            onClick={() => setVisible((count) => count + cataloguePageSize)}
           >
             Show more cars
           </button>

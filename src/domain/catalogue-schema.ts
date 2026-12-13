@@ -118,7 +118,7 @@ export const specificationsSchema = z.object({
 export const photoPath = z
   .string()
   .regex(/^\/images\/[a-z\d]+(?:-[a-z\d]+)*\.(?:webp|avif|png|jpe?g)$/i);
-export const photoSchema = z.object({
+const photoDetails = z.object({
   id: label.regex(/^[a-z\d-]+$/),
   path: photoPath,
   alt: label,
@@ -131,9 +131,7 @@ export const photoSchema = z.object({
     .min(1)
     .optional(),
   historical: z.boolean().optional(),
-  source: httpsUrl,
   permission: label,
-  licenseUrl: httpsUrl,
   attribution: label,
   date: z.iso.date(),
   illustrative: z.boolean(),
@@ -143,6 +141,22 @@ export const photoSchema = z.object({
     .array(z.object({ path: photoPath, width: z.number().int().positive() }))
     .optional(),
 });
+
+export const photoSchema = z.union([
+  photoDetails.extend({
+    origin: z.literal("user-supplied"),
+    sourceFilename: label.regex(
+      /^[^/\\\u0000-\u001f]+\.(?:png|jpe?g|webp|avif)$/i,
+    ),
+    source: z.null(),
+    licenseUrl: z.null(),
+  }),
+  photoDetails.extend({
+    origin: z.undefined().optional(),
+    source: httpsUrl,
+    licenseUrl: httpsUrl,
+  }),
+]);
 
 export type Photo = z.infer<typeof photoSchema>;
 

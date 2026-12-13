@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Compare petrol, strong hybrid and electric powertrains, then compare up to three India-market vehicle variants.",
 };
 export default function ComparePage() {
-  const { cars, settings, comparison, gallery } = getCatalog();
+  const { cars, settings, comparison } = getCatalog();
   return (
     <main id="main" tabIndex={-1} className="shell">
       <header className="page-heading">
@@ -19,11 +19,7 @@ export default function ComparePage() {
         </p>
       </header>
       <Comparison rows={comparison} settings={settings} />
-      <VehicleCompare
-        cars={interactiveCatalogue(cars)}
-        settings={settings}
-        gallery={gallery}
-      />
+      <VehicleCompare cars={interactiveCatalogue(cars)} settings={settings} />
     </main>
   );
 }

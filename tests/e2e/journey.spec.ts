@@ -206,7 +206,9 @@ test("handles no charging, public charging, conditional charging and high-budget
     prio: "perf",
   }).overall!.car;
   await expect(
-    results(page).getByText(highBudgetWinner.model, { exact: true }).first(),
+    results(page)
+      .getByRole("heading", { name: highBudgetWinner.model, exact: true })
+      .first(),
   ).toBeVisible();
 });
 
@@ -323,7 +325,68 @@ test("uses the advanced filters and clears browser preferences from the privacy 
   ).toHaveAttribute("aria-checked", "false");
 });
 
+test("uses the same supplied images in browse, shortlist, comparison and finder", async ({
+  page,
+}) => {
+  const photo = /\/images\/supplied-tata-punch-ev(?:-\d+)?\.webp$/;
+  const loaded = async (image: ReturnType<Page["locator"]>) => {
+    await image.scrollIntoViewIfNeeded();
+    await expect(image).toBeVisible();
+    await expect
+      .poll(() => image.evaluate((el) => (el as HTMLImageElement).currentSrc))
+      .toMatch(photo);
+    await expect
+      .poll(() => image.evaluate((el) => (el as HTMLImageElement).naturalWidth))
+      .toBeGreaterThan(0);
+    await expect(image).toHaveCSS("object-fit", "contain");
+  };
+  await page.goto("/cars/");
+  await page.getByRole("searchbox").fill("Tata Punch EV");
+  const card = page
+    .getByRole("article")
+    .filter({ hasText: punch.variant })
+    .last();
+  await loaded(card.getByRole("img", { name: /Tata Punch EV/ }).first());
+  await card.getByRole("button", { name: /^Save Tata Punch EV/ }).click();
+  await page.getByRole("button", { name: /Saved vehicles \(1\)/ }).click();
+  await expect(page.getByRole("article")).toHaveCount(1);
+  await loaded(card.getByRole("img", { name: /Tata Punch EV/ }).first());
+
+  await page.goto("/compare/");
+  await page.getByLabel("Add vehicle", { exact: true }).selectOption(punch.id);
+  await loaded(page.locator('[aria-label="Vehicle preview"] img'));
+  await button(page, "Add").click();
+  await loaded(
+    page.getByRole("complementary", { name: "Comparison tray" }).locator("img"),
+  );
+  await loaded(
+    page
+      .getByRole("figure", { name: /Tata Punch EV.*photo gallery/ })
+      .getByRole("img")
+      .first(),
+  );
+
+  await page.goto(keyRoute);
+  await loaded(
+    page
+      .getByRole("figure", { name: "Tata Punch EV photo gallery" })
+      .getByRole("img")
+      .first(),
+  );
+
+  await page.goto("/finder/");
+  await finish(page);
+  await waitForResults(page);
+  await loaded(
+    results(page)
+      .getByRole("img", { name: /Tata Punch EV/ })
+      .first(),
+  );
+});
+
 test("browses licensed gallery with thumbnails, keyboard, fullscreen focus and failure fallback", async ({
+  baseURL,
+  browser,
   page,
 }, info) => {
   await page.goto(galleryRoute);
@@ -373,14 +436,26 @@ test("browses licensed gallery with thumbnails, keyboard, fullscreen focus and f
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
   await expect(full).toBeFocused();
-  await page.route("**/images/v2-*.webp", (route) => route.abort());
-  await page.reload();
-  await expect(
-    gallery
-      .locator("div")
-      .filter({ hasText: /^Photo unavailable$/ })
-      .first(),
-  ).toBeVisible();
+  // A new context keeps WebKit's decoded image cache from serving the photo.
+  const brokenContext = await browser.newContext({
+    baseURL,
+    viewport: page.viewportSize() ?? undefined,
+  });
+  try {
+    await brokenContext.route("**/images/v2-camry*.webp", (route) =>
+      route.fulfill({ status: 404, body: "" }),
+    );
+    const broken = await brokenContext.newPage();
+    await broken.goto(galleryRoute);
+    await expect(
+      broken
+        .getByRole("figure", { name: "Toyota Camry photo gallery" })
+        .getByText("Photo unavailable", { exact: true })
+        .first(),
+    ).toBeVisible();
+  } finally {
+    await brokenContext.close();
+  }
 });
 
 test("respects reduced motion, persists manual theme and preserves a WebGL-disabled fallback", async ({

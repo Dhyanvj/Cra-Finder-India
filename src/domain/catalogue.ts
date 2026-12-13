@@ -63,7 +63,7 @@ export function transmissionMode(
 
 export function photoApplies(
   photo: Photo,
-  car: { id: string; model: string; variant: string },
+  car: { id: string; model: string; variant?: string },
 ) {
   if (photo.historical) return false;
   if (photo.variantIds) return photo.variantIds.includes(car.id);
@@ -73,4 +73,16 @@ export function photoApplies(
       photo.variant === car.variant ||
       photo.illustrative)
   );
+}
+
+export function photosFor(
+  car: { id: string; model: string; variant?: string },
+  gallery: readonly Photo[],
+) {
+  return gallery
+    .filter((photo) => photoApplies(photo, car))
+    .sort(
+      (a, b) =>
+        Number(b.variant === car.variant) - Number(a.variant === car.variant),
+    );
 }

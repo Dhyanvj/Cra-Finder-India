@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import { getCatalog, interactiveCatalogue } from "@/lib/car-repository";
 import { CatalogFilters } from "@/components/catalog/CatalogFilters";
+import { photoApplies } from "@/domain/catalogue";
+import {
+  catalogueMatches,
+  cataloguePageSize,
+  defaultFilters,
+} from "@/domain/catalogue-filters";
 
 export const metadata: Metadata = {
   title: "Explore cars",
@@ -10,6 +16,13 @@ export const metadata: Metadata = {
 export default function CarsPage() {
   const { cars, settings, gallery } = getCatalog();
   const active = interactiveCatalogue(cars);
+  const firstPage = catalogueMatches(active, settings, defaultFilters).slice(
+    0,
+    cataloguePageSize,
+  );
+  const initialPhotos = gallery.filter((photo) =>
+    firstPage.some((car) => photoApplies(photo, car)),
+  );
   return (
     <main id="main" tabIndex={-1} className="shell">
       <div className="page-heading">
@@ -21,7 +34,11 @@ export default function CarsPage() {
           selected.
         </p>
       </div>
-      <CatalogFilters cars={active} settings={settings} photos={gallery} />
+      <CatalogFilters
+        cars={active}
+        settings={settings}
+        initialPhotos={initialPhotos}
+      />
     </main>
   );
 }

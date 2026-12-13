@@ -1179,7 +1179,7 @@
         "missing": 158
       }
     },
-    "activePhotoCount": 17,
+    "activePhotoCount": 129,
     "additionsSha256": "1579d897c8965676cb2c76abe8f26289b34f31666bcbf01ba83af1734bb9fc83",
     "revisionsSha256": "dd23a6b82a3d85acb91eb955964d2bc101851bf5adef715755dfd0acff37ab04",
     "expansionSha256": "9220970f07b2bad6765b6f17a984430c281e877656fab0719c1a6fbcc067b0c8",
@@ -1234,9 +1234,122 @@
     "missingEvBatteryCapacity": 1,
     "missingEfficiencyActive": 59,
     "activeSafetyEvidence": 4,
-    "photoCount": 25,
-    "coveredVariants": 18,
-    "activePhotoCoverage": 16,
+    "photoCount": 137,
+    "suppliedPhotoCount": 112,
+    "coveredVariants": 138,
+    "activePhotoCoverage": 136,
+    "missingPhotos": [
+      {
+        "id": "honda-elevate-sv-petrol-8aa677d5bee3",
+        "model": "Honda Elevate",
+        "variant": "SV petrol"
+      },
+      {
+        "id": "skoda-kodiaq-rs-rs-b4a97e15e375",
+        "model": "Skoda Kodiaq RS",
+        "variant": "RS"
+      },
+      {
+        "id": "maruti-invicto-strong-hybrid-fa17c20a1442",
+        "model": "Maruti Invicto",
+        "variant": "Strong hybrid"
+      },
+      {
+        "id": "tata-curvv-ev-55-kwh-da7ec0967a35",
+        "model": "Tata Curvv EV",
+        "variant": "55 kWh"
+      },
+      {
+        "id": "bmw-i5-lwb-edrive-18efdb8c28f7",
+        "model": "BMW i5 LWB",
+        "variant": "eDrive35L M Sport"
+      },
+      {
+        "id": "tata-tiago-smart-petrol-mt-343100272bae",
+        "model": "Tata Tiago",
+        "variant": "Smart Petrol MT"
+      },
+      {
+        "id": "renault-kwid-evolution-1-0-mt-fbf0393e8424",
+        "model": "Renault Kwid",
+        "variant": "Evolution 1.0 MT"
+      },
+      {
+        "id": "honda-city-sv-petrol-mt-79d30e8e7a71",
+        "model": "Honda City",
+        "variant": "SV Petrol MT"
+      },
+      {
+        "id": "byd-atto-3-dynamic-49-92-kwh-dac6bf62066a",
+        "model": "BYD Atto 3",
+        "variant": "Dynamic 49.92 kWh"
+      },
+      {
+        "id": "kia-carens-clavis-hte-1-5-petrol-mt-7s-7b6bbc30795b",
+        "model": "Kia Carens Clavis",
+        "variant": "HTE 1.5 Petrol MT 7S"
+      },
+      {
+        "id": "tata-nexon-ev-creative-plus-30-kwh-b2d307b29650",
+        "model": "Tata Nexon EV",
+        "variant": "Creative Plus 30 kWh"
+      },
+      {
+        "id": "tata-harrier-ev-adventure-rwd-65-kwh-no-charger-a3bc6f5d4667",
+        "model": "Tata Harrier EV",
+        "variant": "Adventure RWD 65 kWh No Charger"
+      },
+      {
+        "id": "mahindra-xuv-3xo-ev-ax5-39-4-kwh-no-charger-1c7a0c829cc6",
+        "model": "Mahindra XUV 3XO EV",
+        "variant": "AX5 39.4 kWh No Charger"
+      },
+      {
+        "id": "toyota-urban-cruiser-taisor-e-1-2-petrol-mt-ecb3b2b0059c",
+        "model": "Toyota Urban Cruiser Taisor",
+        "variant": "E 1.2 Petrol MT"
+      },
+      {
+        "id": "hyundai-i20-n-line-n6-1-0-turbo-petrol-mt-b621b741494a",
+        "model": "Hyundai i20 N Line",
+        "variant": "N6 1.0 Turbo Petrol MT"
+      },
+      {
+        "id": "hyundai-venue-n-line-n6-1-0-turbo-petrol-dct-963eef353b84",
+        "model": "Hyundai Venue N Line",
+        "variant": "N6 1.0 Turbo Petrol DCT"
+      },
+      {
+        "id": "porsche-cayenne-electric-awd-standard-113-kwh-c0f60369ce4d",
+        "model": "Porsche Cayenne Electric",
+        "variant": "AWD Standard 113 kWh"
+      },
+      {
+        "id": "porsche-cayenne-3-0-v6-turbo-awd-tiptronic-24ab1051b919",
+        "model": "Porsche Cayenne",
+        "variant": "3.0 V6 Turbo AWD Tiptronic"
+      },
+      {
+        "id": "aston-martin-vantage-4-0-v8-twin-turbo-coupe-d3be7d139ba3",
+        "model": "Aston Martin Vantage",
+        "variant": "4.0 V8 Twin Turbo Coupe"
+      },
+      {
+        "id": "maserati-grecale-folgore-105-kwh-awd-f6be0a81f31e",
+        "model": "Maserati Grecale",
+        "variant": "Folgore 105 kWh AWD"
+      },
+      {
+        "id": "mg-hector-plus-sharp-pro-1-5-turbo-petrol-mt-7s-85c54c012864",
+        "model": "MG Hector Plus",
+        "variant": "Sharp Pro 1.5 Turbo Petrol MT 7S"
+      },
+      {
+        "id": "tata-sierra-ev-pure-rwd-63-kwh-no-charger-a2c5f42aeeae",
+        "model": "Tata Sierra EV",
+        "variant": "Pure RWD 63 kWh No Charger"
+      }
+    ],
     "missingApprovedPhotos": [
       {
         "id": "honda-elevate-sv-petrol-8aa677d5bee3",

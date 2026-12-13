@@ -269,7 +269,15 @@ export async function approvedGallery(
       });
     } else photo = photoSchema.parse(asset);
 
-    if (partial && !cars.some((car) => car.model === photo.model)) continue;
+    if (
+      partial &&
+      !cars.some((car) =>
+        photo.variantIds
+          ? photo.variantIds.includes(car.id)
+          : car.model === photo.model,
+      )
+    )
+      continue;
     if (ids.has(photo.id)) throw new Error(`Duplicate photo ID ${photo.id}`);
     ids.add(photo.id);
     if (
@@ -288,6 +296,17 @@ export async function approvedGallery(
       throw new Error(
         `Model-level photo ${photo.id} must be labelled illustrative`,
       );
+    const variantIds = photo.variantIds;
+    if (
+      photo.origin === "user-supplied" &&
+      (!variantIds ||
+        new Set(variantIds).size !== variantIds.length ||
+        cars.some(
+          (car) => variantIds.includes(car.id) && car.model !== photo.model,
+        ))
+    ) {
+      throw new Error(`Invalid model or variant scope for ${photo.id}`);
+    }
 
     const actual = await inspect(photo.path);
     if (actual.width !== photo.width || actual.height !== photo.height)

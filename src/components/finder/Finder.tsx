@@ -14,13 +14,13 @@ import {
   SlidersHorizontal,
   ClipboardCheck,
 } from "lucide-react";
-import type { Photo } from "@/domain/catalogue";
 import { rules } from "@/domain/config";
 import { choices, defaults, rangeFields, type Answers } from "@/domain/config";
 import { validateAnswers, type Car, type Settings } from "@/domain/schemas";
 import { recommend, type Recommendation } from "@/domain/recommend";
 import { vehiclePrice } from "@/domain/catalogue-filters";
 import { lakhPrice } from "@/lib/format";
+import { useVehicleGallery } from "@/lib/use-vehicle-gallery";
 import { ResultsRegion } from "../results/Results";
 import styles from "./finder.module.css";
 
@@ -253,14 +253,13 @@ function answerLabel(key: keyof Answers) {
 export function Finder({
   cars,
   settings,
-  gallery = [],
 }: {
   cars: Car[];
   settings: Settings;
-  gallery?: Photo[];
 }) {
   const [answers, setAnswers] = useState<Answers>({ ...defaults });
   const [step, setStep] = useState(0);
+  const gallery = useVehicleGallery(step > 0);
   const [expandedBudget, setExpandedBudget] = useState(false);
   const extendedMax = Math.max(
     rangeFields.budget.max,

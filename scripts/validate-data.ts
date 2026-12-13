@@ -83,6 +83,13 @@ check(
   "Active gallery coverage mismatch",
 );
 check(
+  active.length - report.currentCatalogue.activePhotoCoverage ===
+    report.currentCatalogue.missingPhotos.length &&
+    gallery.filter((photo) => photo.origin === "user-supplied").length ===
+      report.currentCatalogue.suppliedPhotoCount,
+  "Supplied photo report mismatch",
+);
+check(
   report.source.sha256 === metadata.sha256,
   "Data report belongs to a different import",
 );

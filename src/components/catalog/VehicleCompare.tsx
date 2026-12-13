@@ -2,15 +2,16 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { CarGallery } from "./CarGallery";
+import { CarGallery, VehicleThumbnail } from "./CarGallery";
 import { ShortlistButton } from "./Shortlist";
-import { photoApplies, type Photo } from "@/domain/catalogue";
+import { photosFor } from "@/domain/catalogue";
 import { verifiedStars } from "@/domain/catalogue-filters";
 import { useCompare } from "./CompareContext";
 import { fuelLabels } from "@/domain/config";
 import { exShowroomPrice } from "@/domain/metrics";
 import type { Car, Settings } from "@/domain/schemas";
 import { lakhPrice, numeric, perKm, rounded } from "@/lib/format";
+import { useVehicleGallery } from "@/lib/use-vehicle-gallery";
 import styles from "./catalog.module.css";
 
 const value = (amount: number | null | undefined, unit: string) =>
@@ -18,16 +19,15 @@ const value = (amount: number | null | undefined, unit: string) =>
 export function VehicleCompare({
   cars,
   settings,
-  gallery = [],
 }: {
   cars: Car[];
   settings: Settings;
-  gallery?: Photo[];
 }) {
   const { selection, toggle, clear } = useCompare();
   const [choice, setChoice] = useState("");
   const [term, setTerm] = useState("");
   const [basis, setBasis] = useState<"on" | "ex">("on");
+  const gallery = useVehicleGallery(Boolean(choice) || selection.length > 0);
   const selected = selection.flatMap(
     ({ id }) => cars.find((car) => car.id === id) ?? [],
   );
@@ -40,6 +40,8 @@ export function VehicleCompare({
           .includes(term.trim().toLowerCase()),
     )
     .sort((a, b) => a.model.localeCompare(b.model));
+  const chosen = options.find(({ id }) => id === choice);
+  const chosenPhoto = chosen && photosFor(chosen, gallery)[0];
   const rows: {
     name: string;
     read: (car: Car) => string;
@@ -174,11 +176,10 @@ export function VehicleCompare({
           <button
             type="button"
             className="button button-primary"
-            disabled={!choice || selected.length === 3}
+            disabled={!chosen || selected.length === 3}
             onClick={() => {
-              const car = cars.find(({ id }) => id === choice);
-              if (car) {
-                toggle(car);
+              if (chosen) {
+                toggle(chosen, chosenPhoto);
                 setChoice("");
                 setTerm("");
               }
@@ -205,6 +206,18 @@ export function VehicleCompare({
             </button>
           )}
         </div>
+        {chosen && chosenPhoto && (
+          <div
+            className={styles.choicePreview}
+            role="group"
+            aria-label="Vehicle preview"
+          >
+            <VehicleThumbnail photo={chosenPhoto} />
+            <span>
+              {chosen.model} · {chosen.variant}
+            </span>
+          </div>
+        )}
       </div>
       {selected.length ? (
         <>
@@ -217,7 +230,7 @@ export function VehicleCompare({
                 <h3>{car.model}</h3>
                 <p>{car.variant}</p>
                 <CarGallery
-                  photos={gallery.filter((photo) => photoApplies(photo, car))}
+                  photos={photosFor(car, gallery)}
                   name={`${car.model} ${car.variant}`}
                   compact
                 />

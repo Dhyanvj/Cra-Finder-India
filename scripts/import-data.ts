@@ -653,6 +653,11 @@ export async function importCatalog(
   const active = live.filter((car) => car.availabilityStatus !== "unavailable");
   const covered = (car: Car) =>
     gallery.some((photo) => photoApplies(photo, car));
+  const licensed = gallery.filter((photo) => photo.origin !== "user-supplied");
+  const missingPhotos = (photos: typeof gallery) =>
+    active
+      .filter((car) => !photos.some((photo) => photoApplies(photo, car)))
+      .map(({ id, model, variant }) => ({ id, model, variant }));
   const specificationApplicability = new Map<
     string,
     (typeof specificationGroups)[number]["applies"]
@@ -763,11 +768,11 @@ export async function importCatalog(
         (car) => car.legacySafety || car.specifications?.safety,
       ).length,
       photoCount: gallery.length,
+      suppliedPhotoCount: gallery.length - licensed.length,
       coveredVariants: live.filter(covered).length,
       activePhotoCoverage: active.filter(covered).length,
-      missingApprovedPhotos: active
-        .filter((car) => !covered(car))
-        .map(({ id, model, variant }) => ({ id, model, variant })),
+      missingPhotos: missingPhotos(gallery),
+      missingApprovedPhotos: missingPhotos(licensed),
     },
   };
   const parent = dirname(output);

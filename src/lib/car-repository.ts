@@ -5,7 +5,7 @@ import glossary from "../data/generated/glossary.json";
 import metadata from "../data/generated/metadata.json";
 import gallery from "../data/generated/gallery.json";
 import manifest from "../../public/assets-manifest.json";
-import { photoApplies, type Photo } from "../domain/catalogue";
+export { photosFor } from "../domain/catalogue";
 import { photoSchema } from "../domain/catalogue-schema";
 import { z } from "zod";
 import {
@@ -34,18 +34,6 @@ export function getCatalog() {
         catalogMetadata.availableImages.includes(filename),
       ),
   };
-}
-
-export function photosFor(
-  car: Pick<Car, "id" | "model" | "variant">,
-  gallery: readonly Photo[],
-) {
-  return gallery
-    .filter((photo) => photoApplies(photo, car))
-    .sort(
-      (a, b) =>
-        Number(b.variant === car.variant) - Number(a.variant === car.variant),
-    );
 }
 
 export function interactiveCatalogue(cars: Car[]): Car[] {

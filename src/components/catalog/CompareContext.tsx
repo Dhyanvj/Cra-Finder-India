@@ -3,12 +3,16 @@
 import Link from "next/link";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { Scale, X } from "lucide-react";
+import { photosFor, type Photo } from "@/domain/catalogue";
+import { useVehicleGallery } from "@/lib/use-vehicle-gallery";
+import { VehicleThumbnail } from "./CarGallery";
 import styles from "./catalog.module.css";
 
-type Selection = { id: string; model: string; variant?: string };
+type Vehicle = { id: string; model: string; variant?: string };
+type Selection = Vehicle & { photo?: Photo };
 type CompareState = {
   selection: Selection[];
-  toggle: (car: Selection) => void;
+  toggle: (car: Vehicle, photo?: Photo) => void;
   clear: () => void;
 };
 const CompareContext = createContext<CompareState | null>(null);
@@ -16,14 +20,15 @@ const CompareContext = createContext<CompareState | null>(null);
 export function CompareProvider({ children }: { children: ReactNode }) {
   const [selection, setSelection] = useState<Selection[]>([]);
   const [status, setStatus] = useState("");
-  function toggle(car: Selection) {
+  const gallery = useVehicleGallery(selection.some(({ photo }) => !photo));
+  function toggle(car: Vehicle, photo?: Photo) {
     if (selection.some(({ id }) => id === car.id)) {
       setSelection((list) => list.filter(({ id }) => id !== car.id));
       setStatus(`${car.model} removed from comparison.`);
     } else if (selection.length < 3) {
       setSelection((list) => [
         ...list,
-        { id: car.id, model: car.model, variant: car.variant },
+        { id: car.id, model: car.model, variant: car.variant, photo },
       ]);
       setStatus(`${car.model} added to comparison.`);
     } else
@@ -45,23 +50,27 @@ export function CompareProvider({ children }: { children: ReactNode }) {
             <Scale size={17} aria-hidden="true" /> {selection.length}/3 selected
           </span>
           <ul>
-            {selection.map((car) => (
-              <li key={car.id}>
-                <button
-                  type="button"
-                  className={styles.trayRemove}
-                  aria-label={`Remove ${car.model}${selection.filter((item) => item.model === car.model).length > 1 ? ` ${car.variant}` : ""} from comparison`}
-                  onClick={() => toggle(car)}
-                >
-                  {car.model}
-                  {selection.filter((item) => item.model === car.model).length >
-                  1
-                    ? ` · ${car.variant}`
-                    : ""}
-                  <X size={14} aria-hidden="true" />
-                </button>
-              </li>
-            ))}
+            {selection.map((car) => {
+              const photo = car.photo ?? photosFor(car, gallery)[0];
+              return (
+                <li key={car.id}>
+                  <button
+                    type="button"
+                    className={styles.trayRemove}
+                    aria-label={`Remove ${car.model}${selection.filter((item) => item.model === car.model).length > 1 ? ` ${car.variant}` : ""} from comparison`}
+                    onClick={() => toggle(car)}
+                  >
+                    {photo && <VehicleThumbnail photo={photo} />}
+                    {car.model}
+                    {selection.filter((item) => item.model === car.model)
+                      .length > 1
+                      ? ` · ${car.variant}`
+                      : ""}
+                    <X size={14} aria-hidden="true" />
+                  </button>
+                </li>
+              );
+            })}
           </ul>
           <Link
             href="/compare/#vehicle-compare"
@@ -82,7 +91,7 @@ export function useCompare() {
   return value;
 }
 
-export function CompareButton({ car }: { car: Selection }) {
+export function CompareButton({ car, photo }: { car: Vehicle; photo?: Photo }) {
   const { selection, toggle } = useCompare();
   const selected = selection.some(({ id }) => id === car.id);
   return (
@@ -91,7 +100,7 @@ export function CompareButton({ car }: { car: Selection }) {
       className="button button-outline"
       aria-label={`${selected ? "Added to compare" : "Compare"} ${car.model}${car.variant ? ` ${car.variant}` : ""}`}
       aria-pressed={selected}
-      onClick={() => toggle(car)}
+      onClick={() => toggle(car, photo)}
     >
       {selected ? "Added to compare" : "Compare"}
     </button>

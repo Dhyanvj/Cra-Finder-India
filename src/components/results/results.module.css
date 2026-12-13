@@ -250,6 +250,11 @@
   font-size: 0.84rem;
   padding: 7px 10px;
 }
+.alternative {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
 .charts {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

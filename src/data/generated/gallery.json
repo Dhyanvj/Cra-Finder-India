@@ -7,9 +7,7 @@
     "model": "Mahindra XEV 9e",
     "year": null,
     "variant": null,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_XEV_9E.jpg&oldid=1299033111",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Cppfront · CC0 1.0 Universal · resized · model-level exterior",
     "date": "2026-12-09",
     "illustrative": true,
@@ -24,7 +22,9 @@
         "path": "/images/v2-xev-9e-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_XEV_9E.jpg&oldid=1299033111",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "xev-9e-side",
@@ -34,9 +34,7 @@
     "model": "Mahindra XEV 9e",
     "year": null,
     "variant": null,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_101.jpg&oldid=1091988611",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Gpkp · CC BY-SA 4.0 · resized · model-level exterior",
     "date": "2026-12-09",
     "illustrative": true,
@@ -51,7 +49,9 @@
         "path": "/images/v2-xev-9e-side-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_101.jpg&oldid=1091988611",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "xev-9e-dashboard",
@@ -61,9 +61,7 @@
     "model": "Mahindra XEV 9e",
     "year": null,
     "variant": null,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_119.jpg&oldid=1110988454",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Gpkp · CC BY-SA 4.0 · resized · display vehicle, interior may vary by trim",
     "date": "2026-12-09",
     "illustrative": true,
@@ -78,7 +76,9 @@
         "path": "/images/v2-xev-9e-dashboard-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_119.jpg&oldid=1110988454",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "xev-9e-cabin",
@@ -88,9 +88,7 @@
     "model": "Mahindra XEV 9e",
     "year": null,
     "variant": null,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_15.jpg&oldid=1284814600",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Gpkp · CC BY-SA 4.0 · resized · display vehicle, interior may vary by trim",
     "date": "2026-12-09",
     "illustrative": true,
@@ -105,7 +103,9 @@
         "path": "/images/v2-xev-9e-cabin-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Green_Vehicle_Expo_2025_(Bangalore_International_Exhibition_Centre)_15.jpg&oldid=1284814600",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "punch-ev-front",
@@ -116,9 +116,7 @@
     "year": null,
     "variant": null,
     "historical": true,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_107.jpg&oldid=1219921377",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Gpkp · CC BY-SA 4.0 · resized · 2025 exhibit showing earlier styling, before the 40 kWh trim",
     "date": "2026-12-09",
     "illustrative": true,
@@ -129,7 +127,9 @@
         "path": "/images/v2-punch-ev-front-640.webp",
         "width": 640
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_107.jpg&oldid=1219921377",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "punch-ev-charging",
@@ -140,9 +140,7 @@
     "year": null,
     "variant": null,
     "historical": true,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Tata_punch.ev.jpg&oldid=1279918655",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "VideshiBhaktNRI · CC0 1.0 Universal · resized · 2024 photo showing earlier styling, before the 40 kWh trim",
     "date": "2026-12-09",
     "illustrative": true,
@@ -153,7 +151,9 @@
         "path": "/images/v2-punch-ev-charging-640.webp",
         "width": 640
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Tata_punch.ev.jpg&oldid=1279918655",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "creta-front",
@@ -163,9 +163,7 @@
     "model": "Hyundai Creta",
     "year": 2024,
     "variant": "1.5 MPi SX(O)",
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png&oldid=1206924852",
     "permission": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "attribution": "CARS WORLD Kannada · CC BY 3.0 · resized · Indian-market SX(O) trim shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -180,7 +178,9 @@
         "path": "/images/v2-creta-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png&oldid=1206924852",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
   },
   {
     "id": "elevate-front",
@@ -191,9 +191,7 @@
     "year": 2023,
     "variant": "VX",
     "historical": true,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:2023_Honda_Elevate_VX_(India)_front_view.jpg&oldid=1250808489",
     "permission": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "attribution": "Hulchul TV · CC BY 3.0 · resized · Indian-market VX trim shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -204,7 +202,9 @@
         "path": "/images/v2-elevate-front-640.webp",
         "width": 640
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2023_Honda_Elevate_VX_(India)_front_view.jpg&oldid=1250808489",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
   },
   {
     "id": "elevate-expo",
@@ -215,9 +215,7 @@
     "year": null,
     "variant": "ADV",
     "historical": true,
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_69.jpg&oldid=1252225025",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Gpkp · CC BY-SA 4.0 · resized · Indian-market ADV edition shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -228,7 +226,9 @@
         "path": "/images/v2-elevate-expo-640.webp",
         "width": 640
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_69.jpg&oldid=1252225025",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "dzire-front",
@@ -238,9 +238,7 @@
     "model": "Maruti Dzire",
     "year": 2024,
     "variant": "ZXI+",
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Suzuki_Dzire_2024_ZXI%2B.jpg&oldid=1202349137",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Sant1207ug · CC BY-SA 4.0 · resized · Indian-market ZXI+ trim shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -255,7 +253,9 @@
         "path": "/images/v2-dzire-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Suzuki_Dzire_2024_ZXI%2B.jpg&oldid=1202349137",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "camry-front",
@@ -265,9 +265,7 @@
     "model": "Toyota Camry",
     "year": 2025,
     "variant": "2.5 V HEV",
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Toyota_Camry_2.5_V_HEV_Hybrid_2025_(1).jpg&oldid=1238140017",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Captainmorlypogi1959 · CC0 1.0 Universal · resized · Philippines-market exterior shown, Indian trim details may vary",
     "date": "2026-12-09",
     "illustrative": true,
@@ -282,7 +280,9 @@
         "path": "/images/v2-camry-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Toyota_Camry_2.5_V_HEV_Hybrid_2025_(1).jpg&oldid=1238140017",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "camry-rear",
@@ -292,9 +292,7 @@
     "model": "Toyota Camry",
     "year": 2025,
     "variant": "2.5 HEV",
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:2025_Toyota_Camry_(XV80)_2.5_HEV_(Rear).jpg&oldid=1304190740",
     "permission": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Hdbdp4 · CC BY 4.0 · resized · Malaysia-market exterior shown, Indian trim details may vary",
     "date": "2026-12-09",
     "illustrative": true,
@@ -309,7 +307,9 @@
         "path": "/images/v2-camry-rear-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2025_Toyota_Camry_(XV80)_2.5_HEV_(Rear).jpg&oldid=1304190740",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "id": "v3-alto-front",
@@ -322,9 +322,7 @@
     "variantIds": [
       "maruti-alto-k10-std-o-mt-6a581e672f7d"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Maruti_Suzuki_Alto_K10_-_front.jpg&oldid=1213538496",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Vis M · CC BY-SA 4.0 · resized · Indian third-generation exterior, pictured trim unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -339,7 +337,9 @@
         "path": "/images/v3-alto-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Maruti_Suzuki_Alto_K10_-_front.jpg&oldid=1213538496",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "v3-celerio-front",
@@ -352,9 +352,7 @@
     "variantIds": [
       "maruti-celerio-lxi-mt-dd9ff4b971b5"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:2021_Maruti_Suzuki_Celerio_ZXi_(India)_front_view_01.png&oldid=999875150",
     "permission": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "attribution": "Exhibit Magazine · CC BY 3.0 · resized · Indian ZXi trim shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -369,7 +367,9 @@
         "path": "/images/v3-celerio-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2021_Maruti_Suzuki_Celerio_ZXi_(India)_front_view_01.png&oldid=999875150",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
   },
   {
     "id": "v3-fronx-front",
@@ -382,9 +382,7 @@
     "variantIds": [
       "maruti-fronx-sigma-1-2-petrol-mt-75dd4df190db"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:2023_Suzuki_Fronx_1.2_Delta%2B_(India)_front_view.png&oldid=1000084492",
     "permission": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "attribution": "HARSHIT 0008 · CC BY 3.0 · resized · Indian petrol Delta+ trim shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -399,7 +397,9 @@
         "path": "/images/v3-fronx-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:2023_Suzuki_Fronx_1.2_Delta%2B_(India)_front_view.png&oldid=1000084492",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
   },
   {
     "id": "v3-hyryder-front",
@@ -412,9 +412,7 @@
     "variantIds": [
       "toyota-urban-cruiser-hyryder-s-strong-hybrid-e-drive-0f46b7d16bd4"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Toyota_Urban_Cruiser_Hyryder_strong_hybrid.jpg&oldid=981177006",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Tannerdhi · CC BY-SA 4.0 · prior crop by Alex Neman · resized · Indian strong hybrid exterior, pictured trim unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -429,7 +427,9 @@
         "path": "/images/v3-hyryder-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Toyota_Urban_Cruiser_Hyryder_strong_hybrid.jpg&oldid=981177006",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "v3-s-presso-front",
@@ -442,9 +442,7 @@
     "variantIds": [
       "maruti-s-presso-std-o-mt-4d9e61420e4f"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Maruti_s_presso.jpg&oldid=1200825195",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Kasyap · CC0 1.0 Universal · resized · Indian exterior, pictured trim unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -459,7 +457,9 @@
         "path": "/images/v3-s-presso-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Maruti_s_presso.jpg&oldid=1200825195",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "v3-thar-roxx-dirt",
@@ -472,9 +472,7 @@
     "variantIds": [
       "mahindra-thar-roxx-top-81094c6f02d2"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_Thar_ROXX_on_dirt.jpg&oldid=1237308522",
     "permission": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "The Drivers Hub · CC BY 4.0 · resized · Indian five-door model shown, pictured trim and powertrain unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -489,7 +487,9 @@
         "path": "/images/v3-thar-roxx-dirt-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_Thar_ROXX_on_dirt.jpg&oldid=1237308522",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "id": "v3-xuv-3xo-front",
@@ -502,9 +502,7 @@
     "variantIds": [
       "mahindra-xuv-3xo-mx1-turbo-petrol-mt-388259a6939d"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_XUV_3XO_2025.jpg&oldid=1142097311",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Sreedit · CC0 1.0 Universal · resized · 3XO combustion model shown, pictured trim unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -519,7 +517,9 @@
         "path": "/images/v3-xuv-3xo-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_XUV_3XO_2025.jpg&oldid=1142097311",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "v3-ev-vitara-front",
@@ -532,9 +532,7 @@
     "variantIds": [
       "maruti-e-vitara-delta-49-kwh-8cf4b1b1dda8"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Suzuki_e_Vitara_Z_4WD.jpg&oldid=1165154824",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "TTTNIS · CC0 1.0 Universal · resized · Japan-market Z 4WD exterior shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -549,7 +547,9 @@
         "path": "/images/v3-ev-vitara-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Suzuki_e_Vitara_Z_4WD.jpg&oldid=1165154824",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "v3-triber-rear",
@@ -562,9 +562,7 @@
     "variantIds": [
       "renault-triber-authentic-1-0-mt-47ecf7d65619"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_32.jpg&oldid=1286978610",
     "permission": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Gpkp · CC BY-SA 4.0 · resized · Indian 2025 facelift display car, pictured trim unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -579,7 +577,9 @@
         "path": "/images/v3-triber-rear-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:4th_International_Auto_Show,_Bangalore_(2025)_32.jpg&oldid=1286978610",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "v3-be6-front",
@@ -592,9 +592,7 @@
     "variantIds": [
       "mahindra-be-6-pack-three-79-kwh-a053242d6785"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_BE6_pic_1_(cropped).jpg&oldid=1298854712",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Cppfront · CC0 1.0 Universal · prior crop by TKOIII · resized · Original Indian BE 6 exterior, pictured trim unspecified",
     "date": "2026-12-09",
     "illustrative": true,
@@ -609,7 +607,9 @@
         "path": "/images/v3-be6-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mahindra_BE6_pic_1_(cropped).jpg&oldid=1298854712",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "v3-cla-c174",
@@ -622,9 +622,7 @@
     "variantIds": [
       "mercedes-benz-cla-electric-200-58-kwh-73305bd230db"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2026)_(55212233029).jpg&oldid=1299003229",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Charles from Port Chester, New York · CC0 1.0 Universal · resized · Same-generation C174 electric body, US-market 250+ shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -639,7 +637,9 @@
         "path": "/images/v3-cla-c174-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2026)_(55212233029).jpg&oldid=1299003229",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "id": "v3-kia-ev9-front",
@@ -652,9 +652,7 @@
     "variantIds": [
       "kia-ev9-gt-line-awd-99-8-kwh-6s-7aa027f4f233"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Kia_EV9_GT-Line_AWD_(2024)_(53625020089).jpg&oldid=1306228564",
     "permission": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "attribution": "Charles from Port Chester, New York · CC BY 2.0 · resized · Same-generation GT-Line AWD, US-market vehicle shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -669,7 +667,9 @@
         "path": "/images/v3-kia-ev9-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Kia_EV9_GT-Line_AWD_(2024)_(53625020089).jpg&oldid=1306228564",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   {
     "id": "v3-seltos-us-front",
@@ -682,9 +682,7 @@
     "variantIds": [
       "kia-seltos-hte-1-5-petrol-mt-bafa383df1ef"
     ],
-    "source": "https://commons.wikimedia.org/w/index.php?title=File:Kia_Seltos_X-Line_(2026)_(55210679165).jpg&oldid=1298549935",
     "permission": "CC0 1.0 Universal",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "attribution": "Charles from Port Chester, New York · CC0 1.0 Universal · resized · Second-generation exterior, US-market X-Line trim shown",
     "date": "2026-12-09",
     "illustrative": true,
@@ -699,6 +697,4046 @@
         "path": "/images/v3-seltos-us-front-768.webp",
         "width": 768
       }
-    ]
+    ],
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Kia_Seltos_X-Line_(2026)_(55210679165).jpg&oldid=1298549935",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "supplied-audi-a4",
+    "path": "/images/supplied-audi-a4.webp",
+    "alt": "Audi A4, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Audi A4",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "audi-a4-base-petrol-b85c78ce7042"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1005,
+    "height": 496,
+    "responsive": [
+      {
+        "path": "/images/supplied-audi-a4-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-audi-a4-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-audi-a4-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "audi a 4 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-audi-a6",
+    "path": "/images/supplied-audi-a6.webp",
+    "alt": "Audi A6, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Audi A6",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "audi-a6-premium-plus-45-tfsi-3f2ee85ec1c7"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 715,
+    "responsive": [
+      {
+        "path": "/images/supplied-audi-a6-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-audi-a6-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-audi-a6-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "audi a6 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-audi-q3",
+    "path": "/images/supplied-audi-q3.webp",
+    "alt": "Audi Q3, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Audi Q3",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "audi-q3-nova-2-0-tfsi-quattro-f9a56d8cb105"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1081,
+    "height": 562,
+    "responsive": [
+      {
+        "path": "/images/supplied-audi-q3-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-audi-q3-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-audi-q3-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "audi q3 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-audi-q5",
+    "path": "/images/supplied-audi-q5.webp",
+    "alt": "Audi Q5, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Audi Q5",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "audi-q5-premium-plus-45-tfsi-71cb7ffa1c14"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1100,
+    "height": 607,
+    "responsive": [
+      {
+        "path": "/images/supplied-audi-q5-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-audi-q5-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-audi-q5-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "audi q5 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-2-series-gran-coupe",
+    "path": "/images/supplied-bmw-2-series-gran-coupe.webp",
+    "alt": "BMW 2 Series Gran Coupe, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BMW 2 Series Gran Coupe",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-2-series-gran-coupe-218i-m-sport-25fe019f8ad5"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 997,
+    "height": 497,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-2-series-gran-coupe-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-2-series-gran-coupe-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-2-series-gran-coupe-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw 2 series gran coupe .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-i7",
+    "path": "/images/supplied-bmw-i7.webp",
+    "alt": "BMW i7, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BMW i7",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-i7-50-xdrive-m-sport-112-5-kwh-ef0d1356954d"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 570,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-i7-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-i7-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-i7-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw i7 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-ix1-lwb",
+    "path": "/images/supplied-bmw-ix1-lwb.webp",
+    "alt": "BMW iX1 LWB, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "BMW iX1 LWB",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-ix1-lwb-edrive20l-fbf4570a2cc9"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 952,
+    "height": 557,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-ix1-lwb-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-ix1-lwb-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-ix1-lwb-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw ix1 ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-m2",
+    "path": "/images/supplied-bmw-m2.webp",
+    "alt": "BMW M2, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BMW M2",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-m2-3-0-turbo-rwd-m-steptronic-d40d717fa034"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 637,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-m2-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-m2-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-m2-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw m2 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-m340i",
+    "path": "/images/supplied-bmw-m340i.webp",
+    "alt": "BMW M340i, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BMW M340i",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-m340i-xdrive-be0c5d31a803"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1087,
+    "height": 497,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-m340i-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-m340i-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-m340i-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw m340i .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-x3",
+    "path": "/images/supplied-bmw-x3.webp",
+    "alt": "BMW X3, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BMW X3",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-x3-xdrive20-6b53846c8e42"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 997,
+    "height": 572,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-x3-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-x3-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-x3-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw x 3 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-bmw-x1",
+    "path": "/images/supplied-bmw-x1.webp",
+    "alt": "BMW X1, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "BMW X1",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "bmw-x1-sdrive18i-m-sport-2b78be386251"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1016,
+    "height": 537,
+    "responsive": [
+      {
+        "path": "/images/supplied-bmw-x1-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-bmw-x1-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-bmw-x1-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "bmw x1 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-byd-emax-7",
+    "path": "/images/supplied-byd-emax-7.webp",
+    "alt": "BYD eMAX 7, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BYD eMAX 7",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "byd-emax-7-comfort-71-8-kwh-7s-a483e430d830"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 936,
+    "height": 517,
+    "responsive": [
+      {
+        "path": "/images/supplied-byd-emax-7-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-byd-emax-7-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-byd-emax-7-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "byd emax 7 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-byd-seal",
+    "path": "/images/supplied-byd-seal.webp",
+    "alt": "BYD Seal, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "BYD Seal",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "byd-seal-dynamic-5cd3c90b927c"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1111,
+    "height": 565,
+    "responsive": [
+      {
+        "path": "/images/supplied-byd-seal-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-byd-seal-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-byd-seal-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "byd seal .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-byd-sealion-7",
+    "path": "/images/supplied-byd-sealion-7.webp",
+    "alt": "BYD Sealion 7, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "BYD Sealion 7",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "byd-sealion-7-premium-317e8b4189ff"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1117,
+    "height": 596,
+    "responsive": [
+      {
+        "path": "/images/supplied-byd-sealion-7-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-byd-sealion-7-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-byd-sealion-7-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "byd sealion 7 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-citroen-aircross-x",
+    "path": "/images/supplied-citroen-aircross-x.webp",
+    "alt": "Citroën Aircross X, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Citroën Aircross X",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "citroen-aircross-x-you-1-2-turbo-petrol-mt-7s-f94c1f15ba1a"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 713,
+    "responsive": [
+      {
+        "path": "/images/supplied-citroen-aircross-x-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-citroen-aircross-x-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-citroen-aircross-x-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "citroen aircross x .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-citroen-basalt-x",
+    "path": "/images/supplied-citroen-basalt-x.webp",
+    "alt": "Citroën Basalt X, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Citroën Basalt X",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "citroen-basalt-x-you-1-2-petrol-mt-1b816251cef3"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 698,
+    "responsive": [
+      {
+        "path": "/images/supplied-citroen-basalt-x-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-citroen-basalt-x-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-citroen-basalt-x-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "citroen basalt x .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-citroen-c3-x",
+    "path": "/images/supplied-citroen-c3-x.webp",
+    "alt": "Citroën C3 X, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Citroën C3 X",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "citroen-c3-x-live-1-2-petrol-mt-4029e83aeb4e"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 714,
+    "responsive": [
+      {
+        "path": "/images/supplied-citroen-c3-x-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-citroen-c3-x-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-citroen-c3-x-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "citroen c3 x .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-citroen-ec3-x",
+    "path": "/images/supplied-citroen-ec3-x.webp",
+    "alt": "Citroën eC3 X, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Citroën eC3 X",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "citroen-ec3-x-live-29-2-kwh-battery-included-11e4d4f1e021"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 748,
+    "responsive": [
+      {
+        "path": "/images/supplied-citroen-ec3-x-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-citroen-ec3-x-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-citroen-ec3-x-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "citroen ec3 x.png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-grand-i10-nios",
+    "path": "/images/supplied-hyundai-grand-i10-nios.webp",
+    "alt": "Hyundai Grand i10 Nios, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Grand i10 Nios",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-grand-i10-nios-era-1-2-petrol-mt-943c1215bd3f"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 932,
+    "height": 522,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-grand-i10-nios-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-grand-i10-nios-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-grand-i10-nios-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "grand i 10 nios .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-honda-amaze",
+    "path": "/images/supplied-honda-amaze.webp",
+    "alt": "Honda Amaze, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Honda Amaze",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "honda-amaze-v-petrol-mt-4b17e4ffa8ab"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 650,
+    "responsive": [
+      {
+        "path": "/images/supplied-honda-amaze-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-honda-amaze-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-honda-amaze-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "honda amaze .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-honda-amaze-2nd-gen",
+    "path": "/images/supplied-honda-amaze-2nd-gen.webp",
+    "alt": "Honda Amaze 2nd Gen, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Honda Amaze 2nd Gen",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "honda-amaze-2nd-gen-s-1-2-petrol-mt-31c89e2c0b87"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 632,
+    "responsive": [
+      {
+        "path": "/images/supplied-honda-amaze-2nd-gen-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-honda-amaze-2nd-gen-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-honda-amaze-2nd-gen-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "honda amaze 2nd gen .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-honda-city-e-hev",
+    "path": "/images/supplied-honda-city-e-hev.webp",
+    "alt": "Honda City e:HEV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Honda City e:HEV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "honda-city-e-hev-zx-ade00c07d3c7"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 612,
+    "responsive": [
+      {
+        "path": "/images/supplied-honda-city-e-hev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-honda-city-e-hev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-honda-city-e-hev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "honda city .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-honda-zr-v-e-hev",
+    "path": "/images/supplied-honda-zr-v-e-hev.webp",
+    "alt": "Honda ZR-V e:HEV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Honda ZR-V e:HEV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "honda-zr-v-e-hev-sport-strong-hybrid-a4677146bc07"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 670,
+    "responsive": [
+      {
+        "path": "/images/supplied-honda-zr-v-e-hev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-honda-zr-v-e-hev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-honda-zr-v-e-hev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "honda zrv e hev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-alcazar",
+    "path": "/images/supplied-hyundai-alcazar.webp",
+    "alt": "Hyundai Alcazar, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Alcazar",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-alcazar-executive-1-5-turbo-petrol-mt-7s-c92ca3bf8ee9"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1002,
+    "height": 526,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-alcazar-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-alcazar-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-alcazar-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai alcazar .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-aura",
+    "path": "/images/supplied-hyundai-aura.webp",
+    "alt": "Hyundai Aura, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Aura",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-aura-e-1-2-petrol-mt-3b54244b35f6"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 752,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-aura-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-aura-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-aura-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai aura .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-bayon",
+    "path": "/images/supplied-hyundai-bayon.webp",
+    "alt": "Hyundai Bayon, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Bayon",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-bayon-hx-2-1-5-mpi-petrol-mt-9ef74b486c8e"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 661,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-bayon-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-bayon-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-bayon-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai bayon .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-creta-electric",
+    "path": "/images/supplied-hyundai-creta-electric.webp",
+    "alt": "Hyundai Creta Electric, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Hyundai Creta Electric",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-creta-electric-executive-42-kwh-7228f03a197c"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 965,
+    "height": 582,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-creta-electric-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-creta-electric-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-creta-electric-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai creta electric .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-exter",
+    "path": "/images/supplied-hyundai-exter.webp",
+    "alt": "Hyundai Exter, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Exter",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-exter-hx-2-1-2-petrol-mt-c838f0270470"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 981,
+    "height": 691,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-exter-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-exter-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-exter-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai exter .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-i20",
+    "path": "/images/supplied-hyundai-i20.webp",
+    "alt": "Hyundai i20, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai i20",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-i20-era-1-2-petrol-mt-924658b8293a"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 862,
+    "height": 585,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-i20-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-i20-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-i20-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai i20 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-ioniq-5",
+    "path": "/images/supplied-hyundai-ioniq-5.webp",
+    "alt": "Hyundai Ioniq 5, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Ioniq 5",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-ioniq-5-rwd-84-kwh-5da9159a7710"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 649,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-ioniq-5-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-ioniq-5-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-ioniq-5-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai ioniq 5 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-venue",
+    "path": "/images/supplied-hyundai-venue.webp",
+    "alt": "Hyundai Venue, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Venue",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-venue-hx-2-1-2-petrol-mt-47d7c53545fd"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 881,
+    "height": 586,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-venue-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-venue-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-venue-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai venue .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-hyundai-verna",
+    "path": "/images/supplied-hyundai-verna.webp",
+    "alt": "Hyundai Verna, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Hyundai Verna",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "hyundai-verna-hx-2-1-5-mpi-petrol-mt-995cc9493174"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 623,
+    "responsive": [
+      {
+        "path": "/images/supplied-hyundai-verna-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-hyundai-verna-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-hyundai-verna-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "hyundai verna .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-jeep-grand-cherokee",
+    "path": "/images/supplied-jeep-grand-cherokee.webp",
+    "alt": "Jeep Grand Cherokee, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Jeep Grand Cherokee",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "jeep-grand-cherokee-limited-o-2-0-turbo-awd-at-9fb83bc6a5f5"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1107,
+    "height": 587,
+    "responsive": [
+      {
+        "path": "/images/supplied-jeep-grand-cherokee-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-jeep-grand-cherokee-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-jeep-grand-cherokee-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "jeep grand cherokee .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-jeep-wrangler",
+    "path": "/images/supplied-jeep-wrangler.webp",
+    "alt": "Jeep Wrangler, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Jeep Wrangler",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "jeep-wrangler-unlimited-2-0-turbo-4wd-at-14ef6943962b"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 735,
+    "responsive": [
+      {
+        "path": "/images/supplied-jeep-wrangler-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-jeep-wrangler-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-jeep-wrangler-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "jeep wrangler .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-kia-carens-clavis-ev",
+    "path": "/images/supplied-kia-carens-clavis-ev.webp",
+    "alt": "Kia Carens Clavis EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Kia Carens Clavis EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "kia-carens-clavis-ev-htk-42-kwh-7s-1257ba22d20e"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1086,
+    "height": 585,
+    "responsive": [
+      {
+        "path": "/images/supplied-kia-carens-clavis-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-kia-carens-clavis-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-kia-carens-clavis-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "kia carens clavis ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-kia-ev6",
+    "path": "/images/supplied-kia-ev6.webp",
+    "alt": "Kia EV6, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Kia EV6",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "kia-ev6-gt-line-2db82c9ca374"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1212,
+    "height": 641,
+    "responsive": [
+      {
+        "path": "/images/supplied-kia-ev6-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-kia-ev6-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-kia-ev6-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "kia ev 6 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-kia-sonet",
+    "path": "/images/supplied-kia-sonet.webp",
+    "alt": "Kia Sonet, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Kia Sonet",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "kia-sonet-hte-1-2-petrol-mt-ea54e2120e35"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1152,
+    "height": 702,
+    "responsive": [
+      {
+        "path": "/images/supplied-kia-sonet-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-kia-sonet-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-kia-sonet-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "kia sonet .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-kia-sorento-hybrid",
+    "path": "/images/supplied-kia-sorento-hybrid.webp",
+    "alt": "Kia Sorento Hybrid, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Kia Sorento Hybrid",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "kia-sorento-hybrid-base-c6e527378f93"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 700,
+    "responsive": [
+      {
+        "path": "/images/supplied-kia-sorento-hybrid-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-kia-sorento-hybrid-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-kia-sorento-hybrid-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "kia sorento hybrid .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-kia-syros",
+    "path": "/images/supplied-kia-syros.webp",
+    "alt": "Kia Syros, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Kia Syros",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "kia-syros-hte-1-0-turbo-petrol-mt-6d9c8e58d778"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 631,
+    "responsive": [
+      {
+        "path": "/images/supplied-kia-syros-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-kia-syros-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-kia-syros-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "kia syros .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-kia-syros-ev",
+    "path": "/images/supplied-kia-syros-ev.webp",
+    "alt": "Kia Syros EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Kia Syros EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "kia-syros-ev-htk-42-kwh-23d2d2f95ac1"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 676,
+    "responsive": [
+      {
+        "path": "/images/supplied-kia-syros-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-kia-syros-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-kia-syros-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "kia syros ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-lexus-es-350h",
+    "path": "/images/supplied-lexus-es-350h.webp",
+    "alt": "Lexus ES 350h, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Lexus ES 350h",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "lexus-es-350h-base-92c7a5bab873"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 580,
+    "responsive": [
+      {
+        "path": "/images/supplied-lexus-es-350h-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-lexus-es-350h-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-lexus-es-350h-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "lexus eh 350 s .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-lexus-lm",
+    "path": "/images/supplied-lexus-lm.webp",
+    "alt": "Lexus LM, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Lexus LM",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "lexus-lm-350h-vip-strong-hybrid-7s-69a110e81f36"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 927,
+    "height": 622,
+    "responsive": [
+      {
+        "path": "/images/supplied-lexus-lm-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-lexus-lm-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-lexus-lm-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "lexus lm .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-lexus-nx-350h",
+    "path": "/images/supplied-lexus-nx-350h.webp",
+    "alt": "Lexus NX 350h, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Lexus NX 350h",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "lexus-nx-350h-overtrail-8847e296f9d9"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 743,
+    "responsive": [
+      {
+        "path": "/images/supplied-lexus-nx-350h-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-lexus-nx-350h-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-lexus-nx-350h-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "lexus nx 350 h .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-lexus-rx",
+    "path": "/images/supplied-lexus-rx.webp",
+    "alt": "Lexus RX, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Lexus RX",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "lexus-rx-500h-f-sport-direct4-strong-hybrid-27aebd547e34"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1266,
+    "height": 701,
+    "responsive": [
+      {
+        "path": "/images/supplied-lexus-rx-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-lexus-rx-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-lexus-rx-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "lexus rx .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mahindra-scorpio-n",
+    "path": "/images/supplied-mahindra-scorpio-n.webp",
+    "alt": "Mahindra Scorpio N, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mahindra Scorpio N",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-scorpio-n-z2-2wd-2-0-turbo-petrol-mt-7s-76ba7e0e2e20"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 767,
+    "responsive": [
+      {
+        "path": "/images/supplied-mahindra-scorpio-n-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mahindra-scorpio-n-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mahindra-scorpio-n-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mahindra scorpio n .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mahindra-thar-og",
+    "path": "/images/supplied-mahindra-thar-og.webp",
+    "alt": "Mahindra Thar OG, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mahindra Thar OG",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-thar-og-lxt-2-0-turbo-petrol-rwd-at-f0e700ca54c1"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1191,
+    "height": 716,
+    "responsive": [
+      {
+        "path": "/images/supplied-mahindra-thar-og-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mahindra-thar-og-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mahindra-thar-og-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mahindra thar og .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mahindra-xev-9s",
+    "path": "/images/supplied-mahindra-xev-9s.webp",
+    "alt": "Mahindra XEV 9S, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mahindra XEV 9S",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-xev-9s-pack-one-above-59-kwh-7s-cad2fcdfebd1"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 741,
+    "height": 440,
+    "responsive": [
+      {
+        "path": "/images/supplied-mahindra-xev-9s-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mahindra-xev-9s-480.webp",
+        "width": 480
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mahindra xev 9s .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mahindra-xuv-3xo",
+    "path": "/images/supplied-mahindra-xuv-3xo.webp",
+    "alt": "Mahindra XUV 3XO, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mahindra XUV 3XO",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-xuv-3xo-mx1-turbo-petrol-mt-388259a6939d"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 793,
+    "responsive": [
+      {
+        "path": "/images/supplied-mahindra-xuv-3xo-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mahindra-xuv-3xo-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mahindra-xuv-3xo-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mahindra xuv 3xo .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mahindra-xuv-7xo",
+    "path": "/images/supplied-mahindra-xuv-7xo.webp",
+    "alt": "Mahindra XUV 7XO, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mahindra XUV 7XO",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mahindra-xuv-7xo-ax-2wd-2-0-turbo-petrol-mt-7s-2c39b6f7a430"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 702,
+    "responsive": [
+      {
+        "path": "/images/supplied-mahindra-xuv-7xo-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mahindra-xuv-7xo-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mahindra-xuv-7xo-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mahindra xuv 7xo .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-baleno",
+    "path": "/images/supplied-maruti-baleno.webp",
+    "alt": "Maruti Baleno, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Baleno",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-baleno-sigma-petrol-mt-d5da788f72d0"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 685,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-baleno-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-baleno-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-baleno-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti baleno .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-brezza",
+    "path": "/images/supplied-maruti-brezza.webp",
+    "alt": "Maruti Brezza, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Brezza",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-brezza-lxi-1-5-mild-hybrid-petrol-mt-eceafcaefd10"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 656,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-brezza-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-brezza-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-brezza-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti brezza .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-eeco",
+    "path": "/images/supplied-maruti-eeco.webp",
+    "alt": "Maruti Eeco, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Eeco",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-eeco-6-seater-standard-1-2-petrol-mt-7d69dd9cd45e"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 829,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-eeco-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-eeco-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-eeco-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti eeco .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-ertiga",
+    "path": "/images/supplied-maruti-ertiga.webp",
+    "alt": "Maruti Ertiga, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Ertiga",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-ertiga-lxi-1-5-mild-hybrid-petrol-mt-7s-2999ccfb4f95"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1267,
+    "height": 771,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-ertiga-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-ertiga-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-ertiga-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti ertiga .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-grand-vitara",
+    "path": "/images/supplied-maruti-grand-vitara.webp",
+    "alt": "Maruti Grand Vitara, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Grand Vitara",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-grand-vitara-delta-strong-hybrid-d2ef2150d669",
+      "maruti-grand-vitara-sigma-1-5-mild-hybrid-2wd-petrol-mt-99fc6c6fe013"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 877,
+    "height": 561,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-grand-vitara-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-grand-vitara-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-grand-vitara-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti grand vitara .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-jimny",
+    "path": "/images/supplied-maruti-jimny.webp",
+    "alt": "Maruti Jimny, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Jimny",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-jimny-zeta-1-5-petrol-mt-9fe6d1034ddf"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1225,
+    "height": 760,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-jimny-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-jimny-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-jimny-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti jimmy .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-swift",
+    "path": "/images/supplied-maruti-swift.webp",
+    "alt": "Maruti Swift, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Swift",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-swift-lxi-mt-06c20464162c"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 718,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-swift-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-swift-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-swift-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti swift.png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-victoris",
+    "path": "/images/supplied-maruti-victoris.webp",
+    "alt": "Maruti Victoris, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Victoris",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-victoris-vxi-strong-hybrid-a0ee6e305a93",
+      "maruti-victoris-lxi-1-5-mild-hybrid-2wd-petrol-mt-8ed373d6ad05"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 656,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-victoris-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-victoris-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-victoris-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti victoris .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-wagon-r",
+    "path": "/images/supplied-maruti-wagon-r.webp",
+    "alt": "Maruti Wagon R, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti Wagon R",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-wagon-r-lxi-1-0-mt-947db1ed66b5"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 662,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-wagon-r-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-wagon-r-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-wagon-r-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti wagon r .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maruti-xl6",
+    "path": "/images/supplied-maruti-xl6.webp",
+    "alt": "Maruti XL6, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maruti XL6",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maruti-xl6-zeta-1-5-mild-hybrid-petrol-mt-6s-05e5b4a06ece"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 706,
+    "responsive": [
+      {
+        "path": "/images/supplied-maruti-xl6-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maruti-xl6-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maruti-xl6-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maruti xl 6 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maserati-granturismo",
+    "path": "/images/supplied-maserati-granturismo.webp",
+    "alt": "Maserati GranTurismo, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maserati GranTurismo",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maserati-granturismo-modena-3-0-nettuno-v6-awd-456f5e7d083b"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 581,
+    "responsive": [
+      {
+        "path": "/images/supplied-maserati-granturismo-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maserati-granturismo-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maserati-granturismo-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maserati gran tourismo .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-maserati-grecale",
+    "path": "/images/supplied-maserati-grecale.webp",
+    "alt": "Maserati Grecale, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Maserati Grecale",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "maserati-grecale-trofeo-3-0-nettuno-v6-awd-4af382277a06"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 992,
+    "height": 532,
+    "responsive": [
+      {
+        "path": "/images/supplied-maserati-grecale-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-maserati-grecale-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-maserati-grecale-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "maserati grecale .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mercedes-benz-gla",
+    "path": "/images/supplied-mercedes-benz-gla.webp",
+    "alt": "Mercedes-Benz GLA, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mercedes-Benz GLA",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mercedes-benz-gla-200-dct-bcb7b7166fec"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1205,
+    "height": 697,
+    "responsive": [
+      {
+        "path": "/images/supplied-mercedes-benz-gla-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-gla-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-gla-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mercedes bens gla .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mercedes-benz-eqs-suv",
+    "path": "/images/supplied-mercedes-benz-eqs-suv.webp",
+    "alt": "Mercedes-Benz EQS SUV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Mercedes-Benz EQS SUV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mercedes-benz-eqs-suv-450-4matic-122-kwh-5s-dd9abf4a0bf0"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 997,
+    "height": 527,
+    "responsive": [
+      {
+        "path": "/images/supplied-mercedes-benz-eqs-suv-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-eqs-suv-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-eqs-suv-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mercedes benz eqs suv .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mercedes-benz-g-class-electric",
+    "path": "/images/supplied-mercedes-benz-g-class-electric.webp",
+    "alt": "Mercedes-Benz G-Class Electric, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Mercedes-Benz G-Class Electric",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mercedes-benz-g-class-electric-g-580-4matic-eq-116-kwh-0dc6e95ed059"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 842,
+    "height": 552,
+    "responsive": [
+      {
+        "path": "/images/supplied-mercedes-benz-g-class-electric-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-g-class-electric-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-g-class-electric-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mercedes benz g class electric .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mercedes-benz-glc-electric",
+    "path": "/images/supplied-mercedes-benz-glc-electric.webp",
+    "alt": "Mercedes-Benz GLC Electric, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Mercedes-Benz GLC Electric",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mercedes-benz-glc-electric-94-kwh-2f512439d51d"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1057,
+    "height": 591,
+    "responsive": [
+      {
+        "path": "/images/supplied-mercedes-benz-glc-electric-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-glc-electric-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mercedes-benz-glc-electric-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mercedes benz glc electric '.png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-astor",
+    "path": "/images/supplied-mg-astor.webp",
+    "alt": "MG Astor, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MG Astor",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-astor-sprint-1-5-petrol-mt-ivory-a6c568ce87aa"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 622,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-astor-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-astor-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-astor-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg astor .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-comet-ev",
+    "path": "/images/supplied-mg-comet-ev.webp",
+    "alt": "MG Comet EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MG Comet EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-comet-ev-executive-17-3-kwh-3c13176ddf74"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1057,
+    "height": 631,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-comet-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-comet-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-comet-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg comet ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-cyberster",
+    "path": "/images/supplied-mg-cyberster.webp",
+    "alt": "MG Cyberster, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MG Cyberster",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-cyberster-gt-awd-77-kwh-dual-tone-c8bbed3ef7f8"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 857,
+    "height": 477,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-cyberster-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-cyberster-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-cyberster-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg cyberster .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-hector",
+    "path": "/images/supplied-mg-hector.webp",
+    "alt": "MG Hector, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MG Hector",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-hector-style-1-5-turbo-petrol-mt-6eac61d006af"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 702,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-hector-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-hector-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-hector-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg hector .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-hector-tomahawk-ev",
+    "path": "/images/supplied-mg-hector-tomahawk-ev.webp",
+    "alt": "MG Hector Tomahawk EV, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "MG Hector Tomahawk EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-hector-tomahawk-ev-excite-69-2-kwh-7s-78968de58d03"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1026,
+    "height": 607,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-hector-tomahawk-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-hector-tomahawk-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-hector-tomahawk-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg hector tomahawk .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-m9",
+    "path": "/images/supplied-mg-m9.webp",
+    "alt": "MG M9, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "MG M9",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-m9-90-kwh-08e2b46f6a12"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1206,
+    "height": 782,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-m9-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-m9-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-m9-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg m9 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-windsor-ev",
+    "path": "/images/supplied-mg-windsor-ev.webp",
+    "alt": "MG Windsor EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MG Windsor EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-windsor-ev-excite-38-kwh-c9a94ce1c0b3"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 791,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-windsor-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-windsor-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-windsor-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg windsor ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mg-zs-ev",
+    "path": "/images/supplied-mg-zs-ev.webp",
+    "alt": "MG ZS EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MG ZS EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mg-zs-ev-executive-50-3-kwh-650ce205d655"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 982,
+    "height": 517,
+    "responsive": [
+      {
+        "path": "/images/supplied-mg-zs-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mg-zs-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mg-zs-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mg zs ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mini-cooper-s-convertible",
+    "path": "/images/supplied-mini-cooper-s-convertible.webp",
+    "alt": "MINI Cooper S Convertible, side view view",
+    "angle": "Side view",
+    "model": "MINI Cooper S Convertible",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mini-cooper-s-convertible-2-0-turbo-fwd-dct-ec4a1f46e778"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 595,
+    "responsive": [
+      {
+        "path": "/images/supplied-mini-cooper-s-convertible-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mini-cooper-s-convertible-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mini-cooper-s-convertible-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mini cooper s convertible .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-mini-countryman-electric",
+    "path": "/images/supplied-mini-countryman-electric.webp",
+    "alt": "MINI Countryman Electric, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "MINI Countryman Electric",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "mini-countryman-electric-e-essential-64-6-kwh-c63a51715860"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 755,
+    "responsive": [
+      {
+        "path": "/images/supplied-mini-countryman-electric-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-mini-countryman-electric-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-mini-countryman-electric-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "mini countrymen electric .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-nissan-gravite",
+    "path": "/images/supplied-nissan-gravite.webp",
+    "alt": "Nissan Gravite, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Nissan Gravite",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "nissan-gravite-visia-mt-e812d63940f9"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 736,
+    "responsive": [
+      {
+        "path": "/images/supplied-nissan-gravite-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-nissan-gravite-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-nissan-gravite-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "nissan gravite .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-nissan-magnite",
+    "path": "/images/supplied-nissan-magnite.webp",
+    "alt": "Nissan Magnite, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Nissan Magnite",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "nissan-magnite-visia-1-0-petrol-mt-2725fedc469c",
+      "nissan-magnite-n-connecta-1-0-turbo-petrol-cvt-fafb94d3b150"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 880,
+    "height": 586,
+    "responsive": [
+      {
+        "path": "/images/supplied-nissan-magnite-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-nissan-magnite-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-nissan-magnite-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "nissan magnite .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-nissan-tekton",
+    "path": "/images/supplied-nissan-tekton.webp",
+    "alt": "Nissan Tekton, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Nissan Tekton",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "nissan-tekton-visia-t160-mt-afe1638b3b1f"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 726,
+    "responsive": [
+      {
+        "path": "/images/supplied-nissan-tekton-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-nissan-tekton-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-nissan-tekton-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "nissan tekton .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-porsche-macan-electric",
+    "path": "/images/supplied-porsche-macan-electric.webp",
+    "alt": "Porsche Macan Electric, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Porsche Macan Electric",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "porsche-macan-electric-rwd-standard-100-kwh-387490f91565"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1097,
+    "height": 777,
+    "responsive": [
+      {
+        "path": "/images/supplied-porsche-macan-electric-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-porsche-macan-electric-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-porsche-macan-electric-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "porche macan electric .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-porsche-911",
+    "path": "/images/supplied-porsche-911.webp",
+    "alt": "Porsche 911, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Porsche 911",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "porsche-911-carrera-rwd-3-0-turbo-pdk-4-seats-8818f171a493"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 976,
+    "height": 517,
+    "responsive": [
+      {
+        "path": "/images/supplied-porsche-911-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-porsche-911-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-porsche-911-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "porsche 911 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-renault-duster",
+    "path": "/images/supplied-renault-duster.webp",
+    "alt": "Renault Duster, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Renault Duster",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "renault-duster-evolution-strong-hybrid-e-tech-160-172ff12652a5",
+      "renault-duster-authentic-tce-100-mt-4668d9a31c51"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 911,
+    "height": 492,
+    "responsive": [
+      {
+        "path": "/images/supplied-renault-duster-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-renault-duster-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-renault-duster-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "renault duster .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-renault-kiger",
+    "path": "/images/supplied-renault-kiger.webp",
+    "alt": "Renault Kiger, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Renault Kiger",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "renault-kiger-authentic-1-0-na-mt-622d8ceace9f"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 683,
+    "responsive": [
+      {
+        "path": "/images/supplied-renault-kiger-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-renault-kiger-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-renault-kiger-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "renualt kiger .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-skoda-kodiaq",
+    "path": "/images/supplied-skoda-kodiaq.webp",
+    "alt": "Skoda Kodiaq, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Skoda Kodiaq",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "skoda-kodiaq-lounge-2-0-tsi-4x4-dsg-d41970e5386c",
+      "skoda-kodiaq-sportline-2-0-tsi-4x4-dsg-bce2876745af"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1017,
+    "height": 506,
+    "responsive": [
+      {
+        "path": "/images/supplied-skoda-kodiaq-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-skoda-kodiaq-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-skoda-kodiaq-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "skoda kodiaq .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-skoda-kushaq",
+    "path": "/images/supplied-skoda-kushaq.webp",
+    "alt": "Skoda Kushaq, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Skoda Kushaq",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "skoda-kushaq-top-1-0-tsi-9481ed5519cd",
+      "skoda-kushaq-classic-1-0-tsi-petrol-mt-aa0cf6f4cd38"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 684,
+    "responsive": [
+      {
+        "path": "/images/supplied-skoda-kushaq-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-skoda-kushaq-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-skoda-kushaq-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "skoda kushaq .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-skoda-kylaq",
+    "path": "/images/supplied-skoda-kylaq.webp",
+    "alt": "Skoda Kylaq, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Skoda Kylaq",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "skoda-kylaq-classic-1-0-tsi-mt-b3df0f8ff8fc"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 708,
+    "responsive": [
+      {
+        "path": "/images/supplied-skoda-kylaq-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-skoda-kylaq-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-skoda-kylaq-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "skoda kylaq .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-skoda-slavia",
+    "path": "/images/supplied-skoda-slavia.webp",
+    "alt": "Skoda Slavia, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Skoda Slavia",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "skoda-slavia-classic-1-0-tsi-mt-365b4b7d0fee"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 702,
+    "responsive": [
+      {
+        "path": "/images/supplied-skoda-slavia-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-skoda-slavia-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-skoda-slavia-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "skoda slavia .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-aeris",
+    "path": "/images/supplied-tata-aeris.webp",
+    "alt": "Tata Aeris, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Aeris",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-aeris-smart-1-2-petrol-mt-dd7bc34b278f"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 684,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-aeris-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-aeris-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-aeris-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata aeris .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-altroz",
+    "path": "/images/supplied-tata-altroz.webp",
+    "alt": "Tata Altroz, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Altroz",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-altroz-smart-1-2-petrol-mt-2ae2ec8dfb1d"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 665,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-altroz-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-altroz-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-altroz-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata altroz.png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-curvv",
+    "path": "/images/supplied-tata-curvv.webp",
+    "alt": "Tata Curvv, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Curvv",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-curvv-smart-x-1-2-turbo-petrol-mt-32ede6d8960e"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 697,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-curvv-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-curvv-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-curvv-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata curvv .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-harrier",
+    "path": "/images/supplied-tata-harrier.webp",
+    "alt": "Tata Harrier, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Harrier",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-harrier-smart-1-5-turbo-petrol-mt-b2973abd0341"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 782,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-harrier-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-harrier-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-harrier-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata harrier .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-nexon",
+    "path": "/images/supplied-tata-nexon.webp",
+    "alt": "Tata Nexon, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Nexon",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-nexon-smart-1-2-turbo-petrol-mt-11be3aad549d"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 690,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-nexon-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-nexon-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-nexon-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata nexon .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-punch",
+    "path": "/images/supplied-tata-punch.webp",
+    "alt": "Tata Punch, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Punch",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-punch-smart-petrol-mt-ca81bc27cef7"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 842,
+    "height": 491,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-punch-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-punch-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-punch-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata punch .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-punch-ev",
+    "path": "/images/supplied-tata-punch-ev.webp",
+    "alt": "Tata Punch EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Punch EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-punch-ev-40-kwh-fc51ed79dee3",
+      "tata-punch-ev-smart-30-kwh-e058532840be"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 754,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-punch-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-punch-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-punch-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata punch ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-safari",
+    "path": "/images/supplied-tata-safari.webp",
+    "alt": "Tata Safari, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Safari",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-safari-smart-1-5-turbo-petrol-mt-7s-a8c7f03ded81"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 757,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-safari-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-safari-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-safari-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata safari .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-sierra",
+    "path": "/images/supplied-tata-sierra.webp",
+    "alt": "Tata Sierra, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Sierra",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-sierra-smart-1-5-petrol-mt-b3a1e9568422"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 692,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-sierra-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-sierra-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-sierra-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata sierra .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-tiago-ev",
+    "path": "/images/supplied-tata-tiago-ev.webp",
+    "alt": "Tata Tiago EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Tiago EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-tiago-ev-pure-plus-24-kwh-3fd42acc7576",
+      "tata-tiago-ev-smart-19-2-kwh-4a010a90fed1"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 875,
+    "height": 582,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-tiago-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-tiago-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-tiago-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata tiago ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tata-tigor-ev",
+    "path": "/images/supplied-tata-tigor-ev.webp",
+    "alt": "Tata Tigor EV, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tata Tigor EV",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tata-tigor-ev-xe-26-kwh-0b2925df2709"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 656,
+    "responsive": [
+      {
+        "path": "/images/supplied-tata-tigor-ev-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tata-tigor-ev-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tata-tigor-ev-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tata tigor ev .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-tesla-model-y",
+    "path": "/images/supplied-tesla-model-y.webp",
+    "alt": "Tesla Model Y, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Tesla Model Y",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "tesla-model-y-premium-rear-wheel-drive-488882031353"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 606,
+    "responsive": [
+      {
+        "path": "/images/supplied-tesla-model-y-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-tesla-model-y-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-tesla-model-y-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "tesla model y .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-toyota-fortuner",
+    "path": "/images/supplied-toyota-fortuner.webp",
+    "alt": "Toyota Fortuner, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Toyota Fortuner",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-fortuner-4x2-petrol-92e99b4e075f"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1201,
+    "height": 710,
+    "responsive": [
+      {
+        "path": "/images/supplied-toyota-fortuner-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-toyota-fortuner-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-toyota-fortuner-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "toyota fortuner .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-toyota-glanza",
+    "path": "/images/supplied-toyota-glanza.webp",
+    "alt": "Toyota Glanza, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Toyota Glanza",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-glanza-e-petrol-mt-f89064553f06"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 769,
+    "responsive": [
+      {
+        "path": "/images/supplied-toyota-glanza-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-toyota-glanza-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-toyota-glanza-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "toyota glanza .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-toyota-innova-hycross",
+    "path": "/images/supplied-toyota-innova-hycross.webp",
+    "alt": "Toyota Innova HyCross, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Toyota Innova HyCross",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-innova-hycross-gx-hybrid-7s-2328c910db55",
+      "toyota-innova-hycross-gx-2-0-petrol-cvt-7s-8a51af5c9565"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1085,
+    "height": 587,
+    "responsive": [
+      {
+        "path": "/images/supplied-toyota-innova-hycross-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-toyota-innova-hycross-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-toyota-innova-hycross-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "toyota innova hycross .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-toyota-urban-cruiser-ebella",
+    "path": "/images/supplied-toyota-urban-cruiser-ebella.webp",
+    "alt": "Toyota Urban Cruiser Ebella, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Toyota Urban Cruiser Ebella",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-urban-cruiser-ebella-e3-61-kwh-4ec6b4aa0128"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1017,
+    "height": 522,
+    "responsive": [
+      {
+        "path": "/images/supplied-toyota-urban-cruiser-ebella-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-toyota-urban-cruiser-ebella-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-toyota-urban-cruiser-ebella-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "toyota urban cruiser ebela .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-toyota-urban-cruiser-hyryder",
+    "path": "/images/supplied-toyota-urban-cruiser-hyryder.webp",
+    "alt": "Toyota Urban Cruiser Hyryder, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Toyota Urban Cruiser Hyryder",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-urban-cruiser-hyryder-s-strong-hybrid-e-drive-0f46b7d16bd4",
+      "toyota-urban-cruiser-hyryder-s-neodrive-1-5-mild-hybrid-2wd-mt-06a080db0d8c"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1071,
+    "height": 620,
+    "responsive": [
+      {
+        "path": "/images/supplied-toyota-urban-cruiser-hyryder-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-toyota-urban-cruiser-hyryder-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-toyota-urban-cruiser-hyryder-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "toyota urban cruiser hyryder .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-toyota-vellfire",
+    "path": "/images/supplied-toyota-vellfire.webp",
+    "alt": "Toyota Vellfire, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Toyota Vellfire",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "toyota-vellfire-hi-2-5-strong-hybrid-7s-162044ad7598"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1132,
+    "height": 675,
+    "responsive": [
+      {
+        "path": "/images/supplied-toyota-vellfire-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-toyota-vellfire-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-toyota-vellfire-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "toyota vellfire .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-vinfast-vf-6",
+    "path": "/images/supplied-vinfast-vf-6.webp",
+    "alt": "VinFast VF 6, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "VinFast VF 6",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "vinfast-vf-6-earth-59-6-kwh-1d3b3a86b7b0"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1067,
+    "height": 622,
+    "responsive": [
+      {
+        "path": "/images/supplied-vinfast-vf-6-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-vinfast-vf-6-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-vinfast-vf-6-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "vinfast vf 6 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-vinfast-vf-7",
+    "path": "/images/supplied-vinfast-vf-7.webp",
+    "alt": "VinFast VF 7, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "VinFast VF 7",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "vinfast-vf-7-earth-59-6-kwh-a5943747e822"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1267,
+    "height": 662,
+    "responsive": [
+      {
+        "path": "/images/supplied-vinfast-vf-7-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-vinfast-vf-7-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-vinfast-vf-7-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "vinfast vf 7 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-vinfast-vf-mpv-7",
+    "path": "/images/supplied-vinfast-vf-mpv-7.webp",
+    "alt": "VinFast VF MPV 7, side view view",
+    "angle": "Side view",
+    "model": "VinFast VF MPV 7",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "vinfast-vf-mpv-7-fwd-60-13-kwh-7s-0ef9716d018b"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1112,
+    "height": 542,
+    "responsive": [
+      {
+        "path": "/images/supplied-vinfast-vf-mpv-7-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-vinfast-vf-mpv-7-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-vinfast-vf-mpv-7-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "vinfast vf mpv 7 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-volkswagen-tayron",
+    "path": "/images/supplied-volkswagen-tayron.webp",
+    "alt": "Volkswagen Tayron, rear three-quarter view",
+    "angle": "Rear three-quarter",
+    "model": "Volkswagen Tayron",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "volkswagen-tayron-life-2-0-tsi-4motion-5s-97e54c5ae52f"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1181,
+    "height": 662,
+    "responsive": [
+      {
+        "path": "/images/supplied-volkswagen-tayron-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-volkswagen-tayron-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-volkswagen-tayron-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "volks wagen tayron .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-volkswagen-taigun",
+    "path": "/images/supplied-volkswagen-taigun.webp",
+    "alt": "Volkswagen Taigun, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Volkswagen Taigun",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "volkswagen-taigun-comfortline-1-0-tsi-mt-967379ff83eb"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 727,
+    "responsive": [
+      {
+        "path": "/images/supplied-volkswagen-taigun-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-volkswagen-taigun-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-volkswagen-taigun-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "volkswagen taigun.png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-volkswagen-virtus",
+    "path": "/images/supplied-volkswagen-virtus.webp",
+    "alt": "Volkswagen Virtus, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Volkswagen Virtus",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "volkswagen-virtus-comfortline-1-0-tsi-mt-282877cde300"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 671,
+    "responsive": [
+      {
+        "path": "/images/supplied-volkswagen-virtus-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-volkswagen-virtus-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-volkswagen-virtus-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "volkswagen virtus .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-volvo-ec40",
+    "path": "/images/supplied-volvo-ec40.webp",
+    "alt": "Volvo EC40, front three-quarter view",
+    "angle": "Front three-quarter",
+    "model": "Volvo EC40",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "volvo-ec40-78-kwh-222743e87635"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1027,
+    "height": 542,
+    "responsive": [
+      {
+        "path": "/images/supplied-volvo-ec40-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-volvo-ec40-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-volvo-ec40-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "volvo ec 40 .png",
+    "source": null,
+    "licenseUrl": null
+  },
+  {
+    "id": "supplied-volvo-ex30",
+    "path": "/images/supplied-volvo-ex30.webp",
+    "alt": "Volvo EX30, side view view",
+    "angle": "Side view",
+    "model": "Volvo EX30",
+    "year": null,
+    "variant": null,
+    "variantIds": [
+      "volvo-ex30-rwd-ultra-p5-long-range-69-kwh-0aeb013fcf10"
+    ],
+    "permission": "Public redistribution confirmed by the project owner",
+    "attribution": "Supplied for Car Finder India",
+    "date": "2026-12-13",
+    "illustrative": true,
+    "width": 1280,
+    "height": 598,
+    "responsive": [
+      {
+        "path": "/images/supplied-volvo-ex30-160.webp",
+        "width": 160
+      },
+      {
+        "path": "/images/supplied-volvo-ex30-480.webp",
+        "width": 480
+      },
+      {
+        "path": "/images/supplied-volvo-ex30-768.webp",
+        "width": 768
+      }
+    ],
+    "origin": "user-supplied",
+    "sourceFilename": "volvo ex 30 .png",
+    "source": null,
+    "licenseUrl": null
   }
 ]

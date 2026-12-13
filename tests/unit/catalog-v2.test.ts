@@ -116,4 +116,31 @@ describe("version 2 catalogue contract", () => {
       expect(photoSchema.safeParse({ ...photos[0], path }).success).toBe(false);
     }
   });
+
+  it("scopes supplied photos to reviewed model and powertrain IDs", () => {
+    const supplied = gallery.filter(
+      (photo) => photo.origin === "user-supplied",
+    );
+    const byModel = (model: string) =>
+      cars.filter((car) => car.model === model);
+    expect(supplied.length).toBeGreaterThan(0);
+    for (const photo of supplied) {
+      expect(photo.source).toBeNull();
+      expect(photo.licenseUrl).toBeNull();
+      expect(photo.illustrative).toBe(true);
+      expect(photo.variantIds?.length).toBeGreaterThan(0);
+      const assigned = cars.filter((car) => photo.variantIds?.includes(car.id));
+      expect(assigned.every((car) => car.model === photo.model)).toBe(true);
+    }
+    for (const car of byModel("Tata Punch EV")) {
+      expect(photosFor(car, supplied).map((photo) => photo.id)).toContain(
+        "supplied-tata-punch-ev",
+      );
+    }
+    expect(photosFor(byModel("Honda City")[0], supplied)).toEqual([]);
+    expect(photosFor(byModel("Honda City e:HEV")[0], supplied)[0]?.id).toBe(
+      "supplied-honda-city-e-hev",
+    );
+    expect(photosFor(byModel("Aston Martin Vantage")[0], gallery)).toEqual([]);
+  });
 });

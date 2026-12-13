@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { CarGallery } from "../catalog/CarGallery";
+import { CarGallery, VehicleThumbnail } from "../catalog/CarGallery";
 import { ShortlistButton } from "../catalog/Shortlist";
 import { CompareButton } from "../catalog/CompareContext";
 import { MetricChart } from "./MetricChart";
-import { photoApplies, type Photo } from "@/domain/catalogue";
+import { photosFor, type Photo } from "@/domain/catalogue";
 import type { RefObject } from "react";
 import { Trophy } from "lucide-react";
 import {
@@ -114,16 +114,17 @@ function CarResultCard({
   settings,
   overall,
   alternatives,
-  photos,
+  gallery,
 }: {
   result: RankedCar;
   answers: Answers;
   settings: Settings;
   overall: boolean;
   alternatives: RankedCar[];
-  photos: Photo[];
+  gallery: Photo[];
 }) {
   const { car, metrics } = result;
+  const photos = photosFor(car, gallery);
   const explanation = buildExplanation(result, answers, overall);
   const metricRows = [
     {
@@ -225,7 +226,7 @@ function CarResultCard({
         <Link href={`/cars/${car.id}/`} prefetch={false}>
           View vehicle
         </Link>
-        <CompareButton car={car} />
+        <CompareButton car={car} photo={photos[0]} />
         <ShortlistButton car={car} compact />
       </div>
       <ScoreBreakdown result={result} />
@@ -234,15 +235,21 @@ function CarResultCard({
         <details className={styles.details}>
           <summary>Eligible alternatives</summary>
           <ul>
-            {alternatives.map(({ car: alt, score, comparisonPrice }) => (
-              <li key={alt.id}>
-                <Link href={`/cars/${alt.id}/`} prefetch={false}>
-                  {alt.model} {alt.variant}
-                </Link>{" "}
-                · {lakhPrice(comparisonPrice)} · {oneDecimal(score)}/10{" "}
-                <CompareButton car={alt} />
-              </li>
-            ))}
+            {alternatives.map(({ car: alt, score, comparisonPrice }) => {
+              const photo = photosFor(alt, gallery)[0];
+              return (
+                <li key={alt.id} className={styles.alternative}>
+                  {photo && <VehicleThumbnail photo={photo} />}
+                  <div>
+                    <Link href={`/cars/${alt.id}/`} prefetch={false}>
+                      {alt.model} {alt.variant}
+                    </Link>{" "}
+                    · {lakhPrice(comparisonPrice)} · {oneDecimal(score)}/10{" "}
+                    <CompareButton car={alt} photo={photo} />
+                  </div>
+                </li>
+              );
+            })}
           </ul>
         </details>
       )}
@@ -374,9 +381,7 @@ export function ResultsRegion({
               <CarGallery
                 key={overall.car.id}
                 name={overall.car.model}
-                photos={gallery.filter((photo) =>
-                  photoApplies(photo, overall.car),
-                )}
+                photos={photosFor(overall.car, gallery)}
               />
               <div className={styles.matchCopy}>
                 <span className={styles.winnerLabel}>
@@ -461,9 +466,7 @@ export function ResultsRegion({
                   answers={result.answers}
                   settings={settings}
                   overall={item.car.id === overall?.car.id}
-                  photos={gallery.filter((photo) =>
-                    photoApplies(photo, item.car),
-                  )}
+                  gallery={gallery}
                   alternatives={result.candidates
                     .filter(
                       (candidate) =>

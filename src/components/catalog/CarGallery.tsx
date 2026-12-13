@@ -37,7 +37,8 @@ export function PhotoImage({
   const [state, setState] = useState<"waiting" | "loaded" | "failed">(
     "waiting",
   );
-  if (state === "failed") return <PhotoPlaceholder />;
+  if (state === "failed")
+    return kind === "thumbnail" ? null : <PhotoPlaceholder />;
   const renditions = [
     ...(photo.responsive ?? []),
     { path: photo.path, width: photo.width },
@@ -47,7 +48,7 @@ export function PhotoImage({
     .join(", ");
   const preview = kind === "thumbnail" ? renditions[0].path : photo.path;
   return (
-    <div
+    <span
       className={styles.photoFrame}
       data-state={state}
       data-kind={kind}
@@ -70,7 +71,15 @@ export function PhotoImage({
         onLoad={() => setState("loaded")}
         onError={() => setState("failed")}
       />
-    </div>
+    </span>
+  );
+}
+
+export function VehicleThumbnail({ photo }: { photo: Photo }) {
+  return (
+    <span className={styles.selectionThumbnail}>
+      <PhotoImage key={photo.id} photo={photo} kind="thumbnail" />
+    </span>
   );
 }
 
@@ -206,14 +215,21 @@ export function CarGallery({
     <>
       {photo.illustrative ? "Illustrative model photo. " : ""}
       {photo.year ? `${photo.year} model shown. ` : ""}
-      {photo.attribution} ·{" "}
-      <a href={photo.source} target="_blank" rel="noreferrer">
-        Source
-      </a>{" "}
-      ·{" "}
-      <a href={photo.licenseUrl} target="_blank" rel="noreferrer">
-        {photo.permission}
-      </a>
+      {photo.attribution}
+      {photo.origin === "user-supplied" ? (
+        ` · ${photo.permission}`
+      ) : (
+        <>
+          {" · "}
+          <a href={photo.source} target="_blank" rel="noreferrer">
+            Source
+          </a>
+          {" · "}
+          <a href={photo.licenseUrl} target="_blank" rel="noreferrer">
+            {photo.permission}
+          </a>
+        </>
+      )}
     </>
   );
   return (
